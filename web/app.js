@@ -511,9 +511,8 @@ function exportAsCsv() {
     }
   });
 
-  const stamp = payload.report.report_id || "agriknow-report";
-  triggerDownload("﻿" + rows.join("
-"), `${stamp}-filtered.csv`, "text/csv;charset=utf-8");
+const stamp = payload.report.report_id || "agriknow-report";
+triggerDownload("\uFEFF" + rows.join("\n"), `${stamp}-filtered.csv`, "text/csv;charset=utf-8");
 }
 
 function renderAll() {
