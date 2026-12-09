@@ -23,7 +23,7 @@ jobs:
       - name: Depoyu Klonla
         uses: actions/checkout@v4
 
-- name: Güncel Veri Dosyalarını Web Dizinine Aktar
+      - name: Güncel Veri Dosyalarını Web Dizinine Aktar
         run: |
           rm -rf web/data
           mkdir -p web/data
