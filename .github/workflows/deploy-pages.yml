@@ -23,13 +23,15 @@ jobs:
       - name: Depoyu Klonla
         uses: actions/checkout@v4
 
-      - name: Güncel Veri Dosyalarını Web Dizinine Aktar
+- name: Güncel Veri Dosyalarını Web Dizinine Aktar
         run: |
-          mkdir -p web/data/reports web/data/crops web/data/norms web/data/news
-          cp -r data/reports/* web/data/reports/ || true
-          cp -r data/crops/* web/data/crops/ || true
-          cp -r data/norms/* web/data/norms/ || true
-          cp -r data/news/* web/data/news/ || true
+          rm -rf web/data
+          mkdir -p web/data
+          cp -r data/reports web/data/reports
+          cp -r data/crops web/data/crops
+          cp -r data/norms web/data/norms
+          cp -r data/news web/data/news
+          ls -la web/data web/data/reports web/data/news
 
       - name: Pages Artifact Yükle
         uses: actions/upload-pages-artifact@v3
