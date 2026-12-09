@@ -1,0 +1,36 @@
+{
+  "updated_at_utc": "2026-12-09T03:00:00Z",
+  "count": 2,
+  "last_7d_count": 2,
+  "by_source": {
+    "Tarım ve Orman Bakanlığı Duyurular": 1,
+    "Google Haberler — Türkiye Tarım": 1
+  },
+  "items": [
+    {
+      "title": "Kışlık Hububat Alanlarında Toprak Nemi ve Drenaj Kontrolleri Başladı",
+      "summary": "Aralık ayı yağışlarıyla birlikte İç Anadolu ve Marmara bölgelerinde kışlık tahıl ekili alanlarda drenaj ve kış koruma uyarıları paylaşıldı.",
+      "link": "https://www.tarimorman.gov.tr/",
+      "published_at": "Wed, 09 Dec 2026 06:00:00 +0300",
+      "source": "Tarım ve Orman Bakanlığı Duyurular",
+      "regions": [
+        "ic_anadolu",
+        "marmara"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "Narenciye ve Zeytin Üretim Bölgelerinde Kış Bakımı ve Hasat Takvimi",
+      "summary": "Akdeniz ve Ege bölgelerinde hasat devam ederken ani soğuk ve yağış dalgalarına karşı saha hazırlıkları öne çıkıyor.",
+      "link": "https://news.google.com/",
+      "published_at": "Tue, 08 Dec 2026 14:00:00 +0300",
+      "source": "Google Haberler — Türkiye Tarım",
+      "regions": [
+        "akdeniz",
+        "ege"
+      ],
+      "category": "budama_bakim"
+    }
+  ],
+  "fetch_errors": []
+}

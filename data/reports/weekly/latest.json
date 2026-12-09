@@ -1,0 +1,207 @@
+{
+  "report_id": "weekly-2026-W50",
+  "period": "weekly",
+  "period_label": "2026-W50",
+  "month": 12,
+  "generated_at_utc": "2026-12-09T03:00:00Z",
+  "regions": [
+    {
+      "region_id": "ic_anadolu",
+      "region_name": "İç Anadolu",
+      "data_status": "initial_seed",
+      "observed_avg_temp_c": 2.1,
+      "observed_precip_mm": 9.4,
+      "reference_99y": {
+        "temp_c": 1.5,
+        "precip_mm": 43,
+        "delta_temp_c": 0.6,
+        "note": "Kışa giriş ve soğuklama birikimi"
+      },
+      "reference_20y": {
+        "temp_c": 2.2,
+        "precip_mm": 40,
+        "delta_temp_c": -0.1,
+        "trend_note": "Kar yağışı zamanlamasında değişim"
+      },
+      "scheduled_activities": [
+        {
+          "crop": "Kışlık Tahıllar & Çok Yıllık Bahçeler",
+          "stage": "Kışa Giriş Kontrolü & Drenaj/Koruma",
+          "category": "koruma_hasat",
+          "sensitivity": "Ani don ve kar örtüsü"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "region_id": "akdeniz",
+      "region_name": "Akdeniz",
+      "data_status": "initial_seed",
+      "observed_avg_temp_c": 11.8,
+      "observed_precip_mm": 38.2,
+      "reference_99y": {
+        "temp_c": 10.8,
+        "precip_mm": 182,
+        "delta_temp_c": 1.0,
+        "note": "Yoğun kış yağışları ve hasat/koruma"
+      },
+      "reference_20y": {
+        "temp_c": 11.5,
+        "precip_mm": 170,
+        "delta_temp_c": 0.3,
+        "trend_note": "Ani sağanak riski ve drenaj önemi"
+      },
+      "scheduled_activities": [
+        {
+          "crop": "Narenciye & Kışlık Sebzeler",
+          "stage": "Hasat, Drenaj Kontrolü & Don Önlemleri",
+          "category": "koruma_hasat",
+          "sensitivity": "Yoğun yağış ve don"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "region_id": "karadeniz",
+      "region_name": "Karadeniz",
+      "data_status": "initial_seed",
+      "observed_avg_temp_c": 8.4,
+      "observed_precip_mm": 21.0,
+      "reference_99y": {
+        "temp_c": 7.8,
+        "precip_mm": 86,
+        "delta_temp_c": 0.6,
+        "note": "Kışa geçiş ve yağışlı dönem"
+      },
+      "reference_20y": {
+        "temp_c": 8.5,
+        "precip_mm": 84,
+        "delta_temp_c": -0.1,
+        "trend_note": "Kış sıcaklık ortalamasında yükseliş"
+      },
+      "scheduled_activities": [
+        {
+          "crop": "Fındık & Çay",
+          "stage": "Kış Bakım Planı & Toprak Koruma",
+          "category": "budama_bakim",
+          "sensitivity": "Kış soğukları"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "region_id": "ege",
+      "region_name": "Ege",
+      "data_status": "initial_seed",
+      "observed_avg_temp_c": 10.4,
+      "observed_precip_mm": 26.5,
+      "reference_99y": {
+        "temp_c": 9.6,
+        "precip_mm": 118,
+        "delta_temp_c": 0.8,
+        "note": "Kış yağışları ve koruma"
+      },
+      "reference_20y": {
+        "temp_c": 10.3,
+        "precip_mm": 110,
+        "delta_temp_c": 0.1,
+        "trend_note": "Kış yağışları ve koruma"
+      },
+      "scheduled_activities": [
+        {
+          "crop": "Zeytin & Kışlık Sebzeler",
+          "stage": "Hasat/Bakım & Toprak Koruma",
+          "category": "budama_bakim",
+          "sensitivity": "Kış yağışları"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "region_id": "marmara",
+      "region_name": "Marmara",
+      "data_status": "initial_seed",
+      "observed_avg_temp_c": 7.4,
+      "observed_precip_mm": 20.0,
+      "reference_99y": {
+        "temp_c": 6.8,
+        "precip_mm": 92,
+        "delta_temp_c": 0.6,
+        "note": "Kış yağışları ve koruma"
+      },
+      "reference_20y": {
+        "temp_c": 7.5,
+        "precip_mm": 87,
+        "delta_temp_c": -0.1,
+        "trend_note": "Kış yağışları ve drenaj kontrolü"
+      },
+      "scheduled_activities": [
+        {
+          "crop": "Kışlık Tahıllar & Meyve Bahçeleri",
+          "stage": "Kışa Giriş & Drenaj Kontrolü",
+          "category": "koruma_hasat",
+          "sensitivity": "Soğuk ve yağış"
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "region_id": "dogu_anadolu",
+      "region_name": "Doğu Anadolu",
+      "data_status": "initial_seed",
+      "observed_avg_temp_c": -3.8,
+      "observed_precip_mm": 8.0,
+      "reference_99y": {
+        "temp_c": -4.8,
+        "precip_mm": 36,
+        "delta_temp_c": 1.0,
+        "note": "Kış soğukları ve koruma"
+      },
+      "reference_20y": {
+        "temp_c": -3.9,
+        "precip_mm": 34,
+        "delta_temp_c": 0.1,
+        "trend_note": "Kış soğukları ve koruma"
+      },
+      "scheduled_activities": [
+        {
+          "crop": "Kışlık Hayvancılık & Yem/Barınak",
+          "stage": "Kış Koruma & Stok/Barınak Hazırlığı",
+          "category": "koruma_hasat",
+          "sensitivity": "Sert kış koşulları"
+        }
+      ],
+      "warnings": [
+        "20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
+      ]
+    },
+    {
+      "region_id": "guneydogu",
+      "region_name": "Güneydoğu Anadolu",
+      "data_status": "initial_seed",
+      "observed_avg_temp_c": 7.2,
+      "observed_precip_mm": 15.0,
+      "reference_99y": {
+        "temp_c": 6.4,
+        "precip_mm": 66,
+        "delta_temp_c": 0.8,
+        "note": "Kış yağışları ve nem birikimi"
+      },
+      "reference_20y": {
+        "temp_c": 7.1,
+        "precip_mm": 61,
+        "delta_temp_c": 0.1,
+        "trend_note": "Kış yağış birikimi"
+      },
+      "scheduled_activities": [
+        {
+          "crop": "Kışlık Hububat & Antep Fıstığı",
+          "stage": "Nem Birikimi Takibi & Kış Bakımı",
+          "category": "koruma_hasat",
+          "sensitivity": "Kış yağışları ve don"
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

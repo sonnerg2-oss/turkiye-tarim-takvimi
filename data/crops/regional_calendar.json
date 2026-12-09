@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "description": "7 bölge ve 12 ay bazında örnek tarımsal ürün hazırlık ve işlem takvimi",
+    "categories": [
+      "toprak_hazirligi",
+      "ekim_dikim",
+      "budama_bakim",
+      "gubreleme_sulama",
+      "koruma_hasat"
+    ]
+  },
+  "calendar": {
+    "ic_anadolu": {
+      "3": [
+        {
+          "crop": "Kışlık Buğday / Arpa",
+          "stage": "Üst Gübreleme & Erken İlkbahar Bakımı",
+          "category": "gubreleme_sulama",
+          "sensitivity": "Geç don ve kuraklık"
+        },
+        {
+          "crop": "Yemeklik Baklagiller (Nohut/Mercimek)",
+          "stage": "Tarla Hazırlığı & Erken Ekim Planı",
+          "category": "toprak_hazirligi",
+          "sensitivity": "Toprak sıcaklığı ve nem"
+        }
+      ],
+      "4": [
+        {
+          "crop": "Nohut / Mercimek / Ayçiçeği",
+          "stage": "Toprak Hazırlığı & Ekim Penceresi",
+          "category": "ekim_dikim",
+          "sensitivity": "İlkbahar yağışları ve geç don"
+        },
+        {
+          "crop": "Meyve Bahçeleri (Elma/Armut/Kiraz)",
+          "stage": "Budama Tamamlama & İlkbahar Koruma",
+          "category": "budama_bakim",
+          "sensitivity": "İlkbahar geç donları"
+        }
+      ],
+      "10": [
+        {
+          "crop": "Kışlık Buğday / Arpa",
+          "stage": "Tohum Yatağı Hazırlığı & Güzlük Ekim",
+          "category": "ekim_dikim",
+          "sensitivity": "Sonbahar yağışı ve toprak nemi"
+        }
+      ],
+      "12": [
+        {
+          "crop": "Kışlık Tahıllar & Çok Yıllık Bahçeler",
+          "stage": "Kışa Giriş Kontrolü & Drenaj/Koruma",
+          "category": "koruma_hasat",
+          "sensitivity": "Ani don ve kar örtüsü"
+        }
+      ]
+    },
+    "akdeniz": {
+      "1": [
+        {
+          "crop": "Narenciye (Portakal/Limon/Mandalin)",
+          "stage": "Hasat Devamı, Budama & Kış Bakımı",
+          "category": "budama_bakim",
+          "sensitivity": "Don ve aşırı yağış"
+        },
+        {
+          "crop": "Örtü Altı Sebze",
+          "stage": "Havalandırma, Nem Kontrolü & Hasat",
+          "category": "koruma_hasat",
+          "sensitivity": "Düşük sıcaklık ve mantar riski"
+        }
+      ],
+      "3": [
+        {
+          "crop": "Pamuk / Mısır / Yer Fıstığı",
+          "stage": "Tarla Hazırlığı & Erken Ekim Hazırlığı",
+          "category": "toprak_hazirligi",
+          "sensitivity": "Toprak sıcaklığı"
+        }
+      ],
+      "9": [
+        {
+          "crop": "Güzlük Sebze & Çilek/Narenciye",
+          "stage": "Fide/Toprak Hazırlığı & Güzlük Dikim",
+          "category": "ekim_dikim",
+          "sensitivity": "Yüksek sıcaklık ve sulama"
+        }
+      ],
+      "12": [
+        {
+          "crop": "Narenciye & Kışlık Sebzeler",
+          "stage": "Hasat, Drenaj Kontrolü & Don Önlemleri",
+          "category": "koruma_hasat",
+          "sensitivity": "Yoğun yağış ve don"
+        }
+      ]
+    },
+    "karadeniz": {
+      "2": [
+        {
+          "crop": "Fındık",
+          "stage": "Kış Sonu Budama & Bahçe Temizliği Hazırlığı",
+          "category": "budama_bakim",
+          "sensitivity": "Geç kış soğukları"
+        }
+      ],
+      "4": [
+        {
+          "crop": "Fındık & Çay",
+          "stage": "Bahçe/Toprak İşleme & Gübreleme Hazırlığı",
+          "category": "gubreleme_sulama",
+          "sensitivity": "İlkbahar don ve nem"
+        },
+        {
+          "crop": "Mısır / Fasulye",
+          "stage": "Toprak Hazırlığı",
+          "category": "toprak_hazirligi",
+          "sensitivity": "Sıcaklık ve nem"
+        }
+      ],
+      "8": [
+        {
+          "crop": "Fındık",
+          "stage": "Ana Hasat, Kurutma & Depolama Hazırlığı",
+          "category": "koruma_hasat",
+          "sensitivity": "Yağış ve yüksek nem"
+        }
+      ],
+      "12": [
+        {
+          "crop": "Fındık & Çay",
+          "stage": "Kış Bakım Planı & Toprak Koruma",
+          "category": "budama_bakim",
+          "sensitivity": "Kış soğukları"
+        }
+      ]
+    },
+    "ege": {
+      "2": [
+        {
+          "crop": "Zeytin & Bağ",
+          "stage": "Kış Budaması & Toprak İşleme",
+          "category": "budama_bakim",
+          "sensitivity": "Don ve yağış"
+        }
+      ],
+      "4": [
+        {
+          "crop": "Pamuk / Tütün / Mısır",
+          "stage": "Ekim Penceresi & Toprak Hazırlığı",
+          "category": "ekim_dikim",
+          "sensitivity": "Bahar yağışı ve sıcaklık"
+        }
+      ],
+      "8": [
+        {
+          "crop": "İncir / Üzüm / Pamuk",
+          "stage": "Hasat, Kurutma & Sulama Yönetimi",
+          "category": "koruma_hasat",
+          "sensitivity": "Aşırı sıcaklık ve nem"
+        }
+      ],
+      "12": [
+        {
+          "crop": "Zeytin & Kışlık Sebzeler",
+          "stage": "Hasat/Bakım & Toprak Koruma",
+          "category": "budama_bakim",
+          "sensitivity": "Kış yağışları"
+        }
+      ]
+    },
+    "marmara": {
+      "3": [
+        {
+          "crop": "Kışlık Buğday / Kanola",
+          "stage": "Üst Gübreleme & Erken İlkbahar Bakımı",
+          "category": "gubreleme_sulama",
+          "sensitivity": "İlkbahar nemi ve don"
+        }
+      ],
+      "4": [
+        {
+          "crop": "Ayçiçeği / Çeltik / Sebze",
+          "stage": "Toprak Hazırlığı & Ekim Dönemi",
+          "category": "ekim_dikim",
+          "sensitivity": "Bahar yağışı ve sıcaklık"
+        }
+      ],
+      "10": [
+        {
+          "crop": "Kışlık Buğday / Arpa / Kanola",
+          "stage": "Güzlük Ekim Penceresi",
+          "category": "ekim_dikim",
+          "sensitivity": "Toprak nemi ve yağış"
+        }
+      ],
+      "12": [
+        {
+          "crop": "Kışlık Tahıllar & Meyve Bahçeleri",
+          "stage": "Kışa Giriş & Drenaj Kontrolü",
+          "category": "koruma_hasat",
+          "sensitivity": "Soğuk ve yağış"
+        }
+      ]
+    },
+    "dogu_anadolu": {
+      "4": [
+        {
+          "crop": "Yazlık Tahıllar & Çayır-Mera",
+          "stage": "Kar Suyu Yönetimi & Erken Tarla Hazırlığı",
+          "category": "toprak_hazirligi",
+          "sensitivity": "Erken/geç don ve kar erimesi"
+        }
+      ],
+      "5": [
+        {
+          "crop": "Patates / Yem Bitkileri / Tahıllar",
+          "stage": "Ekim & Dikim Penceresi",
+          "category": "ekim_dikim",
+          "sensitivity": "Gece donları ve yağış"
+        }
+      ],
+      "9": [
+        {
+          "crop": "Hasat & Güzlük Hazırlık",
+          "stage": "Hasat Tamamlama & Kışa Hazırlık",
+          "category": "koruma_hasat",
+          "sensitivity": "Erken sonbahar donu"
+        }
+      ],
+      "12": [
+        {
+          "crop": "Kışlık Hayvancılık & Yem/Barınak",
+          "stage": "Kış Koruma & Stok/Barınak Hazırlığı",
+          "category": "koruma_hasat",
+          "sensitivity": "Sert kış koşulları"
+        }
+      ]
+    },
+    "guneydogu": {
+      "3": [
+        {
+          "crop": "Kırmızı Mercimek / Buğday / Antep Fıstığı",
+          "stage": "Bahar Bakımı, Gübreleme & Ekim Hazırlığı",
+          "category": "gubreleme_sulama",
+          "sensitivity": "İlkbahar yağışı ve sıcaklık"
+        }
+      ],
+      "4": [
+        {
+          "crop": "Pamuk / Mısır",
+          "stage": "Ekim Penceresi & Sulama Hazırlığı",
+          "category": "ekim_dikim",
+          "sensitivity": "Toprak nemi ve sıcaklık"
+        }
+      ],
+      "10": [
+        {
+          "crop": "Buğday / Arpa / Mercimek",
+          "stage": "Güzlük Ekim & Toprak Hazırlığı",
+          "category": "ekim_dikim",
+          "sensitivity": "Sonbahar yağışı"
+        }
+      ],
+      "12": [
+        {
+          "crop": "Kışlık Hububat & Antep Fıstığı",
+          "stage": "Nem Birikimi Takibi & Kış Bakımı",
+          "category": "koruma_hasat",
+          "sensitivity": "Kış yağışları ve don"
+        }
+      ]
+    }
+  }
+}

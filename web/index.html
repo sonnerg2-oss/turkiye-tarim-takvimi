@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGRIKNOW İndeks — Türkiye Tarımsal Süreç ve İklim Referans Takvimi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">🌿</div>
+        <div>
+          <div class="brand-title">AGRIKNOW</div>
+          <div class="brand-sub">TR İklim &amp; Tarım İndeksi</div>
+        </div>
+      </div>
+
+      <nav class="nav-group">
+        <div class="nav-label">Rapor Dönemi</div>
+        <button id="btn-weekly" class="nav-btn active" data-period="weekly">
+          <span>📅</span> Haftalık Raporlar
+        </button>
+        <button id="btn-monthly" class="nav-btn" data-period="monthly">
+          <span>🗓️</span> Aylık Raporlar
+        </button>
+      </nav>
+
+      <div class="nav-group">
+        <label class="nav-label" for="filter-archive">Arşiv Dönemi</label>
+        <select id="filter-archive" class="side-select">
+          <option value="latest">En Güncel Rapor (latest.json)</option>
+        </select>
+      </div>
+
+      <div class="nav-group">
+        <label class="nav-label" for="filter-region">Coğrafi Bölge</label>
+        <select id="filter-region" class="side-select">
+          <option value="all">Tüm Bölgeler (7 Bölge)</option>
+          <option value="ic_anadolu">İç Anadolu</option>
+          <option value="akdeniz">Akdeniz</option>
+          <option value="karadeniz">Karadeniz</option>
+          <option value="ege">Ege</option>
+          <option value="marmara">Marmara</option>
+          <option value="dogu_anadolu">Doğu Anadolu</option>
+          <option value="guneydogu">Güneydoğu Anadolu</option>
+        </select>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-title">Açık Veri Uçları</div>
+        <a href="data/reports/index.json" target="_blank">reports/index.json</a>
+        <a href="data/reports/weekly/latest.json" target="_blank">weekly/latest.json</a>
+        <a href="data/reports/monthly/latest.json" target="_blank">monthly/latest.json</a>
+        <a href="data/news/latest.json" target="_blank">news/latest.json</a>
+      </div>
+    </aside>
+
+    <div class="content-area">
+      <header class="topbar">
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="filter-search"
+            placeholder="Ürün, fenolojik aşama veya bölge ara (örn: buğday, fındık, zeytin)..."
+            aria-label="Ürün veya süreç ara"
+          />
+        </div>
+        <div class="topbar-right">
+          <div class="meta-pill" id="report-meta">İndeks yükleniyor...</div>
+          <div class="export-actions">
+            <button type="button" id="btn-export-json" class="export-btn">JSON İndir</button>
+            <button type="button" id="btn-export-csv" class="export-btn">CSV İndir</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="main-inner">
+        <section class="hero-banner">
+          <div>
+            <h1>Bölgesel Tarımsal Süreç İndeksi</h1>
+            <p>
+              99 yıllık iklim normalleri, 20 yıllık yakın dönem trendleri ve güncel hava verilerine göre
+              haftalık/aylık saha hazırlık ve risk görünümü.
+            </p>
+          </div>
+          <div class="principles">
+            <span class="principle-chip">✓ Erişilebilir İndeks</span>
+            <span class="principle-chip">📊 20 &amp; 99 Yıl Referans</span>
+            <span class="principle-chip">⚡ Statik / Offline Hazır</span>
+          </div>
+        </section>
+
+        <section class="chips-bar" id="category-chips" role="group" aria-label="Tarımsal İşlem Kategorileri">
+          <button class="chip active" data-category="all">Tümü</button>
+          <button class="chip" data-category="toprak_hazirligi">Toprak Hazırlığı</button>
+          <button class="chip" data-category="ekim_dikim">Ekim / Dikim</button>
+          <button class="chip" data-category="budama_bakim">Budama / Bakım</button>
+          <button class="chip" data-category="gubreleme_sulama">Gübreleme / Sulama</button>
+          <button class="chip" data-category="koruma_hasat">Koruma / Hasat</button>
+        </section>
+
+        <section id="cards-grid" class="cards-grid"></section>
+
+        <section class="panel-card">
+          <div class="panel-header">
+            <div>
+              <h2>99 Yıl vs. 20 Yıl Bölgesel İklim Karşılaştırması</h2>
+              <p>Seçili dönemin takvim ayı için sıcaklık normalleri, güncel sapmalar ve 20 yıllık yağış ortalaması</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Bölge</th>
+                  <th>Güncel Ort.</th>
+                  <th>99 Yıl Norm.</th>
+                  <th>20 Yıl Trend</th>
+                  <th>99 Yıl Sapma</th>
+                  <th>20 Yıl Sapma</th>
+                  <th>20 Yıl Yağış</th>
+                </tr>
+              </thead>
+              <tbody id="comparison-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel-card">
+          <div class="panel-header">
+            <div>
+              <h2>Bölgesel Tarımsal Hazırlık Takvimi (12 Aylık Matris)</h2>
+              <p>7 bölge ve 12 ay bazında kayıtlı ürün hazırlık/işlem pencereleri (detay için hücreye tıklayın)</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table calendar-matrix">
+              <thead>
+                <tr>
+                  <th>Bölge</th>
+                  <th>Oca</th>
+                  <th>Şub</th>
+                  <th>Mar</th>
+                  <th>Nis</th>
+                  <th>May</th>
+                  <th>Haz</th>
+                  <th>Tem</th>
+                  <th>Ağu</th>
+                  <th>Eyl</th>
+                  <th>Eki</th>
+                  <th>Kas</th>
+                  <th>Ara</th>
+                </tr>
+              </thead>
+              <tbody id="calendar-matrix-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel-card">
+          <div class="panel-header">
+            <div>
+              <h2>Önemli Tarımsal Haberler ve Duyurular</h2>
+              <p id="news-meta">Ulusal, popüler tarım portalları ve uluslararası RSS kaynakları</p>
+            </div>
+            <div class="news-toolbar">
+              <select id="filter-news-source" class="side-select" aria-label="Haber Kaynağı">
+                <option value="all">Tüm Haber Kaynakları</option>
+              </select>
+              <div id="news-summary-strip" class="news-summary-strip"></div>
+            </div>
+          </div>
+          <div id="news-list" class="news-list"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

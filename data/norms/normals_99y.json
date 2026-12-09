@@ -1,0 +1,465 @@
+{
+  "metadata": {
+    "reference_period": "99_years",
+    "unit_temp": "celsius",
+    "unit_precip": "mm",
+    "description": "Bölgesel uzun vadeli iklim referans normalleri (MGM/ERA5/Open-Meteo tarihsel serileriyle güncellenebilir)"
+  },
+  "regions": {
+    "ic_anadolu": {
+      "name": "İç Anadolu",
+      "months": {
+        "1": {
+          "temp_c": -0.4,
+          "precip_mm": 42,
+          "note": "Kış dinlenmesi ve derin don riski"
+        },
+        "2": {
+          "temp_c": 1.2,
+          "precip_mm": 36,
+          "note": "Kış sonu soğukları ve kar erimesi"
+        },
+        "3": {
+          "temp_c": 5.5,
+          "precip_mm": 40,
+          "note": "İlkbahar erken uyanma ve geç don hassasiyeti"
+        },
+        "4": {
+          "temp_c": 10.8,
+          "precip_mm": 48,
+          "note": "Bahar yağışları ve üst gübreleme/ekim penceresi"
+        },
+        "5": {
+          "temp_c": 15.6,
+          "precip_mm": 51,
+          "note": "Kritik gelişim ve çiçeklenme dönemi"
+        },
+        "6": {
+          "temp_c": 19.8,
+          "precip_mm": 34,
+          "note": "Yaz başlangıcı ve nem azalması"
+        },
+        "7": {
+          "temp_c": 23.1,
+          "precip_mm": 15,
+          "note": "Kurak/sıcak yaz ve hasat hazırlığı"
+        },
+        "8": {
+          "temp_c": 22.8,
+          "precip_mm": 12,
+          "note": "Yaz sonu hasat ve anız/toprak hazırlığı"
+        },
+        "9": {
+          "temp_c": 18.2,
+          "precip_mm": 18,
+          "note": "Sonbahar geçişi ve güzlük toprak işleme"
+        },
+        "10": {
+          "temp_c": 12.4,
+          "precip_mm": 31,
+          "note": "Kışlık tahıl ekim penceresi"
+        },
+        "11": {
+          "temp_c": 6.2,
+          "precip_mm": 35,
+          "note": "Çıkış ve köklenme dönemi"
+        },
+        "12": {
+          "temp_c": 1.5,
+          "precip_mm": 43,
+          "note": "Kışa giriş ve soğuklama birikimi"
+        }
+      }
+    },
+    "akdeniz": {
+      "name": "Akdeniz",
+      "months": {
+        "1": {
+          "temp_c": 9.6,
+          "precip_mm": 185,
+          "note": "Kış yağışları ve narenciye/sera dönemi"
+        },
+        "2": {
+          "temp_c": 10.4,
+          "precip_mm": 140,
+          "note": "Erken bahar hazırlıkları ve budama"
+        },
+        "3": {
+          "temp_c": 13.1,
+          "precip_mm": 92,
+          "note": "Bahar uyanışı ve erken ekimler"
+        },
+        "4": {
+          "temp_c": 16.8,
+          "precip_mm": 48,
+          "note": "Gelişim ve sulama planlaması"
+        },
+        "5": {
+          "temp_c": 21.1,
+          "precip_mm": 28,
+          "note": "Erken hasat ve yazlık ürün yönetimi"
+        },
+        "6": {
+          "temp_c": 25.4,
+          "precip_mm": 9,
+          "note": "Yaz sıcakları ve sulama yoğunluğu"
+        },
+        "7": {
+          "temp_c": 28.2,
+          "precip_mm": 3,
+          "note": "Yüksek sıcaklık ve buharlaşma"
+        },
+        "8": {
+          "temp_c": 28.0,
+          "precip_mm": 5,
+          "note": "Yaz sonu ve güzlük üretim hazırlığı"
+        },
+        "9": {
+          "temp_c": 24.3,
+          "precip_mm": 19,
+          "note": "Sonbahar ekim ve dikim başlangıcı"
+        },
+        "10": {
+          "temp_c": 19.5,
+          "precip_mm": 68,
+          "note": "Sonbahar yağışları ve fide/tohum hazırlığı"
+        },
+        "11": {
+          "temp_c": 14.2,
+          "precip_mm": 125,
+          "note": "Kışlık ürün gelişimi"
+        },
+        "12": {
+          "temp_c": 10.8,
+          "precip_mm": 182,
+          "note": "Yoğun kış yağışları ve hasat/koruma"
+        }
+      }
+    },
+    "karadeniz": {
+      "name": "Karadeniz",
+      "months": {
+        "1": {
+          "temp_c": 6.4,
+          "precip_mm": 78,
+          "note": "Kış dinlenmesi ve yüksek kesimlerde kar"
+        },
+        "2": {
+          "temp_c": 6.8,
+          "precip_mm": 62,
+          "note": "Kış sonu budama ve bakım hazırlığı"
+        },
+        "3": {
+          "temp_c": 8.9,
+          "precip_mm": 64,
+          "note": "İlkbahar uyanışı ve geç don takibi"
+        },
+        "4": {
+          "temp_c": 12.6,
+          "precip_mm": 61,
+          "note": "Bahçe bakımı, gübreleme ve toprak işleme"
+        },
+        "5": {
+          "temp_c": 16.8,
+          "precip_mm": 58,
+          "note": "Vejetatif gelişim ve nem/mantar takibi"
+        },
+        "6": {
+          "temp_c": 20.6,
+          "precip_mm": 68,
+          "note": "Meyve/tane tutumu ve bakım işlemleri"
+        },
+        "7": {
+          "temp_c": 23.1,
+          "precip_mm": 54,
+          "note": "Yaz gelişimi ve hasat öncesi hazırlık"
+        },
+        "8": {
+          "temp_c": 23.0,
+          "precip_mm": 57,
+          "note": "Ana hasat dönemi ve kurutma/depolama"
+        },
+        "9": {
+          "temp_c": 19.4,
+          "precip_mm": 72,
+          "note": "Hasat sonrası bahçe/toprak iyileştirme"
+        },
+        "10": {
+          "temp_c": 15.1,
+          "precip_mm": 98,
+          "note": "Sonbahar yağışları ve güzlük hazırlık"
+        },
+        "11": {
+          "temp_c": 10.7,
+          "precip_mm": 92,
+          "note": "Kış hazırlığı ve koruma"
+        },
+        "12": {
+          "temp_c": 7.8,
+          "precip_mm": 86,
+          "note": "Kışa geçiş ve yağışlı dönem"
+        }
+      }
+    },
+    "ege": {
+      "name": "Ege",
+      "months": {
+        "1": {
+          "temp_c": 8.2,
+          "precip_mm": 115,
+          "note": "Kış yağışları, zeytin/bağ budama hazırlığı"
+        },
+        "2": {
+          "temp_c": 9.3,
+          "precip_mm": 92,
+          "note": "Budama ve toprak işleme"
+        },
+        "3": {
+          "temp_c": 12.1,
+          "precip_mm": 68,
+          "note": "İlkbahar uyanışı ve erken ekim"
+        },
+        "4": {
+          "temp_c": 16.2,
+          "precip_mm": 45,
+          "note": "Bahar gelişimi ve hastalık/zararlı izleme"
+        },
+        "5": {
+          "temp_c": 21.0,
+          "precip_mm": 28,
+          "note": "Çiçeklenme/gelişim ve sulama başlangıcı"
+        },
+        "6": {
+          "temp_c": 25.4,
+          "precip_mm": 11,
+          "note": "Yaz sıcakları ve sulama planı"
+        },
+        "7": {
+          "temp_c": 28.1,
+          "precip_mm": 4,
+          "note": "Yüksek sıcaklık ve hasat/kurutma"
+        },
+        "8": {
+          "temp_c": 27.6,
+          "precip_mm": 5,
+          "note": "Yaz hasatları ve toprak hazırlığı"
+        },
+        "9": {
+          "temp_c": 23.4,
+          "precip_mm": 20,
+          "note": "Sonbahar başlangıcı ve hasat/ekim"
+        },
+        "10": {
+          "temp_c": 18.2,
+          "precip_mm": 48,
+          "note": "Güzlük ekim ve yağış başlangıcı"
+        },
+        "11": {
+          "temp_c": 13.1,
+          "precip_mm": 88,
+          "note": "Kışlık gelişim ve yağış birikimi"
+        },
+        "12": {
+          "temp_c": 9.6,
+          "precip_mm": 118,
+          "note": "Kış yağışları ve koruma"
+        }
+      }
+    },
+    "marmara": {
+      "name": "Marmara",
+      "months": {
+        "1": {
+          "temp_c": 5.3,
+          "precip_mm": 84,
+          "note": "Kış soğukları ve don/yağış takibi"
+        },
+        "2": {
+          "temp_c": 6.2,
+          "precip_mm": 66,
+          "note": "Kış sonu hazırlıkları"
+        },
+        "3": {
+          "temp_c": 9.1,
+          "precip_mm": 62,
+          "note": "İlkbahar uyanışı ve üst gübreleme"
+        },
+        "4": {
+          "temp_c": 13.5,
+          "precip_mm": 52,
+          "note": "Bahar ekimleri ve gelişim"
+        },
+        "5": {
+          "temp_c": 18.2,
+          "precip_mm": 42,
+          "note": "Gelişim ve nem/hastalık kontrolü"
+        },
+        "6": {
+          "temp_c": 22.4,
+          "precip_mm": 34,
+          "note": "Erken yaz ve hasat/sulama hazırlığı"
+        },
+        "7": {
+          "temp_c": 24.9,
+          "precip_mm": 24,
+          "note": "Yaz sıcakları ve hububat/meyve hasadı"
+        },
+        "8": {
+          "temp_c": 24.6,
+          "precip_mm": 26,
+          "note": "Yaz sonu hasat ve toprak işleme"
+        },
+        "9": {
+          "temp_c": 20.4,
+          "precip_mm": 45,
+          "note": "Sonbahar hazırlığı ve ekim başlangıcı"
+        },
+        "10": {
+          "temp_c": 15.2,
+          "precip_mm": 68,
+          "note": "Kışlık ekim penceresi"
+        },
+        "11": {
+          "temp_c": 10.4,
+          "precip_mm": 82,
+          "note": "Köklenme ve kışa hazırlık"
+        },
+        "12": {
+          "temp_c": 6.8,
+          "precip_mm": 92,
+          "note": "Kış yağışları ve koruma"
+        }
+      }
+    },
+    "dogu_anadolu": {
+      "name": "Doğu Anadolu",
+      "months": {
+        "1": {
+          "temp_c": -7.8,
+          "precip_mm": 34,
+          "note": "Sert kış ve derin kar örtüsü"
+        },
+        "2": {
+          "temp_c": -6.1,
+          "precip_mm": 36,
+          "note": "Kış şartlarının devamı ve planlama"
+        },
+        "3": {
+          "temp_c": -0.6,
+          "precip_mm": 44,
+          "note": "Kar erimesi başlangıcı ve don riski"
+        },
+        "4": {
+          "temp_c": 6.2,
+          "precip_mm": 62,
+          "note": "Erken bahar hazırlıkları ve nem takibi"
+        },
+        "5": {
+          "temp_c": 11.8,
+          "precip_mm": 68,
+          "note": "Bahar ekimleri ve çayır/mera gelişimi"
+        },
+        "6": {
+          "temp_c": 16.4,
+          "precip_mm": 41,
+          "note": "Kısa yaz gelişimi ve sulama"
+        },
+        "7": {
+          "temp_c": 20.5,
+          "precip_mm": 18,
+          "note": "Yaz gelişimi ve erken hasat hazırlığı"
+        },
+        "8": {
+          "temp_c": 20.2,
+          "precip_mm": 15,
+          "note": "Hasat ve güzlük hazırlık"
+        },
+        "9": {
+          "temp_c": 15.4,
+          "precip_mm": 22,
+          "note": "Sonbahar ekimleri ve hasat tamamlama"
+        },
+        "10": {
+          "temp_c": 9.1,
+          "precip_mm": 45,
+          "note": "Erken don riski ve kışa hazırlık"
+        },
+        "11": {
+          "temp_c": 2.1,
+          "precip_mm": 42,
+          "note": "Kışa giriş ve don uyarısı"
+        },
+        "12": {
+          "temp_c": -4.8,
+          "precip_mm": 36,
+          "note": "Kış soğukları ve koruma"
+        }
+      }
+    },
+    "guneydogu": {
+      "name": "Güneydoğu Anadolu",
+      "months": {
+        "1": {
+          "temp_c": 4.2,
+          "precip_mm": 68,
+          "note": "Kış yağışları ve toprak nem birikimi"
+        },
+        "2": {
+          "temp_c": 6.4,
+          "precip_mm": 62,
+          "note": "Kış sonu hazırlıkları ve gübreleme"
+        },
+        "3": {
+          "temp_c": 11.1,
+          "precip_mm": 58,
+          "note": "İlkbahar uyanışı ve ekim hazırlığı"
+        },
+        "4": {
+          "temp_c": 16.6,
+          "precip_mm": 46,
+          "note": "Bahar gelişimi ve pamuk/hububat takibi"
+        },
+        "5": {
+          "temp_c": 22.8,
+          "precip_mm": 26,
+          "note": "Sıcaklık artışı ve sulama/hasat hazırlığı"
+        },
+        "6": {
+          "temp_c": 28.9,
+          "precip_mm": 5,
+          "note": "Kurak/sıcak yaz ve hasat dönemi"
+        },
+        "7": {
+          "temp_c": 32.8,
+          "precip_mm": 1,
+          "note": "Aşırı sıcaklık ve yüksek su ihtiyacı"
+        },
+        "8": {
+          "temp_c": 32.1,
+          "precip_mm": 2,
+          "note": "Yaz sonu ve hasat/toprak işleme"
+        },
+        "9": {
+          "temp_c": 27.1,
+          "precip_mm": 7,
+          "note": "Sonbahar hazırlığı ve toprak işleme"
+        },
+        "10": {
+          "temp_c": 20.1,
+          "precip_mm": 34,
+          "note": "Güzlük ekim penceresi"
+        },
+        "11": {
+          "temp_c": 12.2,
+          "precip_mm": 52,
+          "note": "Kışlık çıkış ve gelişim"
+        },
+        "12": {
+          "temp_c": 6.4,
+          "precip_mm": 66,
+          "note": "Kış yağışları ve nem birikimi"
+        }
+      }
+    }
+  }
+}

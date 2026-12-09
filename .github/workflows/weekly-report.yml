@@ -1,0 +1,44 @@
+name: Haftalık Tarımsal Süreç ve İndeks Raporu
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-weekly-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu Klonla
+        uses: actions/checkout@v4
+
+      - name: Python Kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Bağımlılıkları Yükle
+        run: pip install requests
+
+      - name: Haftalık Tarımsal Raporu Üret
+        run: python scripts/analyze_agriculture.py --period weekly
+
+      - name: Markdown Bülten ve README Güncelle
+        run: python scripts/generate_markdown.py --period weekly
+
+      - name: Dış Kaynak Tarımsal Haberleri Çek
+        run: python scripts/fetch_news.py
+
+      - name: Rapor Arşiv İndeksini Güncelle
+        run: python scripts/update_index.py
+
+      - name: Değişiklikleri Repoya Kaydet (Commit & Push)
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "Agriknow Bot"
+          git add data/reports/ data/news/ README.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore(index): Haftalık rapor, haberler ve indeks güncellendi ($(date +'%Y-%m-%d'))"
+          git push

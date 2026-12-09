@@ -1,0 +1,41 @@
+name: GitHub Pages Dağıtımı
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'data/**'
+      - 'web/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Depoyu Klonla
+        uses: actions/checkout@v4
+
+      - name: Güncel Veri Dosyalarını Web Dizinine Aktar
+        run: |
+          mkdir -p web/data/reports web/data/crops web/data/norms web/data/news
+          cp -r data/reports/* web/data/reports/ || true
+          cp -r data/crops/* web/data/crops/ || true
+          cp -r data/norms/* web/data/norms/ || true
+          cp -r data/news/* web/data/news/ || true
+
+      - name: Pages Artifact Yükle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'web'
+
+      - name: GitHub Pages Yayını
+        id: deployment
+        uses: actions/deploy-pages@v4
