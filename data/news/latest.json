@@ -1,20 +1,23 @@
 {
-  "updated_at_utc": "2026-12-09T16:10:59Z",
+  "updated_at_utc": "2026-12-10T11:02:25Z",
   "count": 35,
-  "last_7d_count": 1,
+  "last_7d_count": 2,
   "by_source": {
     "TarımTürk — Hayvancılık": 15,
-    "Sabah": 2,
-    "MİA Haber": 1,
-    "Yeni Şafak": 2,
+    "Sabah": 1,
     "Tarım Dünyası": 1,
+    "United Nations Development Programme": 1,
+    "MİA Haber": 1,
+    "TRT Haber": 1,
+    "Yeni Şafak": 1,
     "Gıda Bülteni": 1,
     "Haberton": 1,
-    "Gazete Vatan": 2,
     "Anka Haber": 1,
+    "Gazete Vatan": 1,
+    "Hürriyet": 1,
+    "BirGün Gazetesi": 2,
     "agronews.com.tr": 1,
     "A Haber": 1,
-    "BirGün Gazetesi": 2,
     "TarımTR": 1,
     "Ekonomi Gazetesi": 1,
     "Odatv": 1,
@@ -22,6 +25,17 @@
     "Türkiye Ziraat Odaları Birliği": 1
   },
   "items": [
+    {
+      "title": "Çin, Türkiye'den kanatlı eti ve ürünleri ihracatındaki kısıtlamaları kaldırdı",
+      "summary": "Çin, Türkiye'den kanatlı eti ve ürünleri ihracatında uyguladığı kısıtlamaları kaldırdı. Tarım ve Orman Bakanı Yumaklı, \"Dünyanın en büyük pazarlarından birinin kapılarını yeniden sektörümüze açtık\" sözleriyle gelişmeyi duyurdu.",
+      "link": "https://www.tarimturk.com.tr/haber-cin-turkiyeden-kanatli-eti-ve-urunleri-ihracatindaki-kisitlamalari-kaldirdi-5853.html",
+      "published_at": "Thu, 10 Dec 2026 07:09:02 +0000",
+      "source": "TarımTürk — Hayvancılık",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
     {
       "title": "Türkiye'nin yumurta üretimi yüzde 20 arttı",
       "summary": "Tarım ve Orman Bakan Yardımcısı Ahmet Gümen, Türkiye'nin yumurta üretiminde dünyada 9'uncu, Avrupa'da ise 2'nci sırada yer aldığını belirterek, üretimin geçen yıla göre yüzde 20 arttığını söyledi.",
@@ -177,44 +191,11 @@
       "category": "gubreleme_sulama"
     },
     {
-      "title": "USK çiğ süt tavsiye satış fiyatını 2,08 TL artırdı",
-      "summary": "Ulusal Süt Konseyi (USK), yüzde 3,6 yağ ve yüzde 3,2 protein içeriğine sahip çiğ inek sütü için tavsiye satış fiyatını 22,22 TL'den 24,30 TL'ye yükselttiğini açıkladı.",
-      "link": "https://www.tarimturk.com.tr/haber-usk-cig-sut-tavsiye-satis-fiyatini-208-tl-artirdi-5752.html",
-      "published_at": "Mon, 04 May 2026 07:05:06 +0000",
-      "source": "TarımTürk — Hayvancılık",
-      "regions": [
-        "all"
-      ],
-      "category": "budama_bakim"
-    },
-    {
       "title": "Besler’in SAFER projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95’i aştı",
       "summary": "Besler’in SAFER projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95’i aştı Sabah",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZDFoVFUxWEpqTVBKSTJxekdwcFhQelJDZE43YVNPdEl1a3dLam13bGZtTGNFbWRWOWMxakVLUEJHcjhycUlfUlBJOEI1Z05DSXNWb2tGdUNpVnUtU1hPanpOaVdNMUx5SEN3Y1lQMlRkVTd1MDRlYWsxZThITzB1NDZCZGswMDRhRFk4T3lHdVJ6b1V4NmpCUDk1UXoyakNyZk0zSldRTlEwQXVRSWJfS2NXWUY2bGQzUlEtbjBsdDlxbmNhYmfSAcgBQVVfeXFMT25MdHNIZmgwMS1DNEhSZko2MU9rREU1S21RNGtlcXlMQ2E4bGZEZGtpYmR1MldoeTV2V09sbGxsT0MyWGViTjRhbHBGRnVrQ1hvaG00RWR2VjQ5QnFlcHZYZmVxdjhGSEdPNHI3NktRa3M4dEF0QTZkZnh2d2Y2SVRtUjFZQzRCNXlTS0ZFc2N6ek16ckw4VDlZeFFFUndaVS12RVBCWm9zQ2FhcXFFeVd5WW8zTS0zQ1I4TEtxYVduRlVhRkYzZHA?oc=5",
       "published_at": "Thu, 03 Dec 2026 12:51:26 GMT",
       "source": "Sabah",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "Türkiye'nin hububat üretim merkezinde hasat başladı",
-      "summary": "Türkiye'nin hububat üretim merkezinde hasat başladı MİA Haber",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlp0Q2FlRXBxcXctd0ZXTU1NOE1MZVpGMDBwYW1ZUEEwSnBOdkdKN3ZYX0RhS2dmQnBhdVowZWpEemZzRGtnclFLYm0wdGhwRTRJTTBSY3JKQUJnTVl3VmUwR3NHRHdZZ1VsazQ0dWxnNGlCdzJBblJILXIzREZ2aEtJTmJVbzJsaDQyaXFXMmQ?oc=5",
-      "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "source": "MİA Haber",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "Yerli tarım dronuna hasat ürünlerini taşıma sistemi eklendi | Tarım ve Gıda Haberleri",
-      "summary": "Yerli tarım dronuna hasat ürünlerini taşıma sistemi eklendi | Tarım ve Gıda Haberleri Yeni Şafak",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0duNHI3M3BDbFc4UlpQRXFsWlQ5WER0WEVEZUR0eHM2WFhtN0R5VmtiQ0pjZ2daTFFaOU5xYmxIRzQzWFQ1ZmpvRW9FWV9kb0tSb3ZXVWNLTmk1X0dOeXhuMXF0NDZTeUNfbnFFaE13OGhkLW5OSjBsQ3lhU245azJucjEzbzNlLWRXMFkzbDh6X0lPQjIzQmFlSUlRT2ZRWkRfOThVR0t6alAx?oc=5",
-      "published_at": "Wed, 25 Nov 2026 12:53:47 GMT",
-      "source": "Yeni Şafak",
       "regions": [
         "all"
       ],
@@ -228,6 +209,50 @@
       "source": "Tarım Dünyası",
       "regions": [
         "ege"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "Anadolu Efes ve UNDP Türkiye Ortaklığında Döngüsel Ekonomi Kadının Güçlenmesiyle Buluşuyor",
+      "summary": "Anadolu Efes ve UNDP Türkiye Ortaklığında Döngüsel Ekonomi Kadının Güçlenmesiyle Buluşuyor United Nations Development Programme",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRE1hN19GZndtLV9MUDEzM24tLWk4dEN3MjhBTmZsUHltUGt2YnU5QzVmcENxVXN1dHZnQ1o0UDZIVGlUbVZHc1NaSGk2Vm85N0swbzAwVnJEdFNQMDAxbjdFbXJGdGZYcmpaWXd2RkhjSnVIOVd1NjJEcm1jRWlLYlpDVno4ZkNheTQzY1R1dW96Sm5HVHRhaGs5aWVsdERLb0staTAzbG1oWlFycGw1THQ1R1RDdlJqekx1anhYTFVqSFd6WUstblNuVHlfcFpYTmhV?oc=5",
+      "published_at": "Thu, 21 May 2026 07:00:00 GMT",
+      "source": "United Nations Development Programme",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
+      "title": "Türkiye'nin hububat üretim merkezinde hasat başladı",
+      "summary": "Türkiye'nin hububat üretim merkezinde hasat başladı MİA Haber",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlp0Q2FlRXBxcXctd0ZXTU1NOE1MZVpGMDBwYW1ZUEEwSnBOdkdKN3ZYX0RhS2dmQnBhdVowZWpEemZzRGtnclFLYm0wdGhwRTRJTTBSY3JKQUJnTVl3VmUwR3NHRHdZZ1VsazQ0dWxnNGlCdzJBblJILXIzREZ2aEtJTmJVbzJsaDQyaXFXMmQ?oc=5",
+      "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "MİA Haber",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "Gençlerden tarımsal üretime destek: 'Gönüllü Hasat Etkinliği' takvimi belli oldu",
+      "summary": "Gençlerden tarımsal üretime destek: 'Gönüllü Hasat Etkinliği' takvimi belli oldu TRT Haber",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb25ITEZJTUxKVVctOExLTG9sVWxyNGxOSFphbWlEOXF3clFjRGFUZlJ4Uk5NR2Q4aFJnQUtaTmxNbngtUDZqMVdBR3NONGg0SHEtVktoc1h2OG0xbkRITzZsb2ZPcXZLbFRuZzllMHZVQVVWNV9EXzFuaFAzMEpIWEkyVEEyUjF5dW9UT2h0Z2huRGotQ1VqSGZCdTh4b0RTb0R2c0toWHRQYWhYLV9Mbzk1SFhvaWItd2c1MXJTUEgwRnFHTGJJ?oc=5",
+      "published_at": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "source": "TRT Haber",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
+      "title": "Yerli tarım dronuna hasat ürünlerini taşıma sistemi eklendi | Tarım ve Gıda Haberleri",
+      "summary": "Yerli tarım dronuna hasat ürünlerini taşıma sistemi eklendi | Tarım ve Gıda Haberleri Yeni Şafak",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0duNHI3M3BDbFc4UlpQRXFsWlQ5WER0WEVEZUR0eHM2WFhtN0R5VmtiQ0pjZ2daTFFaOU5xYmxIRzQzWFQ1ZmpvRW9FWV9kb0tSb3ZXVWNLTmk1X0dOeXhuMXF0NDZTeUNfbnFFaE13OGhkLW5OSjBsQ3lhU245azJucjEzbzNlLWRXMFkzbDh6X0lPQjIzQmFlSUlRT2ZRWkRfOThVR0t6alAx?oc=5",
+      "published_at": "Wed, 25 Nov 2026 12:53:47 GMT",
+      "source": "Yeni Şafak",
+      "regions": [
+        "all"
       ],
       "category": "koruma_hasat"
     },
@@ -254,6 +279,17 @@
       "category": "koruma_hasat"
     },
     {
+      "title": "Çatalca'da \"Hasat Bayramı\" sevinci... Nuri Aslan: Fideden tohumluğa, yemden gübreye, çiftçimizin traktörüne can suyu olan mazot desteğine kadar 667 milyon liralık nakdi destek sağladık",
+      "summary": "Çatalca'da \"Hasat Bayramı\" sevinci... Nuri Aslan: Fideden tohumluğa, yemden gübreye, çiftçimizin traktörüne can suyu olan mazot desteğine kadar 667 milyon liralık nakdi destek sağladık Anka Haber",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORzUtV0w5MzJycjhPT2tVNTM4dTR4MXdmZmZicW1ORmt3MEptZTc5SUZwNmtodlRiN1diTEZPSGxTSGRwZ0Y4bEZRWkwzZDM1VDhveE5lb1kxQ000Y2o1d04zSG9oSmVMbDlhWnpvYURnbEh0Qm91eDZPSXpaUEU1TDctd1NaZ215R1R5OEFFMmFMOGlSTTFsdnYyeHlVNF9iRnpKa3VlRHJJNnU5Rm5oeTUtbnFfUHE5QW1UaWxVTGZzTG9hcVRXLURqX1MyQllPQkhFcDIwY3hsU0ludzRUbnpUMGl5aGZrZGtGY1kzZzBhNUpIVmlsOWR2dDJ4anctNXlwcXFmS2JqNElOWjFUQnJhNkxxRzlFeEljUThFVHR6Y0F4MlJBT2xJY2Z5UzZVc1lJR3hncWY?oc=5",
+      "published_at": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "source": "Anka Haber",
+      "regions": [
+        "all"
+      ],
+      "category": "ekim_dikim"
+    },
+    {
       "title": "Türkiye'nin önemli tarım merkezlerinden Muş Ovası'nda hasat başladı: Şehrin ekonomisine 165 milyon liralık katkı bekleniyor",
       "summary": "Türkiye'nin önemli tarım merkezlerinden Muş Ovası'nda hasat başladı: Şehrin ekonomisine 165 milyon liralık katkı bekleniyor Gazete Vatan",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNmF1UHZUM19HdkpEUFJaUTlObUUwb3BJVE92WTJNaVZnLVAtOUZfX05aOWc2WHdKaW1oSWgxaWhZYUFGbkgwS3Q5LVI4eDREWTZOM09pYUFEekxxVW1qWDlLRUdSR2lyTFYxd0xLNHFjX2lkUjB3NG1wQlBTbzNpSHg3ZWttc3ljdjlKWjhpbFRtMjJSVlM4V0VETzBLb3N3WWVMMXdBQTMzTkVrUzN6eHhLMGZXdmpEZ1JxcUdQUnE3TWowS2pwUHNXLXZXbGhfeUtpMU9PUTc4cW5ZenZuRGRXSS1DcFRybnl2eXJ5YlhIc1hXRnc?oc=5",
@@ -265,15 +301,26 @@
       "category": "koruma_hasat"
     },
     {
-      "title": "Çatalca'da \"Hasat Bayramı\" sevinci... Nuri Aslan: Fideden tohumluğa, yemden gübreye, çiftçimizin traktörüne can suyu olan mazot desteğine kadar 667 milyon liralık nakdi destek sağladık",
-      "summary": "Çatalca'da \"Hasat Bayramı\" sevinci... Nuri Aslan: Fideden tohumluğa, yemden gübreye, çiftçimizin traktörüne can suyu olan mazot desteğine kadar 667 milyon liralık nakdi destek sağladık Anka Haber",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORzUtV0w5MzJycjhPT2tVNTM4dTR4MXdmZmZicW1ORmt3MEptZTc5SUZwNmtodlRiN1diTEZPSGxTSGRwZ0Y4bEZRWkwzZDM1VDhveE5lb1kxQ000Y2o1d04zSG9oSmVMbDlhWnpvYURnbEh0Qm91eDZPSXpaUEU1TDctd1NaZ215R1R5OEFFMmFMOGlSTTFsdnYyeHlVNF9iRnpKa3VlRHJJNnU5Rm5oeTUtbnFfUHE5QW1UaWxVTGZzTG9hcVRXLURqX1MyQllPQkhFcDIwY3hsU0ludzRUbnpUMGl5aGZrZGtGY1kzZzBhNUpIVmlsOWR2dDJ4anctNXlwcXFmS2JqNElOWjFUQnJhNkxxRzlFeEljUThFVHR6Y0F4MlJBT2xJY2Z5UzZVc1lJR3hncWY?oc=5",
-      "published_at": "Mon, 03 Aug 2026 07:00:00 GMT",
-      "source": "Anka Haber",
+      "title": "Türkiye'nin en bereketli tarım arazilerinde hasat başladı: Kilosu 25 liradan satılıyor",
+      "summary": "Türkiye'nin en bereketli tarım arazilerinde hasat başladı: Kilosu 25 liradan satılıyor Hürriyet",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbF9KeF9vLXlPS19BUUZoSzJnNEEyeHZfU09iRVEzZ2hYcUl6MmNSaW1YTndWdEZHeTJGenhKZnlaZHM2WWdPRWx1QndvSWJJdUZocVpxOUduUmsyQmNnbWQ0Y1ZIYm1rR0hDclJSRWVjYV8wMEZPbTluUk5Oc0poVVdhX0VSN0xSS2dsQzIxZjNoMFg1eXJONHA4ejhhTFdiS2dBekZfb2xtUWxSZlZVLU9yaENzSmViUExRSzg3MzFIRGtnbi1J?oc=5",
+      "published_at": "Thu, 21 May 2026 07:00:00 GMT",
+      "source": "Hürriyet",
       "regions": [
         "all"
       ],
-      "category": "ekim_dikim"
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "Zeytin üreticileri destek talep etti: Hasat maliyetleri belimizi büküyor",
+      "summary": "Zeytin üreticileri destek talep etti: Hasat maliyetleri belimizi büküyor BirGün Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3RtcFRIVEYwbUJxQlZXSkhNZUREQ2FOa2ozU0VMTzM3cXFlLVRTR2c1VkVIb1pIWWFpS2dVcHl4RndOdzZ2TGFIMk44dzIzUGJ2Zy1qZW0wemxwUHhfU0NWUElma3NzcG9LUnYyRnV4a0tvWG5FOXQ2TFJvUUtwTElEMl9vRWdZcENEN0hGX1hpUUVqT09wZDd6Z1pSMFM2ZnVRU2RQc0lRcGs?oc=5",
+      "published_at": "Mon, 13 Jul 2026 07:00:00 GMT",
+      "source": "BirGün Gazetesi",
+      "regions": [
+        "ege"
+      ],
+      "category": "gubreleme_sulama"
     },
     {
       "title": "Selendi’nin “Yeşil Altın”ında hasat zamanı",
@@ -298,28 +345,6 @@
       "category": "koruma_hasat"
     },
     {
-      "title": "Zeytin üreticileri destek talep etti: Hasat maliyetleri belimizi büküyor",
-      "summary": "Zeytin üreticileri destek talep etti: Hasat maliyetleri belimizi büküyor BirGün Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3RtcFRIVEYwbUJxQlZXSkhNZUREQ2FOa2ozU0VMTzM3cXFlLVRTR2c1VkVIb1pIWWFpS2dVcHl4RndOdzZ2TGFIMk44dzIzUGJ2Zy1qZW0wemxwUHhfU0NWUElma3NzcG9LUnYyRnV4a0tvWG5FOXQ2TFJvUUtwTElEMl9vRWdZcENEN0hGX1hpUUVqT09wZDd6Z1pSMFM2ZnVRU2RQc0lRcGs?oc=5",
-      "published_at": "Mon, 13 Jul 2026 07:00:00 GMT",
-      "source": "BirGün Gazetesi",
-      "regions": [
-        "ege"
-      ],
-      "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Türkiye'nin tarım merkezinde hasat başladı! Fiyatı 40 liradan 20 liraya düştü",
-      "summary": "Türkiye'nin tarım merkezinde hasat başladı! Fiyatı 40 liradan 20 liraya düştü Gazete Vatan",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZl94d09oY0NCZ1Roa1Q4SEVHMkZFaHBJTUlLMlowR0pvUkhYSjJUMTBrcXYwX1NJVTZjX1Q5WmNEUVVOSkUzQ3FCRy1SN1dQc0dxaG5tTk95cWpPRUxhZHZycWtNS0l2eWYwNWxteEQ2UEc2YjJUX0lidVp4Yi01Z2RFaUFuMHM3UVVJSE1HQ1g4YngtNGw5Y2I1YnZoUnFIdW8zSFRJeEtkMXNydjRJWXpkZXpWRWZMaWc?oc=5",
-      "published_at": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "source": "Gazete Vatan",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
       "title": "TMO’dan Rekor Alım: 21 Günde 1 Milyon Ton Ürün Alındı",
       "summary": "TMO’dan Rekor Alım: 21 Günde 1 Milyon Ton Ürün Alındı TarımTR",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUnNaRkpGLUQyUzNjU0laRlpaLUQzYW05aGM3RTdNR3FYWUlNNXFsdUxFYWxObTFSWlg5aTR1ZWY2OUJZMlBfQm5KYS0xMUxrTHhXcFY3VUkzb0JpU3dTN0FOel8zR05hbUJTRm5Qaml3dktJUHhjYkd2T1RMUFQ5aQ?oc=5",
@@ -329,28 +354,6 @@
         "all"
       ],
       "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Bayburt'taki \"Harman Şenliği\"nde geleneksel tarım aletleriyle hasat yapıldı",
-      "summary": "Bayburt'taki \"Harman Şenliği\"nde geleneksel tarım aletleriyle hasat yapıldı Yeni Şafak",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnpQUDFSNkVHR1VnQ25CTmlsTGFzQmx0Ny1PQ1pLX3NSZGJkVVl4ejRUMTFxVXFYbk96Wm00ODNHanQzUGMxdW5halU5UW9LdWdiWTM2UnRnRURSdTZBT1FFYTYwUDJISWItbHhnUXA3aDdaeU9pZE9iVXF1TTlkWGdaMXVwTnF1RVZWY0YtcG9FaUxwcFV1cE9uU21OSldTd2JxM2lnSlV1c3F5cTUzNkhn?oc=5",
-      "published_at": "Mon, 03 Aug 2026 07:00:00 GMT",
-      "source": "Yeni Şafak",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "Bakan Yumaklı’dan rekor hasat müjdesi!",
-      "summary": "Bakan Yumaklı’dan rekor hasat müjdesi! Sabah",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVTY0dHJOSVk0enVjUVdJOWhfWWZ4Mjcxb3RIWTY1d3VtY1FOa2xfenUzT1UwSUhwVGdqX1JVUEtXN2ZyUUFPTWQ3Sk1KQ19DS1hDM1BiZU5OMl9taUxNQTF3bm5xdWV4Q2lhZmVTaVRvRFZPYWVwUkNlZERzemk2dNIBgwFBVV95cUxNdFNGcERuaXo4MmZQUjgxLXVxb2htRjVTaUdTUWh2TFdIQWhzcUlGRGZmLXJvODRHbEtWUTBLUUZZUk5Ed2xESXUxblV6cGQzRkEyUW53RXF4cDV2THNneTViRGJBcWlVMjUzR2ljVWMyYkswZHBudTJGSjhVYWprdE41TQ?oc=5",
-      "published_at": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "source": "Sabah",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
     },
     {
       "title": "5 üründe rekolte yüksek, fiyat geçen yılın altında",

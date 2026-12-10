@@ -1,7 +1,8 @@
-name: Aylık Tarımsal Süreç ve İndeks Raporu
+name: Aylık Tarımsal Süreç, ERA5 ve İndeks Raporu
 
 on:
   schedule:
+    # Her ayın 1'inde Türkiye saatiyle 06:00'da (UTC 03:00) çalışır
     - cron: '0 3 1 * *'
   workflow_dispatch:
 
@@ -9,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  generate-monthly-index:
+  generate-monthly-report:
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu Klonla
@@ -21,21 +22,15 @@ jobs:
           python-version: '3.11'
 
       - name: Bağımlılıkları Yükle
-        run: pip install requests
+        run: pip install requests pandas
 
-      - name: Aylık Tarımsal Raporu Üret
-        run: python scripts/analyze_agriculture.py --period monthly
-
-      - name: Dış Kaynak Tarımsal Haberleri Çek
-        run: python scripts/fetch_news.py
-
-      - name: Rapor Arşiv İndeksini Güncelle
-        run: python scripts/update_index.py
+      - name: AGRIKNOW v2 Aylık Hattını ve ERA5 Senkronunu Çalıştır
+        run: python scripts/run_pipeline.py --period monthly --sync-era5
 
       - name: Değişiklikleri Repoya Kaydet (Commit & Push)
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "Agriknow Bot"
-          git add data/reports/ data/news/
-          git diff --quiet && git diff --staged --quiet || git commit -m "chore(index): Aylık rapor, haberler ve indeks güncellendi ($(date +'%Y-%m'))"
+          git add data/ README.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore(monthly): AGRIKNOW v2 aylık rapor ve ERA5 normalleri güncellendi ($(date +'%Y-%m-%d'))"
           git push

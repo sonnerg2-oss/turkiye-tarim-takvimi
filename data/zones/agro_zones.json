@@ -1,0 +1,327 @@
+{
+  "metadata": {
+    "schema_version": "1.0.0",
+    "description": "Türkiye 7 coğrafi bölgesi ve öncelikli agro-ekolojik tarım havzaları tanım dosyası",
+    "coordinate_system": "WGS84"
+  },
+  "regions": {
+    "ic_anadolu": {
+      "name": "İç Anadolu",
+      "climate_class": "Yarı Kurak Karasal",
+      "sub_zones": [
+        {
+          "zone_id": "konya_kapali_havzasi",
+          "name": "Konya Kapalı Havzası",
+          "provinces": [
+            "Konya",
+            "Karaman",
+            "Aksaray",
+            "Niğde"
+          ],
+          "lat": 37.87,
+          "lon": 32.48,
+          "elevation_m": 1016,
+          "primary_crops": [
+            "bugday",
+            "arpa",
+            "seker_pancari",
+            "misir",
+            "nohut"
+          ]
+        },
+        {
+          "zone_id": "orta_kizilirmak_sakarya",
+          "name": "Orta Kızılırmak & Yukarı Sakarya",
+          "provinces": [
+            "Ankara",
+            "Eskişehir",
+            "Kırıkkale",
+            "Yozgat",
+            "Kayseri"
+          ],
+          "lat": 39.92,
+          "lon": 32.85,
+          "elevation_m": 890,
+          "primary_crops": [
+            "bugday",
+            "arpa",
+            "nohut",
+            "mercimek",
+            "aycicegi"
+          ]
+        }
+      ]
+    },
+    "akdeniz": {
+      "name": "Akdeniz",
+      "climate_class": "Tipik Akdeniz",
+      "sub_zones": [
+        {
+          "zone_id": "cukurova",
+          "name": "Çukurova Havzası",
+          "provinces": [
+            "Adana",
+            "Mersin",
+            "Osmaniye",
+            "Hatay"
+          ],
+          "lat": 37.0,
+          "lon": 35.32,
+          "elevation_m": 25,
+          "primary_crops": [
+            "misir",
+            "narenciye",
+            "pamuk",
+            "bugday",
+            "yer_fistigi"
+          ]
+        },
+        {
+          "zone_id": "bati_akdeniz_kiyi",
+          "name": "Batı Akdeniz Kıyı & Sera Kuşağı",
+          "provinces": [
+            "Antalya",
+            "Mersin (Batı)",
+            "Isparta",
+            "Burdur"
+          ],
+          "lat": 36.89,
+          "lon": 30.71,
+          "elevation_m": 40,
+          "primary_crops": [
+            "narenciye",
+            "ortu_alti_sebze",
+            "elma",
+            "nar"
+          ]
+        }
+      ]
+    },
+    "karadeniz": {
+      "name": "Karadeniz",
+      "climate_class": "Ilıman Nemli Karadeniz",
+      "sub_zones": [
+        {
+          "zone_id": "dogu_karadeniz_kiyi",
+          "name": "Doğu Karadeniz Kıyı Kuşağı",
+          "provinces": [
+            "Ordu",
+            "Giresun",
+            "Trabzon",
+            "Rize",
+            "Artvin"
+          ],
+          "lat": 40.98,
+          "lon": 37.88,
+          "elevation_m": 120,
+          "primary_crops": [
+            "findik",
+            "cay",
+            "kivi",
+            "misir"
+          ]
+        },
+        {
+          "zone_id": "orta_karadeniz_ic",
+          "name": "Orta Karadeniz Ovaları (Bafra–Çarşamba)",
+          "provinces": [
+            "Samsun",
+            "Amasya",
+            "Tokat",
+            "Sinop"
+          ],
+          "lat": 41.28,
+          "lon": 36.33,
+          "elevation_m": 15,
+          "primary_crops": [
+            "findik",
+            "celtik",
+            "misir",
+            "seker_pancari",
+            "sebze"
+          ]
+        }
+      ]
+    },
+    "ege": {
+      "name": "Ege",
+      "climate_class": "Akdeniz — İç Ege Geçiş",
+      "sub_zones": [
+        {
+          "zone_id": "gediz_buyuk_menderes",
+          "name": "Gediz & Büyük Menderes Havzaları",
+          "provinces": [
+            "Aydın",
+            "Manisa",
+            "İzmir",
+            "Denizli",
+            "Muğla"
+          ],
+          "lat": 37.84,
+          "lon": 27.84,
+          "elevation_m": 65,
+          "primary_crops": [
+            "zeytin",
+            "uzum",
+            "incir",
+            "pamuk",
+            "misir"
+          ]
+        },
+        {
+          "zone_id": "ic_ege_gecis",
+          "name": "İç Ege Geçiş Kuşağı",
+          "provinces": [
+            "Afyonkarahisar",
+            "Kütahya",
+            "Uşak"
+          ],
+          "lat": 38.75,
+          "lon": 30.54,
+          "elevation_m": 1020,
+          "primary_crops": [
+            "bugday",
+            "arpa",
+            "patates",
+            "hashas",
+            "visne"
+          ]
+        }
+      ]
+    },
+    "marmara": {
+      "name": "Marmara",
+      "climate_class": "Geçiş (Akdeniz–Karadeniz–Karasal)",
+      "sub_zones": [
+        {
+          "zone_id": "trakya_ergene",
+          "name": "Trakya & Ergene Havzası",
+          "provinces": [
+            "Tekirdağ",
+            "Edirne",
+            "Kırklareli"
+          ],
+          "lat": 41.18,
+          "lon": 27.51,
+          "elevation_m": 110,
+          "primary_crops": [
+            "aycicegi",
+            "bugday",
+            "celtik",
+            "kanola"
+          ]
+        },
+        {
+          "zone_id": "guney_marmara",
+          "name": "Güney Marmara Meyve & Zeytin Kuşağı",
+          "provinces": [
+            "Bursa",
+            "Balıkesir",
+            "Çanakkale",
+            "Yalova"
+          ],
+          "lat": 40.18,
+          "lon": 29.06,
+          "elevation_m": 155,
+          "primary_crops": [
+            "zeytin",
+            "seftali",
+            "domates",
+            "bugday",
+            "misir"
+          ]
+        }
+      ]
+    },
+    "dogu_anadolu": {
+      "name": "Doğu Anadolu",
+      "climate_class": "Sert Karasal / Yüksek Yayla",
+      "sub_zones": [
+        {
+          "zone_id": "yukari_firat_malatya",
+          "name": "Yukarı Fırat & Malatya Havzası",
+          "provinces": [
+            "Malatya",
+            "Elazığ",
+            "Erzincan",
+            "Tunceli"
+          ],
+          "lat": 38.35,
+          "lon": 38.31,
+          "elevation_m": 950,
+          "primary_crops": [
+            "kayisi",
+            "uzum",
+            "bugday",
+            "yem_bitkileri"
+          ]
+        },
+        {
+          "zone_id": "erzurum_kars_platosu",
+          "name": "Erzurum–Kars Yüksek Platosu",
+          "provinces": [
+            "Erzurum",
+            "Kars",
+            "Ağrı",
+            "Ardahan",
+            "Van"
+          ],
+          "lat": 39.9,
+          "lon": 41.27,
+          "elevation_m": 1850,
+          "primary_crops": [
+            "yazlik_bugday",
+            "arpa",
+            "patates",
+            "yem_bitkileri"
+          ]
+        }
+      ]
+    },
+    "guneydogu": {
+      "name": "Güneydoğu Anadolu",
+      "climate_class": "Kurak / Sıcak Karasal (GAP)",
+      "sub_zones": [
+        {
+          "zone_id": "gap_harran_firat",
+          "name": "GAP — Harran & Fırat Havzası",
+          "provinces": [
+            "Şanlıurfa",
+            "Gaziantep",
+            "Adıyaman",
+            "Kilis"
+          ],
+          "lat": 37.16,
+          "lon": 38.79,
+          "elevation_m": 518,
+          "primary_crops": [
+            "antep_fistigi",
+            "pamuk",
+            "bugday",
+            "kirmizi_mercimek",
+            "misir"
+          ]
+        },
+        {
+          "zone_id": "dicle_diyarbakir",
+          "name": "Dicle Havzası",
+          "provinces": [
+            "Diyarbakır",
+            "Mardin",
+            "Batman",
+            "Siirt"
+          ],
+          "lat": 37.91,
+          "lon": 40.23,
+          "elevation_m": 670,
+          "primary_crops": [
+            "bugday",
+            "kirmizi_mercimek",
+            "pamuk",
+            "misir"
+          ]
+        }
+      ]
+    }
+  }
+}

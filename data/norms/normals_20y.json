@@ -3,71 +3,85 @@
     "reference_period": "last_20_years",
     "unit_temp": "celsius",
     "unit_precip": "mm",
-    "description": "Son 20 yıllık bölgesel iklim ortalamaları (yakın dönem trend ve kayma analizi için)"
+    "description": "Son 20 yıllık bölgesel iklim ortalamaları (yakın dönem trend ve kayma analizi için)",
+    "era5_synced_period": "2006-2025",
+    "era5_synced_at_utc": "2026-12-10T11:01:53Z"
   },
   "regions": {
     "ic_anadolu": {
       "name": "İç Anadolu",
       "months": {
         "1": {
-          "temp_c": 0.3,
-          "precip_mm": 39,
-          "trend_note": "99 yıla göre hafif ısınma"
+          "temp_c": 1.4,
+          "precip_mm": 58,
+          "trend_note": "99 yıla göre hafif ısınma",
+          "avg_monthly_gdd_base5": 7.1
         },
         "2": {
-          "temp_c": 2.0,
-          "precip_mm": 33,
-          "trend_note": "Kış sonu sıcaklık artışı"
+          "temp_c": 3.3,
+          "precip_mm": 44,
+          "trend_note": "Kış sonu sıcaklık artışı",
+          "avg_monthly_gdd_base5": 25.5
         },
         "3": {
-          "temp_c": 6.4,
-          "precip_mm": 38,
-          "trend_note": "Erken uyanma eğilimi"
+          "temp_c": 7.0,
+          "precip_mm": 53,
+          "trend_note": "Erken uyanma eğilimi",
+          "avg_monthly_gdd_base5": 88.2
         },
         "4": {
-          "temp_c": 11.6,
-          "precip_mm": 44,
-          "trend_note": "İlkbahar yağışında düzensizlik"
+          "temp_c": 12.1,
+          "precip_mm": 37,
+          "trend_note": "İlkbahar yağışında düzensizlik",
+          "avg_monthly_gdd_base5": 213.2
         },
         "5": {
-          "temp_c": 16.4,
-          "precip_mm": 47,
-          "trend_note": "Gelişim döneminde sıcaklık artışı"
+          "temp_c": 16.9,
+          "precip_mm": 49,
+          "trend_note": "Gelişim döneminde sıcaklık artışı",
+          "avg_monthly_gdd_base5": 368.8
         },
         "6": {
-          "temp_c": 20.8,
-          "precip_mm": 31,
-          "trend_note": "Erken yaz kuraklığı eğilimi"
+          "temp_c": 21.2,
+          "precip_mm": 35,
+          "trend_note": "Erken yaz kuraklığı eğilimi",
+          "avg_monthly_gdd_base5": 486.5
         },
         "7": {
-          "temp_c": 24.2,
-          "precip_mm": 13,
-          "trend_note": "Yaz sıcaklık ortalamasında yükseliş"
+          "temp_c": 24.8,
+          "precip_mm": 6,
+          "trend_note": "Yaz sıcaklık ortalamasında yükseliş",
+          "avg_monthly_gdd_base5": 614.2
         },
         "8": {
-          "temp_c": 23.9,
-          "precip_mm": 11,
-          "trend_note": "Yüksek buharlaşma ve erken hasat"
+          "temp_c": 25.5,
+          "precip_mm": 7,
+          "trend_note": "Yüksek buharlaşma ve erken hasat",
+          "avg_monthly_gdd_base5": 634.1
         },
         "9": {
-          "temp_c": 19.1,
-          "precip_mm": 17,
-          "trend_note": "Yaz etkisinin eylüle taşması"
+          "temp_c": 20.7,
+          "precip_mm": 16,
+          "trend_note": "Yaz etkisinin eylüle taşması",
+          "avg_monthly_gdd_base5": 471.1
         },
         "10": {
-          "temp_c": 13.2,
-          "precip_mm": 29,
-          "trend_note": "Ekim penceresinde nem takibi kritik"
+          "temp_c": 14.6,
+          "precip_mm": 27,
+          "trend_note": "Ekim penceresinde nem takibi kritik",
+          "avg_monthly_gdd_base5": 297.5
         },
         "11": {
-          "temp_c": 7.0,
-          "precip_mm": 32,
-          "trend_note": "Kışa girişte ılıman seyir"
+          "temp_c": 8.4,
+          "precip_mm": 36,
+          "trend_note": "Kışa girişte ılıman seyir",
+          "avg_monthly_gdd_base5": 113.8
         },
         "12": {
-          "temp_c": 2.2,
-          "precip_mm": 40,
-          "trend_note": "Kar yağışı zamanlamasında değişim"
+          "temp_c": 3.6,
+          "precip_mm": 51,
+          "trend_note": "Kar yağışı zamanlamasında değişim",
+          "avg_monthly_gdd_base5": 22.9
         }
       }
     },
@@ -75,64 +89,76 @@
       "name": "Akdeniz",
       "months": {
         "1": {
-          "temp_c": 10.3,
-          "precip_mm": 172,
-          "trend_note": "Kış yağışlarında yoğunluk/düzensizlik"
+          "temp_c": 9.0,
+          "precip_mm": 226,
+          "trend_note": "Kış yağışlarında yoğunluk/düzensizlik",
+          "avg_monthly_gdd_base5": 127.7
         },
         "2": {
-          "temp_c": 11.2,
-          "precip_mm": 130,
-          "trend_note": "Erken bahar sıcaklık artışı"
+          "temp_c": 9.7,
+          "precip_mm": 133,
+          "trend_note": "Erken bahar sıcaklık artışı",
+          "avg_monthly_gdd_base5": 135.1
         },
         "3": {
-          "temp_c": 13.9,
-          "precip_mm": 84,
-          "trend_note": "İlkbahar yağışında azalma eğilimi"
+          "temp_c": 12.1,
+          "precip_mm": 98,
+          "trend_note": "İlkbahar yağışında azalma eğilimi",
+          "avg_monthly_gdd_base5": 219.2
         },
         "4": {
-          "temp_c": 17.6,
-          "precip_mm": 43,
-          "trend_note": "Erken su ihtiyacı artışı"
+          "temp_c": 15.6,
+          "precip_mm": 57,
+          "trend_note": "Erken su ihtiyacı artışı",
+          "avg_monthly_gdd_base5": 319.1
         },
         "5": {
-          "temp_c": 21.9,
-          "precip_mm": 25,
-          "trend_note": "Sıcaklık artışı ve hasat kayması"
+          "temp_c": 20.1,
+          "precip_mm": 42,
+          "trend_note": "Sıcaklık artışı ve hasat kayması",
+          "avg_monthly_gdd_base5": 468.8
         },
         "6": {
-          "temp_c": 26.3,
+          "temp_c": 25.4,
           "precip_mm": 8,
-          "trend_note": "Yaz kuraklığının erken başlaması"
+          "trend_note": "Yaz kuraklığının erken başlaması",
+          "avg_monthly_gdd_base5": 611.0
         },
         "7": {
-          "temp_c": 29.1,
-          "precip_mm": 2,
-          "trend_note": "Yüksek sıcaklık dalgaları"
+          "temp_c": 29.2,
+          "precip_mm": 1,
+          "trend_note": "Yüksek sıcaklık dalgaları",
+          "avg_monthly_gdd_base5": 749.7
         },
         "8": {
-          "temp_c": 28.9,
-          "precip_mm": 4,
-          "trend_note": "Uzayan sıcak yaz periyodu"
+          "temp_c": 29.1,
+          "precip_mm": 1,
+          "trend_note": "Uzayan sıcak yaz periyodu",
+          "avg_monthly_gdd_base5": 747.1
         },
         "9": {
-          "temp_c": 25.1,
-          "precip_mm": 18,
-          "trend_note": "Sonbahar yağışlarının gecikmesi"
+          "temp_c": 25.4,
+          "precip_mm": 26,
+          "trend_note": "Sonbahar yağışlarının gecikmesi",
+          "avg_monthly_gdd_base5": 611.1
         },
         "10": {
-          "temp_c": 20.3,
-          "precip_mm": 62,
-          "trend_note": "Güzlük dikimlerde sulama/nem yönetimi"
+          "temp_c": 20.0,
+          "precip_mm": 98,
+          "trend_note": "Güzlük dikimlerde sulama/nem yönetimi",
+          "avg_monthly_gdd_base5": 465.8
         },
         "11": {
-          "temp_c": 15.0,
-          "precip_mm": 118,
-          "trend_note": "Ilıman sonbahar/kış geçişi"
+          "temp_c": 14.9,
+          "precip_mm": 128,
+          "trend_note": "Ilıman sonbahar/kış geçişi",
+          "avg_monthly_gdd_base5": 296.4
         },
         "12": {
-          "temp_c": 11.5,
-          "precip_mm": 170,
-          "trend_note": "Ani sağanak riski ve drenaj önemi"
+          "temp_c": 10.8,
+          "precip_mm": 205,
+          "trend_note": "Ani sağanak riski ve drenaj önemi",
+          "avg_monthly_gdd_base5": 181.7
         }
       }
     },
@@ -140,64 +166,76 @@
       "name": "Karadeniz",
       "months": {
         "1": {
-          "temp_c": 7.1,
-          "precip_mm": 76,
-          "trend_note": "Kış sıcaklıklarında artış"
+          "temp_c": 5.6,
+          "precip_mm": 90,
+          "trend_note": "Kış sıcaklıklarında artış",
+          "avg_monthly_gdd_base5": 52.8
         },
         "2": {
-          "temp_c": 7.6,
-          "precip_mm": 60,
-          "trend_note": "Erken budama ve bakım penceresi"
+          "temp_c": 6.0,
+          "precip_mm": 75,
+          "trend_note": "Erken budama ve bakım penceresi",
+          "avg_monthly_gdd_base5": 59.2
         },
         "3": {
-          "temp_c": 9.7,
-          "precip_mm": 61,
-          "trend_note": "Ani soğuk hava dalgalarına dikkat"
+          "temp_c": 8.1,
+          "precip_mm": 102,
+          "trend_note": "Ani soğuk hava dalgalarına dikkat",
+          "avg_monthly_gdd_base5": 104.6
         },
         "4": {
-          "temp_c": 13.4,
-          "precip_mm": 58,
-          "trend_note": "Erken tomurcuk/uyanma takibi"
+          "temp_c": 11.2,
+          "precip_mm": 69,
+          "trend_note": "Erken tomurcuk/uyanma takibi",
+          "avg_monthly_gdd_base5": 186.3
         },
         "5": {
-          "temp_c": 17.6,
-          "precip_mm": 55,
-          "trend_note": "Sıcaklık ve nem dengesi izleme"
+          "temp_c": 15.6,
+          "precip_mm": 77,
+          "trend_note": "Sıcaklık ve nem dengesi izleme",
+          "avg_monthly_gdd_base5": 327.4
         },
         "6": {
-          "temp_c": 21.5,
-          "precip_mm": 65,
-          "trend_note": "Yaz sıcaklığında artış"
+          "temp_c": 20.3,
+          "precip_mm": 58,
+          "trend_note": "Yaz sıcaklığında artış",
+          "avg_monthly_gdd_base5": 458.4
         },
         "7": {
-          "temp_c": 24.0,
-          "precip_mm": 52,
-          "trend_note": "Yüksek nem ve sıcaklık kombinasyonu"
+          "temp_c": 22.8,
+          "precip_mm": 33,
+          "trend_note": "Yüksek nem ve sıcaklık kombinasyonu",
+          "avg_monthly_gdd_base5": 550.3
         },
         "8": {
-          "temp_c": 23.9,
-          "precip_mm": 55,
-          "trend_note": "Hasat ve kurutma planlaması"
+          "temp_c": 23.5,
+          "precip_mm": 30,
+          "trend_note": "Hasat ve kurutma planlaması",
+          "avg_monthly_gdd_base5": 574.0
         },
         "9": {
-          "temp_c": 20.2,
-          "precip_mm": 70,
-          "trend_note": "Ilıman sonbahar başlangıcı"
+          "temp_c": 20.1,
+          "precip_mm": 59,
+          "trend_note": "Ilıman sonbahar başlangıcı",
+          "avg_monthly_gdd_base5": 451.9
         },
         "10": {
           "temp_c": 15.9,
-          "precip_mm": 94,
-          "trend_note": "Sonbahar yağış rejimi takibi"
+          "precip_mm": 81,
+          "trend_note": "Sonbahar yağış rejimi takibi",
+          "avg_monthly_gdd_base5": 337.4
         },
         "11": {
-          "temp_c": 11.5,
-          "precip_mm": 89,
-          "trend_note": "Kışa geçişte ılıman günler"
+          "temp_c": 11.6,
+          "precip_mm": 77,
+          "trend_note": "Kışa geçişte ılıman günler",
+          "avg_monthly_gdd_base5": 197.9
         },
         "12": {
-          "temp_c": 8.5,
-          "precip_mm": 84,
-          "trend_note": "Kış sıcaklık ortalamasında yükseliş"
+          "temp_c": 7.8,
+          "precip_mm": 92,
+          "trend_note": "Kış sıcaklık ortalamasında yükseliş",
+          "avg_monthly_gdd_base5": 98.1
         }
       }
     },
@@ -205,64 +243,76 @@
       "name": "Ege",
       "months": {
         "1": {
-          "temp_c": 8.9,
-          "precip_mm": 106,
-          "trend_note": "Kış yağışlarında dalgalanma"
+          "temp_c": 7.7,
+          "precip_mm": 128,
+          "trend_note": "Kış yağışlarında dalgalanma",
+          "avg_monthly_gdd_base5": 100.4
         },
         "2": {
-          "temp_c": 10.1,
-          "precip_mm": 85,
-          "trend_note": "Erken bahar hazırlığı"
+          "temp_c": 8.9,
+          "precip_mm": 93,
+          "trend_note": "Erken bahar hazırlığı",
+          "avg_monthly_gdd_base5": 119.1
         },
         "3": {
-          "temp_c": 13.0,
-          "precip_mm": 62,
-          "trend_note": "Erken uyanma ve ilkbahar kuraklığı riski"
+          "temp_c": 11.5,
+          "precip_mm": 82,
+          "trend_note": "Erken uyanma ve ilkbahar kuraklığı riski",
+          "avg_monthly_gdd_base5": 203.9
         },
         "4": {
-          "temp_c": 17.1,
-          "precip_mm": 41,
-          "trend_note": "Bahar yağışlarında azalma eğilimi"
+          "temp_c": 15.7,
+          "precip_mm": 60,
+          "trend_note": "Bahar yağışlarında azalma eğilimi",
+          "avg_monthly_gdd_base5": 321.9
         },
         "5": {
-          "temp_c": 21.9,
-          "precip_mm": 25,
-          "trend_note": "Erken sulama ihtiyacı"
+          "temp_c": 20.8,
+          "precip_mm": 41,
+          "trend_note": "Erken sulama ihtiyacı",
+          "avg_monthly_gdd_base5": 489.3
         },
         "6": {
-          "temp_c": 26.4,
-          "precip_mm": 9,
-          "trend_note": "Yaz sıcaklıklarında artış"
+          "temp_c": 25.9,
+          "precip_mm": 28,
+          "trend_note": "Yaz sıcaklıklarında artış",
+          "avg_monthly_gdd_base5": 626.5
         },
         "7": {
-          "temp_c": 29.1,
+          "temp_c": 29.2,
           "precip_mm": 3,
-          "trend_note": "Yüksek sıcaklık ve su stresi riski"
+          "trend_note": "Yüksek sıcaklık ve su stresi riski",
+          "avg_monthly_gdd_base5": 751.8
         },
         "8": {
-          "temp_c": 28.6,
-          "precip_mm": 4,
-          "trend_note": "Hasat ve kurutma süreçlerinde hızlanma"
+          "temp_c": 29.3,
+          "precip_mm": 5,
+          "trend_note": "Hasat ve kurutma süreçlerinde hızlanma",
+          "avg_monthly_gdd_base5": 752.3
         },
         "9": {
-          "temp_c": 24.3,
-          "precip_mm": 18,
-          "trend_note": "Sıcak sonbahar başlangıcı"
+          "temp_c": 24.6,
+          "precip_mm": 23,
+          "trend_note": "Sıcak sonbahar başlangıcı",
+          "avg_monthly_gdd_base5": 589.5
         },
         "10": {
-          "temp_c": 19.0,
-          "precip_mm": 44,
-          "trend_note": "Güzlük ekimde toprak nemi kontrolü"
+          "temp_c": 18.8,
+          "precip_mm": 71,
+          "trend_note": "Güzlük ekimde toprak nemi kontrolü",
+          "avg_monthly_gdd_base5": 427.7
         },
         "11": {
           "temp_c": 13.9,
-          "precip_mm": 82,
-          "trend_note": "Yağış başlangıcının takibi"
+          "precip_mm": 93,
+          "trend_note": "Yağış başlangıcının takibi",
+          "avg_monthly_gdd_base5": 266.5
         },
         "12": {
-          "temp_c": 10.3,
-          "precip_mm": 110,
-          "trend_note": "Kış yağışları ve koruma"
+          "temp_c": 9.4,
+          "precip_mm": 109,
+          "trend_note": "Kış yağışları ve koruma",
+          "avg_monthly_gdd_base5": 143.8
         }
       }
     },
@@ -270,64 +320,76 @@
       "name": "Marmara",
       "months": {
         "1": {
-          "temp_c": 6.1,
-          "precip_mm": 79,
-          "trend_note": "Kış soğuklarında yumuşama eğilimi"
+          "temp_c": 5.0,
+          "precip_mm": 105,
+          "trend_note": "Kış soğuklarında yumuşama eğilimi",
+          "avg_monthly_gdd_base5": 49.4
         },
         "2": {
-          "temp_c": 7.0,
-          "precip_mm": 62,
-          "trend_note": "Erken bahar hazırlıkları"
+          "temp_c": 6.3,
+          "precip_mm": 90,
+          "trend_note": "Erken bahar hazırlıkları",
+          "avg_monthly_gdd_base5": 67.3
         },
         "3": {
-          "temp_c": 10.0,
-          "precip_mm": 58,
-          "trend_note": "İlkbahar uyanışının öne çekilmesi"
+          "temp_c": 9.1,
+          "precip_mm": 100,
+          "trend_note": "İlkbahar uyanışının öne çekilmesi",
+          "avg_monthly_gdd_base5": 134.9
         },
         "4": {
-          "temp_c": 14.4,
-          "precip_mm": 48,
-          "trend_note": "Bahar nem takibi kritik"
+          "temp_c": 13.3,
+          "precip_mm": 72,
+          "trend_note": "Bahar nem takibi kritik",
+          "avg_monthly_gdd_base5": 248.1
         },
         "5": {
-          "temp_c": 19.1,
-          "precip_mm": 39,
-          "trend_note": "Sıcaklık artışı ve hastalık izleme"
+          "temp_c": 17.9,
+          "precip_mm": 67,
+          "trend_note": "Sıcaklık artışı ve hastalık izleme",
+          "avg_monthly_gdd_base5": 401.3
         },
         "6": {
-          "temp_c": 23.4,
-          "precip_mm": 31,
-          "trend_note": "Yaz gelişiminde su ihtiyacı"
+          "temp_c": 22.1,
+          "precip_mm": 59,
+          "trend_note": "Yaz gelişiminde su ihtiyacı",
+          "avg_monthly_gdd_base5": 513.6
         },
         "7": {
-          "temp_c": 25.9,
-          "precip_mm": 22,
-          "trend_note": "Yaz sıcaklarında yükseliş"
+          "temp_c": 24.6,
+          "precip_mm": 20,
+          "trend_note": "Yaz sıcaklarında yükseliş",
+          "avg_monthly_gdd_base5": 606.6
         },
         "8": {
-          "temp_c": 25.5,
-          "precip_mm": 24,
-          "trend_note": "Hasat ve toprak hazırlığı"
+          "temp_c": 25.0,
+          "precip_mm": 19,
+          "trend_note": "Hasat ve toprak hazırlığı",
+          "avg_monthly_gdd_base5": 621.4
         },
         "9": {
           "temp_c": 21.3,
-          "precip_mm": 42,
-          "trend_note": "Sonbahar geçişinde sıcaklık"
+          "precip_mm": 61,
+          "trend_note": "Sonbahar geçişinde sıcaklık",
+          "avg_monthly_gdd_base5": 488.6
         },
         "10": {
-          "temp_c": 16.0,
-          "precip_mm": 64,
-          "trend_note": "Ekim penceresinde yağış takibi"
+          "temp_c": 16.2,
+          "precip_mm": 77,
+          "trend_note": "Ekim penceresinde yağış takibi",
+          "avg_monthly_gdd_base5": 348.4
         },
         "11": {
-          "temp_c": 11.2,
-          "precip_mm": 77,
-          "trend_note": "Kışa girişte ılıman seyir"
+          "temp_c": 11.8,
+          "precip_mm": 72,
+          "trend_note": "Kışa girişte ılıman seyir",
+          "avg_monthly_gdd_base5": 204.2
         },
         "12": {
-          "temp_c": 7.5,
-          "precip_mm": 87,
-          "trend_note": "Kış yağışları ve drenaj kontrolü"
+          "temp_c": 7.4,
+          "precip_mm": 104,
+          "trend_note": "Kış yağışları ve drenaj kontrolü",
+          "avg_monthly_gdd_base5": 91.0
         }
       }
     },
@@ -336,63 +398,75 @@
       "months": {
         "1": {
           "temp_c": -6.8,
-          "precip_mm": 32,
-          "trend_note": "Kış soğuklarında hafif artış"
+          "precip_mm": 40,
+          "trend_note": "Kış soğuklarında hafif artış",
+          "avg_monthly_gdd_base5": 0.0
         },
         "2": {
-          "temp_c": -5.1,
-          "precip_mm": 34,
-          "trend_note": "Kış sonu planlaması"
+          "temp_c": -5.0,
+          "precip_mm": 39,
+          "trend_note": "Kış sonu planlaması",
+          "avg_monthly_gdd_base5": 0.0
         },
         "3": {
-          "temp_c": 0.4,
-          "precip_mm": 41,
-          "trend_note": "Kar erimesinde erken/düzensiz seyir"
+          "temp_c": -0.6,
+          "precip_mm": 73,
+          "trend_note": "Kar erimesinde erken/düzensiz seyir",
+          "avg_monthly_gdd_base5": 0.7
         },
         "4": {
-          "temp_c": 7.2,
-          "precip_mm": 58,
-          "trend_note": "İlkbahar hazırlık penceresinin açılması"
+          "temp_c": 4.8,
+          "precip_mm": 87,
+          "trend_note": "İlkbahar hazırlık penceresinin açılması",
+          "avg_monthly_gdd_base5": 41.9
         },
         "5": {
-          "temp_c": 12.7,
-          "precip_mm": 64,
-          "trend_note": "Bahar ekimleri ve nem dengesi"
+          "temp_c": 10.1,
+          "precip_mm": 105,
+          "trend_note": "Bahar ekimleri ve nem dengesi",
+          "avg_monthly_gdd_base5": 160.4
         },
         "6": {
-          "temp_c": 17.3,
-          "precip_mm": 38,
-          "trend_note": "Yaz sıcaklıklarında artış"
+          "temp_c": 15.3,
+          "precip_mm": 60,
+          "trend_note": "Yaz sıcaklıklarında artış",
+          "avg_monthly_gdd_base5": 309.3
         },
         "7": {
-          "temp_c": 21.5,
-          "precip_mm": 16,
-          "trend_note": "Sulama planlamasının önemi"
+          "temp_c": 18.3,
+          "precip_mm": 44,
+          "trend_note": "Sulama planlamasının önemi",
+          "avg_monthly_gdd_base5": 411.7
         },
         "8": {
-          "temp_c": 21.2,
-          "precip_mm": 14,
-          "trend_note": "Hasat ve hazırlık"
+          "temp_c": 19.4,
+          "precip_mm": 26,
+          "trend_note": "Hasat ve hazırlık",
+          "avg_monthly_gdd_base5": 445.4
         },
         "9": {
-          "temp_c": 16.3,
-          "precip_mm": 20,
-          "trend_note": "Sonbahar hasat/ekim süreci"
+          "temp_c": 15.2,
+          "precip_mm": 23,
+          "trend_note": "Sonbahar hasat/ekim süreci",
+          "avg_monthly_gdd_base5": 305.7
         },
         "10": {
-          "temp_c": 9.9,
+          "temp_c": 8.8,
           "precip_mm": 42,
-          "trend_note": "Erken don tarihlerinde değişim takibi"
+          "trend_note": "Erken don tarihlerinde değişim takibi",
+          "avg_monthly_gdd_base5": 126.9
         },
         "11": {
-          "temp_c": 2.9,
-          "precip_mm": 39,
-          "trend_note": "Kışa giriş hazırlıkları"
+          "temp_c": 1.7,
+          "precip_mm": 40,
+          "trend_note": "Kışa giriş hazırlıkları",
+          "avg_monthly_gdd_base5": 8.6
         },
         "12": {
-          "temp_c": -3.9,
-          "precip_mm": 34,
-          "trend_note": "Kış soğukları ve koruma"
+          "temp_c": -4.2,
+          "precip_mm": 36,
+          "trend_note": "Kış soğukları ve koruma",
+          "avg_monthly_gdd_base5": 0.2
         }
       }
     },

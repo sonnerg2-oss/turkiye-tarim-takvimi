@@ -1,0 +1,414 @@
+{
+  "api_version": "v1",
+  "schema": "agriknow.early_warning.v1",
+  "period_label": "2026-W50",
+  "generated_at_utc": "2026-12-10T11:02:27Z",
+  "critical_zone_count": 9,
+  "zones": [
+    {
+      "region_id": "ic_anadolu",
+      "region_name": "İç Anadolu",
+      "zone_id": "konya_kapali_havzasi",
+      "zone_name": "Konya Kapalı Havzası",
+      "provinces": [
+        "Konya",
+        "Karaman",
+        "Aksaray",
+        "Niğde"
+      ],
+      "active_crops": [
+        "Kışlık Buğday (Kışa Giriş ve Soğuklama)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 90,
+      "overall_level": "Kritik",
+      "yield_pressure_signal": "Yüksek Verim Baskısı (%10+ potansiyel risk)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 90,
+          "severity": "Kritik",
+          "peak_date": "2026-12-10",
+          "summary": "Önümüzdeki 14 günde 11 gün sıfır ve altı sıcaklık (en düşük -9.2°C, 2026-12-10)."
+        }
+      ]
+    },
+    {
+      "region_id": "ic_anadolu",
+      "region_name": "İç Anadolu",
+      "zone_id": "orta_kizilirmak_sakarya",
+      "zone_name": "Orta Kızılırmak & Yukarı Sakarya",
+      "provinces": [
+        "Ankara",
+        "Eskişehir",
+        "Kırıkkale",
+        "Yozgat",
+        "Kayseri"
+      ],
+      "active_crops": [
+        "Kışlık Buğday (Kışa Giriş ve Soğuklama)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 90,
+      "overall_level": "Kritik",
+      "yield_pressure_signal": "Yüksek Verim Baskısı (%10+ potansiyel risk)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 90,
+          "severity": "Kritik",
+          "peak_date": "2026-12-18",
+          "summary": "Önümüzdeki 14 günde 10 gün sıfır ve altı sıcaklık (en düşük -5.2°C, 2026-12-18)."
+        }
+      ]
+    },
+    {
+      "region_id": "ege",
+      "region_name": "Ege",
+      "zone_id": "ic_ege_gecis",
+      "zone_name": "İç Ege Geçiş Kuşağı",
+      "provinces": [
+        "Afyonkarahisar",
+        "Kütahya",
+        "Uşak"
+      ],
+      "active_crops": [
+        "Zeytin (Hasat Tamamlama ve Kış Koruması)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 90,
+      "overall_level": "Kritik",
+      "yield_pressure_signal": "Yüksek Verim Baskısı (%10+ potansiyel risk)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 90,
+          "severity": "Kritik",
+          "peak_date": "2026-12-17",
+          "summary": "Önümüzdeki 14 günde 10 gün sıfır ve altı sıcaklık (en düşük -5.2°C, 2026-12-17)."
+        },
+        {
+          "type": "water_stress_30d",
+          "horizon_days": 30,
+          "severity_score": 80,
+          "severity": "Kritik",
+          "peak_date": "2026-12-23",
+          "summary": "30 günlük toplam yağış normalin %22'i düzeyinde (27.1 mm / normal 118 mm); 14 günlük su dengesi 6.6 mm."
+        }
+      ]
+    },
+    {
+      "region_id": "dogu_anadolu",
+      "region_name": "Doğu Anadolu",
+      "zone_id": "yukari_firat_malatya",
+      "zone_name": "Yukarı Fırat & Malatya Havzası",
+      "provinces": [
+        "Malatya",
+        "Elazığ",
+        "Erzincan",
+        "Tunceli"
+      ],
+      "active_crops": [
+        "Kayısı (Kış Dinlenmesi)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 90,
+      "overall_level": "Kritik",
+      "yield_pressure_signal": "Yüksek Verim Baskısı (%10+ potansiyel risk)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 90,
+          "severity": "Kritik",
+          "peak_date": "2026-12-10",
+          "summary": "Önümüzdeki 14 günde 8 gün sıfır ve altı sıcaklık (en düşük -4.2°C, 2026-12-10)."
+        }
+      ]
+    },
+    {
+      "region_id": "dogu_anadolu",
+      "region_name": "Doğu Anadolu",
+      "zone_id": "erzurum_kars_platosu",
+      "zone_name": "Erzurum–Kars Yüksek Platosu",
+      "provinces": [
+        "Erzurum",
+        "Kars",
+        "Ağrı",
+        "Ardahan",
+        "Van"
+      ],
+      "active_crops": [
+        "Kayısı (Kış Dinlenmesi)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 90,
+      "overall_level": "Kritik",
+      "yield_pressure_signal": "Yüksek Verim Baskısı (%10+ potansiyel risk)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 90,
+          "severity": "Kritik",
+          "peak_date": "2026-12-10",
+          "summary": "Önümüzdeki 14 günde 14 gün sıfır ve altı sıcaklık (en düşük -14.5°C, 2026-12-10)."
+        }
+      ]
+    },
+    {
+      "region_id": "akdeniz",
+      "region_name": "Akdeniz",
+      "zone_id": "bati_akdeniz_kiyi",
+      "zone_name": "Batı Akdeniz Kıyı & Sera Kuşağı",
+      "provinces": [
+        "Antalya",
+        "Mersin (Batı)",
+        "Isparta",
+        "Burdur"
+      ],
+      "active_crops": [
+        "Narenciye (Portakal/Limon/Mandalin) (Kış Hasadı ve Don Koruması)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 80,
+      "overall_level": "Kritik",
+      "yield_pressure_signal": "Yüksek Verim Baskısı (%10+ potansiyel risk)",
+      "signals": [
+        {
+          "type": "water_stress_30d",
+          "horizon_days": 30,
+          "severity_score": 80,
+          "severity": "Kritik",
+          "peak_date": "2026-12-23",
+          "summary": "30 günlük toplam yağış normalin %29'i düzeyinde (53.7 mm / normal 182 mm); 14 günlük su dengesi 17.2 mm."
+        }
+      ]
+    },
+    {
+      "region_id": "marmara",
+      "region_name": "Marmara",
+      "zone_id": "trakya_ergene",
+      "zone_name": "Trakya & Ergene Havzası",
+      "provinces": [
+        "Tekirdağ",
+        "Edirne",
+        "Kırklareli"
+      ],
+      "active_crops": [
+        "Yağlık Ayçiçeği (Trakya Münavebe) (Kış Toprak Koruması)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 80,
+      "overall_level": "Kritik",
+      "yield_pressure_signal": "Yüksek Verim Baskısı (%10+ potansiyel risk)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 70,
+          "severity": "Yüksek",
+          "peak_date": "2026-12-17",
+          "summary": "Önümüzdeki 14 günde 6 gün sıfır ve altı sıcaklık (en düşük -2.5°C, 2026-12-17)."
+        },
+        {
+          "type": "water_stress_30d",
+          "horizon_days": 30,
+          "severity_score": 80,
+          "severity": "Kritik",
+          "peak_date": "2026-12-23",
+          "summary": "30 günlük toplam yağış normalin %26'i düzeyinde (24.6 mm / normal 92 mm); 14 günlük su dengesi -0.3 mm."
+        }
+      ]
+    },
+    {
+      "region_id": "guneydogu",
+      "region_name": "Güneydoğu Anadolu",
+      "zone_id": "dicle_diyarbakir",
+      "zone_name": "Dicle Havzası",
+      "provinces": [
+        "Diyarbakır",
+        "Mardin",
+        "Batman",
+        "Siirt"
+      ],
+      "active_crops": [
+        "Antep Fıstığı (Kış Dinlenmesine Giriş)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 70,
+      "overall_level": "Yüksek",
+      "yield_pressure_signal": "Orta Verim Baskısı (%5–10 izleme)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 70,
+          "severity": "Yüksek",
+          "peak_date": "2026-12-19",
+          "summary": "Önümüzdeki 14 günde 7 gün sıfır ve altı sıcaklık (en düşük -3.4°C, 2026-12-19)."
+        }
+      ]
+    },
+    {
+      "region_id": "ege",
+      "region_name": "Ege",
+      "zone_id": "gediz_buyuk_menderes",
+      "zone_name": "Gediz & Büyük Menderes Havzaları",
+      "provinces": [
+        "Aydın",
+        "Manisa",
+        "İzmir",
+        "Denizli",
+        "Muğla"
+      ],
+      "active_crops": [
+        "Zeytin (Hasat Tamamlama ve Kış Koruması)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 60,
+      "overall_level": "Yüksek",
+      "yield_pressure_signal": "Orta Verim Baskısı (%5–10 izleme)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 45,
+          "severity": "Orta",
+          "peak_date": "2026-12-17",
+          "summary": "Önümüzdeki 14 günde 1 gün sıfır ve altı sıcaklık (en düşük -0.2°C, 2026-12-17)."
+        },
+        {
+          "type": "water_stress_30d",
+          "horizon_days": 30,
+          "severity_score": 60,
+          "severity": "Yüksek",
+          "peak_date": "2026-12-23",
+          "summary": "30 günlük toplam yağış normalin %32'i düzeyinde (38.7 mm / normal 118 mm); 14 günlük su dengesi 20.3 mm."
+        }
+      ]
+    },
+    {
+      "region_id": "marmara",
+      "region_name": "Marmara",
+      "zone_id": "guney_marmara",
+      "zone_name": "Güney Marmara Meyve & Zeytin Kuşağı",
+      "provinces": [
+        "Bursa",
+        "Balıkesir",
+        "Çanakkale",
+        "Yalova"
+      ],
+      "active_crops": [
+        "Yağlık Ayçiçeği (Trakya Münavebe) (Kış Toprak Koruması)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 45,
+      "overall_level": "Orta",
+      "yield_pressure_signal": "Normal Seyir (<%5)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 45,
+          "severity": "Orta",
+          "peak_date": "2026-12-14",
+          "summary": "Önümüzdeki 14 günde 2 gün sıfır ve altı sıcaklık (en düşük -1.1°C, 2026-12-14)."
+        }
+      ]
+    },
+    {
+      "region_id": "guneydogu",
+      "region_name": "Güneydoğu Anadolu",
+      "zone_id": "gap_harran_firat",
+      "zone_name": "GAP — Harran & Fırat Havzası",
+      "provinces": [
+        "Şanlıurfa",
+        "Gaziantep",
+        "Adıyaman",
+        "Kilis"
+      ],
+      "active_crops": [
+        "Antep Fıstığı (Kış Dinlenmesine Giriş)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 45,
+      "overall_level": "Orta",
+      "yield_pressure_signal": "Normal Seyir (<%5)",
+      "signals": [
+        {
+          "type": "frost_14d",
+          "horizon_days": 14,
+          "severity_score": 45,
+          "severity": "Orta",
+          "peak_date": "2026-12-10",
+          "summary": "Önümüzdeki 14 günde 1 gün sıfır ve altı sıcaklık (en düşük -0.9°C, 2026-12-10)."
+        }
+      ]
+    },
+    {
+      "region_id": "akdeniz",
+      "region_name": "Akdeniz",
+      "zone_id": "cukurova",
+      "zone_name": "Çukurova Havzası",
+      "provinces": [
+        "Adana",
+        "Mersin",
+        "Osmaniye",
+        "Hatay"
+      ],
+      "active_crops": [
+        "Narenciye (Portakal/Limon/Mandalin) (Kış Hasadı ve Don Koruması)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 15,
+      "overall_level": "Düşük",
+      "yield_pressure_signal": "Normal Seyir (<%5)",
+      "signals": []
+    },
+    {
+      "region_id": "karadeniz",
+      "region_name": "Karadeniz",
+      "zone_id": "dogu_karadeniz_kiyi",
+      "zone_name": "Doğu Karadeniz Kıyı Kuşağı",
+      "provinces": [
+        "Ordu",
+        "Giresun",
+        "Trabzon",
+        "Rize",
+        "Artvin"
+      ],
+      "active_crops": [
+        "Fındık (Kış Dinlenmesi Başlangıcı)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 15,
+      "overall_level": "Düşük",
+      "yield_pressure_signal": "Normal Seyir (<%5)",
+      "signals": []
+    },
+    {
+      "region_id": "karadeniz",
+      "region_name": "Karadeniz",
+      "zone_id": "orta_karadeniz_ic",
+      "zone_name": "Orta Karadeniz Ovaları (Bafra–Çarşamba)",
+      "provinces": [
+        "Samsun",
+        "Amasya",
+        "Tokat",
+        "Sinop"
+      ],
+      "active_crops": [
+        "Fındık (Kış Dinlenmesi Başlangıcı)"
+      ],
+      "status": "live_forecast_14d",
+      "max_severity_score": 15,
+      "overall_level": "Düşük",
+      "yield_pressure_signal": "Normal Seyir (<%5)",
+      "signals": []
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-10T11:02:27Z",
+  "active_month": 12,
+  "stats": {
+    "node_count": 47,
+    "edge_count": 45
+  },
+  "nodes": [
+    {
+      "id": "region:ic_anadolu",
+      "type": "Region",
+      "label": "İç Anadolu",
+      "climate_class": "Yarı Kurak Karasal"
+    },
+    {
+      "id": "zone:konya_kapali_havzasi",
+      "type": "AgroZone",
+      "label": "Konya Kapalı Havzası",
+      "provinces": [
+        "Konya",
+        "Karaman",
+        "Aksaray",
+        "Niğde"
+      ],
+      "lat": 37.87,
+      "lon": 32.48
+    },
+    {
+      "id": "zone:orta_kizilirmak_sakarya",
+      "type": "AgroZone",
+      "label": "Orta Kızılırmak & Yukarı Sakarya",
+      "provinces": [
+        "Ankara",
+        "Eskişehir",
+        "Kırıkkale",
+        "Yozgat",
+        "Kayseri"
+      ],
+      "lat": 39.92,
+      "lon": 32.85
+    },
+    {
+      "id": "region:akdeniz",
+      "type": "Region",
+      "label": "Akdeniz",
+      "climate_class": "Tipik Akdeniz"
+    },
+    {
+      "id": "zone:cukurova",
+      "type": "AgroZone",
+      "label": "Çukurova Havzası",
+      "provinces": [
+        "Adana",
+        "Mersin",
+        "Osmaniye",
+        "Hatay"
+      ],
+      "lat": 37.0,
+      "lon": 35.32
+    },
+    {
+      "id": "zone:bati_akdeniz_kiyi",
+      "type": "AgroZone",
+      "label": "Batı Akdeniz Kıyı & Sera Kuşağı",
+      "provinces": [
+        "Antalya",
+        "Mersin (Batı)",
+        "Isparta",
+        "Burdur"
+      ],
+      "lat": 36.89,
+      "lon": 30.71
+    },
+    {
+      "id": "region:karadeniz",
+      "type": "Region",
+      "label": "Karadeniz",
+      "climate_class": "Ilıman Nemli Karadeniz"
+    },
+    {
+      "id": "zone:dogu_karadeniz_kiyi",
+      "type": "AgroZone",
+      "label": "Doğu Karadeniz Kıyı Kuşağı",
+      "provinces": [
+        "Ordu",
+        "Giresun",
+        "Trabzon",
+        "Rize",
+        "Artvin"
+      ],
+      "lat": 40.98,
+      "lon": 37.88
+    },
+    {
+      "id": "zone:orta_karadeniz_ic",
+      "type": "AgroZone",
+      "label": "Orta Karadeniz Ovaları (Bafra–Çarşamba)",
+      "provinces": [
+        "Samsun",
+        "Amasya",
+        "Tokat",
+        "Sinop"
+      ],
+      "lat": 41.28,
+      "lon": 36.33
+    },
+    {
+      "id": "region:ege",
+      "type": "Region",
+      "label": "Ege",
+      "climate_class": "Akdeniz — İç Ege Geçiş"
+    },
+    {
+      "id": "zone:gediz_buyuk_menderes",
+      "type": "AgroZone",
+      "label": "Gediz & Büyük Menderes Havzaları",
+      "provinces": [
+        "Aydın",
+        "Manisa",
+        "İzmir",
+        "Denizli",
+        "Muğla"
+      ],
+      "lat": 37.84,
+      "lon": 27.84
+    },
+    {
+      "id": "zone:ic_ege_gecis",
+      "type": "AgroZone",
+      "label": "İç Ege Geçiş Kuşağı",
+      "provinces": [
+        "Afyonkarahisar",
+        "Kütahya",
+        "Uşak"
+      ],
+      "lat": 38.75,
+      "lon": 30.54
+    },
+    {
+      "id": "region:marmara",
+      "type": "Region",
+      "label": "Marmara",
+      "climate_class": "Geçiş (Akdeniz–Karadeniz–Karasal)"
+    },
+    {
+      "id": "zone:trakya_ergene",
+      "type": "AgroZone",
+      "label": "Trakya & Ergene Havzası",
+      "provinces": [
+        "Tekirdağ",
+        "Edirne",
+        "Kırklareli"
+      ],
+      "lat": 41.18,
+      "lon": 27.51
+    },
+    {
+      "id": "zone:guney_marmara",
+      "type": "AgroZone",
+      "label": "Güney Marmara Meyve & Zeytin Kuşağı",
+      "provinces": [
+        "Bursa",
+        "Balıkesir",
+        "Çanakkale",
+        "Yalova"
+      ],
+      "lat": 40.18,
+      "lon": 29.06
+    },
+    {
+      "id": "region:dogu_anadolu",
+      "type": "Region",
+      "label": "Doğu Anadolu",
+      "climate_class": "Sert Karasal / Yüksek Yayla"
+    },
+    {
+      "id": "zone:yukari_firat_malatya",
+      "type": "AgroZone",
+      "label": "Yukarı Fırat & Malatya Havzası",
+      "provinces": [
+        "Malatya",
+        "Elazığ",
+        "Erzincan",
+        "Tunceli"
+      ],
+      "lat": 38.35,
+      "lon": 38.31
+    },
+    {
+      "id": "zone:erzurum_kars_platosu",
+      "type": "AgroZone",
+      "label": "Erzurum–Kars Yüksek Platosu",
+      "provinces": [
+        "Erzurum",
+        "Kars",
+        "Ağrı",
+        "Ardahan",
+        "Van"
+      ],
+      "lat": 39.9,
+      "lon": 41.27
+    },
+    {
+      "id": "region:guneydogu",
+      "type": "Region",
+      "label": "Güneydoğu Anadolu",
+      "climate_class": "Kurak / Sıcak Karasal (GAP)"
+    },
+    {
+      "id": "zone:gap_harran_firat",
+      "type": "AgroZone",
+      "label": "GAP — Harran & Fırat Havzası",
+      "provinces": [
+        "Şanlıurfa",
+        "Gaziantep",
+        "Adıyaman",
+        "Kilis"
+      ],
+      "lat": 37.16,
+      "lon": 38.79
+    },
+    {
+      "id": "zone:dicle_diyarbakir",
+      "type": "AgroZone",
+      "label": "Dicle Havzası",
+      "provinces": [
+        "Diyarbakır",
+        "Mardin",
+        "Batman",
+        "Siirt"
+      ],
+      "lat": 37.91,
+      "lon": 40.23
+    },
+    {
+      "id": "crop:bugday",
+      "type": "Crop",
+      "label": "Kışlık Buğday"
+    },
+    {
+      "id": "stage:bugday:HARDENING",
+      "type": "PhenologicalStage",
+      "label": "Kışa Giriş ve Soğuklama",
+      "crop_id": "bugday",
+      "month": 12,
+      "sensitivity": "Ani sıfır altı sıcaklıklar ve yüzey göllenmesi"
+    },
+    {
+      "id": "risk:frost",
+      "type": "RiskFactor",
+      "label": "Don Riski"
+    },
+    {
+      "id": "op:bugday_ic_anadolu:m12:1",
+      "type": "FieldOperation",
+      "label": "Tarla kenarı tahliye kanallarının açılması",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:misir",
+      "type": "Crop",
+      "label": "Dane Mısır (Ana Ürün)"
+    },
+    {
+      "id": "crop:narenciye",
+      "type": "Crop",
+      "label": "Narenciye (Portakal/Limon/Mandalin)"
+    },
+    {
+      "id": "stage:narenciye:WINTER_HARVEST",
+      "type": "PhenologicalStage",
+      "label": "Kış Hasadı ve Don Koruması",
+      "crop_id": "narenciye",
+      "month": 12,
+      "sensitivity": "Gece donları ve yoğun kış yağışları"
+    },
+    {
+      "id": "op:narenciye_akdeniz:m12:1",
+      "type": "FieldOperation",
+      "label": "Hasat devamı",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "op:narenciye_akdeniz:m12:2",
+      "type": "FieldOperation",
+      "label": "Don uyarı takibi ve bahçe drenaj kontrolü",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:findik",
+      "type": "Crop",
+      "label": "Fındık"
+    },
+    {
+      "id": "stage:findik:EARLY_DORMANCY",
+      "type": "PhenologicalStage",
+      "label": "Kış Dinlenmesi Başlangıcı",
+      "crop_id": "findik",
+      "month": 12,
+      "sensitivity": "Kış soğukları ve fırtına"
+    },
+    {
+      "id": "risk:precipitation",
+      "type": "RiskFactor",
+      "label": "Aşırı Yağış / Drenaj"
+    },
+    {
+      "id": "op:findik_karadeniz:m12:1",
+      "type": "FieldOperation",
+      "label": "Budama planlaması ve bahçe koruma",
+      "category": "budama_bakim"
+    },
+    {
+      "id": "crop:zeytin",
+      "type": "Crop",
+      "label": "Zeytin"
+    },
+    {
+      "id": "stage:zeytin:LATE_HARVEST_REST",
+      "type": "PhenologicalStage",
+      "label": "Hasat Tamamlama ve Kış Koruması",
+      "crop_id": "zeytin",
+      "month": 12,
+      "sensitivity": "Kış yağışları ve erken don"
+    },
+    {
+      "id": "op:zeytin_ege:m12:1",
+      "type": "FieldOperation",
+      "label": "Hasat tamamlama",
+      "category": "budama_bakim"
+    },
+    {
+      "id": "op:zeytin_ege:m12:2",
+      "type": "FieldOperation",
+      "label": "Drenaj ve toprak koruma önlemleri",
+      "category": "budama_bakim"
+    },
+    {
+      "id": "crop:aycicegi",
+      "type": "Crop",
+      "label": "Yağlık Ayçiçeği (Trakya Münavebe)"
+    },
+    {
+      "id": "stage:aycicegi:WINTER_CONSERVATION",
+      "type": "PhenologicalStage",
+      "label": "Kış Toprak Koruması",
+      "crop_id": "aycicegi",
+      "month": 12,
+      "sensitivity": "Su birikimi ve drenaj tıkanıklığı"
+    },
+    {
+      "id": "op:aycicegi_marmara:m12:1",
+      "type": "FieldOperation",
+      "label": "Tarla drenaj kanalları kontrolü",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:kayisi",
+      "type": "Crop",
+      "label": "Kayısı"
+    },
+    {
+      "id": "stage:kayisi:DORMANCY",
+      "type": "PhenologicalStage",
+      "label": "Kış Dinlenmesi",
+      "crop_id": "kayisi",
+      "month": 12,
+      "sensitivity": "Sert kış soğukları ve don"
+    },
+    {
+      "id": "op:kayisi_dogu_anadolu:m12:1",
+      "type": "FieldOperation",
+      "label": "Bahçe kış koruması ve ekipman bakımı",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:antep_fistigi",
+      "type": "Crop",
+      "label": "Antep Fıstığı"
+    },
+    {
+      "id": "stage:antep_fistigi:EARLY_DORMANCY",
+      "type": "PhenologicalStage",
+      "label": "Kış Dinlenmesine Giriş",
+      "crop_id": "antep_fistigi",
+      "month": 12,
+      "sensitivity": "Kış yağış birikimi ve ani don"
+    },
+    {
+      "id": "op:antep_fistigi_guneydogu:m12:1",
+      "type": "FieldOperation",
+      "label": "Nem birikimi takibi ve budama takvimi hazırlığı",
+      "category": "koruma_hasat"
+    }
+  ],
+  "edges": [
+    {
+      "source": "region:ic_anadolu",
+      "target": "zone:konya_kapali_havzasi",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:ic_anadolu",
+      "target": "zone:orta_kizilirmak_sakarya",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:akdeniz",
+      "target": "zone:cukurova",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:akdeniz",
+      "target": "zone:bati_akdeniz_kiyi",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:karadeniz",
+      "target": "zone:dogu_karadeniz_kiyi",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:karadeniz",
+      "target": "zone:orta_karadeniz_ic",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:ege",
+      "target": "zone:gediz_buyuk_menderes",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:ege",
+      "target": "zone:ic_ege_gecis",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:marmara",
+      "target": "zone:trakya_ergene",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:marmara",
+      "target": "zone:guney_marmara",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:dogu_anadolu",
+      "target": "zone:yukari_firat_malatya",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:dogu_anadolu",
+      "target": "zone:erzurum_kars_platosu",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:guneydogu",
+      "target": "zone:gap_harran_firat",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "region:guneydogu",
+      "target": "zone:dicle_diyarbakir",
+      "relation": "HAS_AGRO_ZONE"
+    },
+    {
+      "source": "zone:konya_kapali_havzasi",
+      "target": "crop:bugday",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:bugday",
+      "target": "stage:bugday:HARDENING",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "ic_anadolu"
+    },
+    {
+      "source": "stage:bugday:HARDENING",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 45,
+      "level": "Orta"
+    },
+    {
+      "source": "stage:bugday:HARDENING",
+      "target": "op:bugday_ic_anadolu:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:cukurova",
+      "target": "crop:misir",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "zone:bati_akdeniz_kiyi",
+      "target": "crop:narenciye",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:narenciye",
+      "target": "stage:narenciye:WINTER_HARVEST",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "akdeniz"
+    },
+    {
+      "source": "stage:narenciye:WINTER_HARVEST",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 28,
+      "level": "Düşük"
+    },
+    {
+      "source": "stage:narenciye:WINTER_HARVEST",
+      "target": "op:narenciye_akdeniz:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "stage:narenciye:WINTER_HARVEST",
+      "target": "op:narenciye_akdeniz:m12:2",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:dogu_karadeniz_kiyi",
+      "target": "crop:findik",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:findik",
+      "target": "stage:findik:EARLY_DORMANCY",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "karadeniz"
+    },
+    {
+      "source": "stage:findik:EARLY_DORMANCY",
+      "target": "risk:precipitation",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 64,
+      "level": "Yüksek"
+    },
+    {
+      "source": "stage:findik:EARLY_DORMANCY",
+      "target": "op:findik_karadeniz:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:gediz_buyuk_menderes",
+      "target": "crop:zeytin",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:zeytin",
+      "target": "stage:zeytin:LATE_HARVEST_REST",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "ege"
+    },
+    {
+      "source": "stage:zeytin:LATE_HARVEST_REST",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 34,
+      "level": "Orta"
+    },
+    {
+      "source": "stage:zeytin:LATE_HARVEST_REST",
+      "target": "op:zeytin_ege:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "stage:zeytin:LATE_HARVEST_REST",
+      "target": "op:zeytin_ege:m12:2",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:trakya_ergene",
+      "target": "crop:aycicegi",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:aycicegi",
+      "target": "stage:aycicegi:WINTER_CONSERVATION",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "marmara"
+    },
+    {
+      "source": "stage:aycicegi:WINTER_CONSERVATION",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 34,
+      "level": "Orta"
+    },
+    {
+      "source": "stage:aycicegi:WINTER_CONSERVATION",
+      "target": "op:aycicegi_marmara:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:yukari_firat_malatya",
+      "target": "crop:kayisi",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:kayisi",
+      "target": "stage:kayisi:DORMANCY",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "dogu_anadolu"
+    },
+    {
+      "source": "stage:kayisi:DORMANCY",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 77,
+      "level": "Kritik"
+    },
+    {
+      "source": "stage:kayisi:DORMANCY",
+      "target": "op:kayisi_dogu_anadolu:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:gap_harran_firat",
+      "target": "crop:antep_fistigi",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:antep_fistigi",
+      "target": "stage:antep_fistigi:EARLY_DORMANCY",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "guneydogu"
+    },
+    {
+      "source": "stage:antep_fistigi:EARLY_DORMANCY",
+      "target": "risk:precipitation",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 57,
+      "level": "Yüksek"
+    },
+    {
+      "source": "stage:antep_fistigi:EARLY_DORMANCY",
+      "target": "op:antep_fistigi_guneydogu:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    }
+  ]
+}

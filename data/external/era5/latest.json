@@ -1,0 +1,418 @@
+{
+  "source": "Open-Meteo Historical Weather API (ERA5 Seamless Reanalysis)",
+  "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+  "auth_required": false,
+  "period": "2006-2025",
+  "years_count": 20,
+  "updated_at_utc": "2026-12-10T11:01:53Z",
+  "regions": {
+    "ic_anadolu": {
+      "name": "İç Anadolu",
+      "lat": 39.92,
+      "lon": 32.85,
+      "months": {
+        "1": {
+          "temp_c": 1.4,
+          "precip_mm": 57.8,
+          "avg_monthly_gdd_base5": 7.1
+        },
+        "2": {
+          "temp_c": 3.32,
+          "precip_mm": 43.5,
+          "avg_monthly_gdd_base5": 25.5
+        },
+        "3": {
+          "temp_c": 7.01,
+          "precip_mm": 53.4,
+          "avg_monthly_gdd_base5": 88.2
+        },
+        "4": {
+          "temp_c": 12.05,
+          "precip_mm": 36.8,
+          "avg_monthly_gdd_base5": 213.2
+        },
+        "5": {
+          "temp_c": 16.9,
+          "precip_mm": 48.6,
+          "avg_monthly_gdd_base5": 368.8
+        },
+        "6": {
+          "temp_c": 21.22,
+          "precip_mm": 34.6,
+          "avg_monthly_gdd_base5": 486.5
+        },
+        "7": {
+          "temp_c": 24.81,
+          "precip_mm": 6.3,
+          "avg_monthly_gdd_base5": 614.2
+        },
+        "8": {
+          "temp_c": 25.46,
+          "precip_mm": 6.7,
+          "avg_monthly_gdd_base5": 634.1
+        },
+        "9": {
+          "temp_c": 20.7,
+          "precip_mm": 16.4,
+          "avg_monthly_gdd_base5": 471.1
+        },
+        "10": {
+          "temp_c": 14.6,
+          "precip_mm": 27.3,
+          "avg_monthly_gdd_base5": 297.5
+        },
+        "11": {
+          "temp_c": 8.45,
+          "precip_mm": 35.7,
+          "avg_monthly_gdd_base5": 113.8
+        },
+        "12": {
+          "temp_c": 3.65,
+          "precip_mm": 51.3,
+          "avg_monthly_gdd_base5": 22.9
+        }
+      }
+    },
+    "akdeniz": {
+      "name": "Akdeniz",
+      "lat": 36.89,
+      "lon": 30.71,
+      "months": {
+        "1": {
+          "temp_c": 9.03,
+          "precip_mm": 226.3,
+          "avg_monthly_gdd_base5": 127.7
+        },
+        "2": {
+          "temp_c": 9.74,
+          "precip_mm": 132.7,
+          "avg_monthly_gdd_base5": 135.1
+        },
+        "3": {
+          "temp_c": 12.07,
+          "precip_mm": 98.5,
+          "avg_monthly_gdd_base5": 219.2
+        },
+        "4": {
+          "temp_c": 15.64,
+          "precip_mm": 56.9,
+          "avg_monthly_gdd_base5": 319.1
+        },
+        "5": {
+          "temp_c": 20.12,
+          "precip_mm": 42.5,
+          "avg_monthly_gdd_base5": 468.8
+        },
+        "6": {
+          "temp_c": 25.37,
+          "precip_mm": 8.4,
+          "avg_monthly_gdd_base5": 611.0
+        },
+        "7": {
+          "temp_c": 29.18,
+          "precip_mm": 1.0,
+          "avg_monthly_gdd_base5": 749.7
+        },
+        "8": {
+          "temp_c": 29.1,
+          "precip_mm": 0.8,
+          "avg_monthly_gdd_base5": 747.1
+        },
+        "9": {
+          "temp_c": 25.37,
+          "precip_mm": 26.1,
+          "avg_monthly_gdd_base5": 611.1
+        },
+        "10": {
+          "temp_c": 20.03,
+          "precip_mm": 98.1,
+          "avg_monthly_gdd_base5": 465.8
+        },
+        "11": {
+          "temp_c": 14.88,
+          "precip_mm": 127.6,
+          "avg_monthly_gdd_base5": 296.4
+        },
+        "12": {
+          "temp_c": 10.85,
+          "precip_mm": 204.6,
+          "avg_monthly_gdd_base5": 181.7
+        }
+      }
+    },
+    "karadeniz": {
+      "name": "Karadeniz",
+      "lat": 41.28,
+      "lon": 36.33,
+      "months": {
+        "1": {
+          "temp_c": 5.59,
+          "precip_mm": 89.8,
+          "avg_monthly_gdd_base5": 52.8
+        },
+        "2": {
+          "temp_c": 5.98,
+          "precip_mm": 74.7,
+          "avg_monthly_gdd_base5": 59.2
+        },
+        "3": {
+          "temp_c": 8.06,
+          "precip_mm": 101.8,
+          "avg_monthly_gdd_base5": 104.6
+        },
+        "4": {
+          "temp_c": 11.21,
+          "precip_mm": 68.8,
+          "avg_monthly_gdd_base5": 186.3
+        },
+        "5": {
+          "temp_c": 15.56,
+          "precip_mm": 76.9,
+          "avg_monthly_gdd_base5": 327.4
+        },
+        "6": {
+          "temp_c": 20.28,
+          "precip_mm": 57.6,
+          "avg_monthly_gdd_base5": 458.4
+        },
+        "7": {
+          "temp_c": 22.75,
+          "precip_mm": 33.4,
+          "avg_monthly_gdd_base5": 550.3
+        },
+        "8": {
+          "temp_c": 23.52,
+          "precip_mm": 29.8,
+          "avg_monthly_gdd_base5": 574.0
+        },
+        "9": {
+          "temp_c": 20.06,
+          "precip_mm": 58.9,
+          "avg_monthly_gdd_base5": 451.9
+        },
+        "10": {
+          "temp_c": 15.88,
+          "precip_mm": 81.0,
+          "avg_monthly_gdd_base5": 337.4
+        },
+        "11": {
+          "temp_c": 11.58,
+          "precip_mm": 77.4,
+          "avg_monthly_gdd_base5": 197.9
+        },
+        "12": {
+          "temp_c": 7.76,
+          "precip_mm": 91.5,
+          "avg_monthly_gdd_base5": 98.1
+        }
+      }
+    },
+    "ege": {
+      "name": "Ege",
+      "lat": 38.42,
+      "lon": 27.14,
+      "months": {
+        "1": {
+          "temp_c": 7.68,
+          "precip_mm": 128.3,
+          "avg_monthly_gdd_base5": 100.4
+        },
+        "2": {
+          "temp_c": 8.92,
+          "precip_mm": 93.1,
+          "avg_monthly_gdd_base5": 119.1
+        },
+        "3": {
+          "temp_c": 11.54,
+          "precip_mm": 82.2,
+          "avg_monthly_gdd_base5": 203.9
+        },
+        "4": {
+          "temp_c": 15.73,
+          "precip_mm": 60.2,
+          "avg_monthly_gdd_base5": 321.9
+        },
+        "5": {
+          "temp_c": 20.78,
+          "precip_mm": 41.4,
+          "avg_monthly_gdd_base5": 489.3
+        },
+        "6": {
+          "temp_c": 25.88,
+          "precip_mm": 28.5,
+          "avg_monthly_gdd_base5": 626.5
+        },
+        "7": {
+          "temp_c": 29.25,
+          "precip_mm": 2.7,
+          "avg_monthly_gdd_base5": 751.8
+        },
+        "8": {
+          "temp_c": 29.27,
+          "precip_mm": 4.7,
+          "avg_monthly_gdd_base5": 752.3
+        },
+        "9": {
+          "temp_c": 24.65,
+          "precip_mm": 22.8,
+          "avg_monthly_gdd_base5": 589.5
+        },
+        "10": {
+          "temp_c": 18.8,
+          "precip_mm": 70.8,
+          "avg_monthly_gdd_base5": 427.7
+        },
+        "11": {
+          "temp_c": 13.88,
+          "precip_mm": 93.1,
+          "avg_monthly_gdd_base5": 266.5
+        },
+        "12": {
+          "temp_c": 9.43,
+          "precip_mm": 108.6,
+          "avg_monthly_gdd_base5": 143.8
+        }
+      }
+    },
+    "marmara": {
+      "name": "Marmara",
+      "lat": 40.18,
+      "lon": 29.06,
+      "months": {
+        "1": {
+          "temp_c": 5.04,
+          "precip_mm": 105.4,
+          "avg_monthly_gdd_base5": 49.4
+        },
+        "2": {
+          "temp_c": 6.35,
+          "precip_mm": 90.1,
+          "avg_monthly_gdd_base5": 67.3
+        },
+        "3": {
+          "temp_c": 9.08,
+          "precip_mm": 99.5,
+          "avg_monthly_gdd_base5": 134.9
+        },
+        "4": {
+          "temp_c": 13.27,
+          "precip_mm": 71.9,
+          "avg_monthly_gdd_base5": 248.1
+        },
+        "5": {
+          "temp_c": 17.95,
+          "precip_mm": 67.4,
+          "avg_monthly_gdd_base5": 401.3
+        },
+        "6": {
+          "temp_c": 22.12,
+          "precip_mm": 58.8,
+          "avg_monthly_gdd_base5": 513.6
+        },
+        "7": {
+          "temp_c": 24.57,
+          "precip_mm": 20.4,
+          "avg_monthly_gdd_base5": 606.6
+        },
+        "8": {
+          "temp_c": 25.04,
+          "precip_mm": 19.3,
+          "avg_monthly_gdd_base5": 621.4
+        },
+        "9": {
+          "temp_c": 21.29,
+          "precip_mm": 60.9,
+          "avg_monthly_gdd_base5": 488.6
+        },
+        "10": {
+          "temp_c": 16.24,
+          "precip_mm": 77.4,
+          "avg_monthly_gdd_base5": 348.4
+        },
+        "11": {
+          "temp_c": 11.76,
+          "precip_mm": 71.6,
+          "avg_monthly_gdd_base5": 204.2
+        },
+        "12": {
+          "temp_c": 7.38,
+          "precip_mm": 103.9,
+          "avg_monthly_gdd_base5": 91.0
+        }
+      }
+    },
+    "dogu_anadolu": {
+      "name": "Doğu Anadolu",
+      "lat": 39.9,
+      "lon": 41.27,
+      "months": {
+        "1": {
+          "temp_c": -6.79,
+          "precip_mm": 40.2,
+          "avg_monthly_gdd_base5": 0.0
+        },
+        "2": {
+          "temp_c": -4.97,
+          "precip_mm": 38.6,
+          "avg_monthly_gdd_base5": 0.0
+        },
+        "3": {
+          "temp_c": -0.61,
+          "precip_mm": 73.3,
+          "avg_monthly_gdd_base5": 0.7
+        },
+        "4": {
+          "temp_c": 4.85,
+          "precip_mm": 87.0,
+          "avg_monthly_gdd_base5": 41.9
+        },
+        "5": {
+          "temp_c": 10.12,
+          "precip_mm": 104.6,
+          "avg_monthly_gdd_base5": 160.4
+        },
+        "6": {
+          "temp_c": 15.31,
+          "precip_mm": 60.5,
+          "avg_monthly_gdd_base5": 309.3
+        },
+        "7": {
+          "temp_c": 18.28,
+          "precip_mm": 44.3,
+          "avg_monthly_gdd_base5": 411.7
+        },
+        "8": {
+          "temp_c": 19.37,
+          "precip_mm": 25.9,
+          "avg_monthly_gdd_base5": 445.4
+        },
+        "9": {
+          "temp_c": 15.18,
+          "precip_mm": 22.7,
+          "avg_monthly_gdd_base5": 305.7
+        },
+        "10": {
+          "temp_c": 8.84,
+          "precip_mm": 41.6,
+          "avg_monthly_gdd_base5": 126.9
+        },
+        "11": {
+          "temp_c": 1.68,
+          "precip_mm": 39.8,
+          "avg_monthly_gdd_base5": 8.6
+        },
+        "12": {
+          "temp_c": -4.2,
+          "precip_mm": 36.0,
+          "avg_monthly_gdd_base5": 0.2
+        }
+      }
+    }
+  },
+  "errors": [
+    {
+      "region_id": "guneydogu",
+      "error": "429 Client Error: Too Many Requests for url: https://archive-api.open-meteo.com/v1/archive?latitude=37.91&longitude=40.23&start_date=2006-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum&models=era5_seamless&timezone=Europe%2FIstanbul"
+    }
+  ]
+}
