@@ -157,11 +157,20 @@
     top: 0;
     height: 100vh;
     overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
   }
 
   .sidebar-card {
+    position: static;
     margin-top: auto;
-    position: sticky;
-    bottom: 1rem;
+    padding: 0.75rem;
+    font-size: 0.78rem;
+  }
+
+  .sidebar-card a {
+    padding: 0.12rem 0;
+    line-height: 1.35;
   }
 }
