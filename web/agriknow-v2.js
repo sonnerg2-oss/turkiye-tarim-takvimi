@@ -21,10 +21,12 @@
     warnings: null,
     sources: null,
     phenology: null,
+    normsLongTerm: null,
     legacyCalendar: {}
   };
 
   let isRenderingMatrix = false;
+  let isRenderingComparison = false;
 
   function riskClass(level) {
     const map = { "Düşük": "dusuk", "Orta": "orta", "Yüksek": "yuksek", "Kritik": "kritik" };
@@ -54,6 +56,58 @@
       .toLocaleLowerCase("tr");
     const onlyHighRisk = document.getElementById("v2-only-high-risk")?.checked || false;
     return { region, query, onlyHighRisk };
+  }
+
+  function fmtTemp(val) {
+    return val !== undefined && val !== null ? `${Number(val).toFixed(1)}°C` : "–";
+  }
+
+  function fmtDelta(val) {
+    if (val === undefined || val === null) return "–";
+    const n = Number(val);
+    return `${n > 0 ? "+" : ""}${n.toFixed(1)}°C`;
+  }
+
+  function deltaColor(val) {
+    if (val === undefined || val === null) return "inherit";
+    const n = Number(val);
+    if (n >= 1.5) return "#b45309";
+    if (n <= -1.5) return "#1d4ed8";
+    return "#1b4332";
+  }
+
+  function probBadge(pct, kind) {
+    if (pct === undefined || pct === null) return "–";
+    const n = Number(pct);
+    let bg = "#f1f5f9";
+    let color = "#334155";
+    if (kind === "frost" && n >= 40) {
+      bg = "#dbeafe";
+      color = "#1e40af";
+    } else if (kind === "frost" && n >= 15) {
+      bg = "#eff6ff";
+      color = "#2563eb";
+    } else if (kind === "heat" && n >= 30) {
+      bg = "#fee2e2";
+      color = "#991b1b";
+    } else if (kind === "heat" && n >= 10) {
+      bg = "#ffedd5";
+      color = "#9a3412";
+    }
+    return `<span style="display:inline-block;padding:0.12rem 0.45rem;border-radius:999px;font-weight:700;font-size:0.78rem;background:${bg};color:${color};">%${n.toFixed(1)}</span>`;
+  }
+
+  function relabel99To86(rootEl) {
+    if (!rootEl) return;
+    const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeValue && /99\s*[Yy]ıl/i.test(node.nodeValue)) {
+        node.nodeValue = node.nodeValue
+          .replace(/99\s*yıllık/gi, "86 yıllık (ERA5)")
+          .replace(/99\s*Yıl/g, "86 Yıl (ERA5)");
+      }
+    }
   }
 
   function mountShell(root) {
@@ -132,7 +186,7 @@
               </div>
               <div style="font-size:0.78rem;color:var(--muted,#5c6b63);">${z.yield_pressure_signal}</div>
               <ul class="v2-ops">
-                ${z.signals.map((s) => `<li><strong>${s.horizon_days}g:</strong> ${s.summary}</li>`).join("")}
+                ${z.signals.map((s) => `<li><strong>${s.horizon_days}g:</strong>${s.summary}</li>`).join("")}
               </ul>
             </article>`
           )
@@ -214,193 +268,15 @@
       : `<p style="font-size:0.86rem;color:var(--muted,#5c6b63);">Seçili filtreye uygun fenoloji kaydı bulunamadı.</p>`;
   }
 
-  function getMergedTasksForCell(regionId, monthNum) {
-    const mk = String(monthNum);
-    const items = [];
-    const profiles = (state.phenology && state.phenology.profiles) || [];
+  function renderEnrichedComparisonTable() {
+    const tbody = document.getElementById("comparison-tbody");
+    const activeReport = state.reports[state.period] || state.reports.weekly;
+    if (!tbody || !activeReport || isRenderingComparison) return;
 
-    profiles.forEach((p) => {
-      if (p.region_id !== regionId) return;
-      const md = p.months && p.months[mk];
-      if (!md) return;
-      items.push({
-        crop: p.crop_name,
-        stage: md.stage_name,
-        sensitivity: md.sensitivity,
-        operations: md.operations || []
-      });
-    });
-
-    const legacy = (state.legacyCalendar[regionId] && state.legacyCalendar[regionId][mk]) || [];
-    legacy.forEach((leg) => {
-      const legCropNorm = (leg.crop || "").toLocaleLowerCase("tr");
-      const alreadyExists = items.some((it) => {
-        const cNorm = it.crop.toLocaleLowerCase("tr");
-        return cNorm.includes(legCropNorm.split("/")[0].trim()) || legCropNorm.includes(cNorm.split(" ")[0]);
-      });
-      if (!alreadyExists) {
-        items.push({
-          crop: leg.crop,
-          stage: leg.stage,
-          sensitivity: leg.sensitivity,
-          operations: []
-        });
-      }
-    });
-
-    return items;
-  }
-
-  function renderEnrichedCalendarMatrix() {
-    const tbody = document.getElementById("calendar-matrix-tbody");
-    if (!tbody || !state.phenology || isRenderingMatrix) return;
-
-    isRenderingMatrix = true;
+    isRenderingComparison = true;
     try {
-      const { region, query } = getActiveFilters();
-      const activeReport = state.reports[state.period] || state.reports.weekly;
-      const activeMonth = activeReport ? Number(activeReport.month) : new Date().getMonth() + 1;
-
-      const visibleRegions = REGION_LIST.filter((r) => region === "all" || r.id === region);
-      tbody.innerHTML = "";
-
-      visibleRegions.forEach((reg) => {
-        const tr = document.createElement("tr");
-        tr.dataset.v2Row = "1";
-
-        const nameTd = document.createElement("td");
-        nameTd.innerHTML = `<strong>${reg.name}</strong>`;
-        tr.appendChild(nameTd);
-
-        for (let m = 1; m <= 12; m++) {
-          const td = document.createElement("td");
-          let tasks = getMergedTasksForCell(reg.id, m);
-
-          if (query) {
-            tasks = tasks.filter((t) =>
-              `${reg.name} ${t.crop} ${t.stage} ${(t.operations || []).join(" ")}`
-                .toLocaleLowerCase("tr")
-                .includes(query)
-            );
-          }
-
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = `cal-cell ${tasks.length > 0 ? "has-task" : ""} ${m === activeMonth ? "current-month" : ""}`;
-          btn.textContent = tasks.length > 0 ? String(tasks.length) : "·";
-          btn.title =
-            tasks.length > 0
-              ? `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: ${tasks.map((t) => `${t.crop} (${t.stage})`).join(", ")}`
-              : `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: Kayıtlı işlem yok`;
-
-          if (tasks.length > 0) {
-            btn.addEventListener("click", () => {
-              const regionSelect = document.getElementById("filter-region");
-              if (regionSelect && regionSelect.value !== reg.id) {
-                regionSelect.value = reg.id;
-                regionSelect.dispatchEvent(new Event("change"));
-              }
-              const meta = document.getElementById("report-meta");
-              if (meta) {
-                const summary = tasks
-                  .map((t) => `• ${t.crop} — ${t.stage}${t.operations.length ? ` (${t.operations[0]})` : ""}`)
-                  .join(" | ");
-                meta.textContent = `${reg.name} · ${MONTH_NAMES_TR[m - 1]}: ${summary}`;
-              }
-            });
-          }
-
-          td.appendChild(btn);
-          tr.appendChild(td);
-        }
-
-        tbody.appendChild(tr);
-      });
-    } finally {
-      isRenderingMatrix = false;
-    }
-  }
-
-  function syncAllV2Views() {
-    requestAnimationFrame(() => {
-      renderWarnings();
-      renderPhenology();
-      renderEnrichedCalendarMatrix();
-    });
-  }
-
-  async function init() {
-    const root = document.getElementById("agriknow-v2-root");
-    if (!root) return;
-    mountShell(root);
-
-    const [weekly, monthly, scores, warnings, sources, phenology, legacyCal] = await Promise.all([
-      fetchJsonSafe("data/reports/weekly/latest.json"),
-      fetchJsonSafe("data/reports/monthly/latest.json"),
-      fetchJsonSafe("data/api/v1/scores/latest.json"),
-      fetchJsonSafe("data/api/v1/warnings/latest.json"),
-      fetchJsonSafe("data/metadata/sources.json"),
-      fetchJsonSafe("data/crops/phenology_matrix.json"),
-      fetchJsonSafe("data/crops/regional_calendar.json")
-    ]);
-
-    state.reports = { weekly, monthly };
-    state.scores = scores;
-    state.warnings = warnings;
-    state.sources = sources;
-    state.phenology = phenology;
-    state.legacyCalendar = (legacyCal && legacyCal.calendar) || {};
-
-    const pill = document.getElementById("v2-score-pill");
-    if (pill) {
-      if (scores && scores.national_index) {
-        const n = scores.national_index;
-        pill.textContent = `AGRIKNOW Skoru: ${n.agriknow_score}/100 (${n.grade} · ${n.grade_label})`;
-      } else {
-        pill.textContent = "AGRIKNOW Skoru: Veri bekleniyor";
-      }
-    }
-
-    const srcBar = document.getElementById("v2-sources-bar");
-    if (srcBar && sources) {
-      const activeChips = (sources.active_connectors || []).map(
-        (s) => `<span class="v2-source-chip">✓ ${s.name} (${s.status})</span>`
-      );
-      const plannedChips = (sources.planned_institutional_connectors || []).map(
-        (s) => `<span class="v2-source-chip planned">◷ ${s.name}</span>`
-      );
-      srcBar.innerHTML = [...activeChips, ...plannedChips].join("");
-    }
-
-    // app.js asenkron yükleme veya filtre sonrası matrisi ezerse fenoloji katmanını otomatik koru
-    const matrixTbody = document.getElementById("calendar-matrix-tbody");
-    if (matrixTbody) {
-      const observer = new MutationObserver(() => {
-        if (isRenderingMatrix || !state.phenology) return;
-        if (matrixTbody.children.length > 0 && !matrixTbody.querySelector("tr[data-v2-row='1']")) {
-          renderEnrichedCalendarMatrix();
-        }
-      });
-      observer.observe(matrixTbody, { childList: true });
-    }
-
-    document.getElementById("filter-region")?.addEventListener("change", syncAllV2Views);
-    document.getElementById("filter-search")?.addEventListener("input", syncAllV2Views);
-    document.getElementById("filter-archive")?.addEventListener("change", syncAllV2Views);
-    document.getElementById("category-chips")?.addEventListener("click", syncAllV2Views);
-    document.getElementById("v2-only-high-risk")?.addEventListener("change", syncAllV2Views);
-
-    document.getElementById("btn-weekly")?.addEventListener("click", () => {
-      state.period = "weekly";
-      syncAllV2Views();
-    });
-    document.getElementById("btn-monthly")?.addEventListener("click", () => {
-      state.period = "monthly";
-      syncAllV2Views();
-    });
-
-    syncAllV2Views();
-  }
-
-  document.addEventListener("DOMContentLoaded", init);
-})();
+      const section = tbody.closest("section");
+      if (section) {
+        const h2 = section.querySelector("h2");
+        if (h2) {
+          h2.textContent = "86 Yıl (ERA5 1940–20
