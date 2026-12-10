@@ -1,17 +1,17 @@
 ﻿(function () {
   const MONTH_NAMES_TR = [
-    "Ocak", "Åžubat", "Mart", "Nisan", "MayÄ±s", "Haziran",
-    "Temmuz", "AÄŸustos", "EylÃ¼l", "Ekim", "KasÄ±m", "AralÄ±k"
+    "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
+    "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"
   ];
 
   const REGION_LIST = [
-    { id: "ic_anadolu", name: "Ä°Ã§ Anadolu" },
+    { id: "ic_anadolu", name: "İç Anadolu" },
     { id: "akdeniz", name: "Akdeniz" },
     { id: "karadeniz", name: "Karadeniz" },
     { id: "ege", name: "Ege" },
     { id: "marmara", name: "Marmara" },
-    { id: "dogu_anadolu", name: "DoÄŸu Anadolu" },
-    { id: "guneydogu", name: "GÃ¼neydoÄŸu Anadolu" }
+    { id: "dogu_anadolu", name: "Doğu Anadolu" },
+    { id: "guneydogu", name: "Güneydoğu Anadolu" }
   ];
 
   const state = {
@@ -31,7 +31,7 @@
   let isRenderingComparison = false;
 
   function riskClass(level) {
-    const map = { "DÃ¼ÅŸÃ¼k": "dusuk", "Orta": "orta", "YÃ¼ksek": "yuksek", "Kritik": "kritik" };
+    const map = { "Düşük": "dusuk", "Orta": "orta", "Yüksek": "yuksek", "Kritik": "kritik" };
     return map[level] || "dusuk";
   }
 
@@ -51,7 +51,7 @@
     };
     const p = palette[grade] || { bg: "#f1f5f9", fg: "#334155" };
     const shortLabel = label ? label.split("/")[0].trim() : "";
-    const text = shortLabel ? `${grade} Â· ${shortLabel}` : `${grade}`;
+    const text = shortLabel ? `${grade} · ${shortLabel}` : `${grade}`;
     const styleAttr = `display:inline-flex;align-items:center;gap:0.35rem;padding:0.15rem 0.55rem;border-radius:999px;font-weight:700;font-size:0.78rem;background:${p.bg};color:${p.fg};`;
     return `<span title="${label || ""}" style="${styleAttr}">${text}</span>`;
   }
@@ -76,13 +76,13 @@
   }
 
   function fmtTemp(val) {
-    return val !== undefined && val !== null ? `${Number(val).toFixed(1)}Â°C` : "â€“";
+    return val !== undefined && val !== null ? `${Number(val).toFixed(1)}°C` : "–";
   }
 
   function fmtDelta(val) {
-    if (val === undefined || val === null) return "â€“";
+    if (val === undefined || val === null) return "–";
     const n = Number(val);
-    return `${n > 0 ? "+" : ""}${n.toFixed(1)}Â°C`;
+    return `${n > 0 ? "+" : ""}${n.toFixed(1)}°C`;
   }
 
   function deltaColor(val) {
@@ -94,7 +94,7 @@
   }
 
   function probBadge(pct, kind) {
-    if (pct === undefined || pct === null) return "â€“";
+    if (pct === undefined || pct === null) return "–";
     const n = Number(pct);
     let bg = "#f1f5f9";
     let color = "#334155";
@@ -120,10 +120,10 @@
     const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT);
     let node;
     while ((node = walker.nextNode())) {
-      if (node.nodeValue && /99\s*[Yy]Ä±l/i.test(node.nodeValue)) {
+      if (node.nodeValue && /99\s*[Yy]ıl/i.test(node.nodeValue)) {
         node.nodeValue = node.nodeValue
-          .replace(/99\s*yÄ±llÄ±k/gi, "86 yÄ±llÄ±k (ERA5)")
-          .replace(/99\s*YÄ±l/g, "86 YÄ±l (ERA5)");
+          .replace(/99\s*yıllık/gi, "86 yıllık (ERA5)")
+          .replace(/99\s*Yıl/g, "86 Yıl (ERA5)");
       }
     }
   }
@@ -157,12 +157,12 @@
       <section class="v2-section">
         <div class="v2-header">
           <div>
-            <h2>AGRIKNOW Ulusal Skoru ve 14â€“30 GÃ¼nlÃ¼k Erken UyarÄ±lar</h2>
-            <p>BileÅŸik 0â€“100 tarÄ±msal saÄŸlÄ±k skoru ve agro-ekolojik havza bazlÄ± ileri dÃ¶nem risk sinyalleri</p>
+            <h2>AGRIKNOW Ulusal Skoru ve 14–30 Günlük Erken Uyarılar</h2>
+            <p>Bileşik 0–100 tarımsal sağlık skoru ve agro-ekolojik havza bazlı ileri dönem risk sinyalleri</p>
           </div>
           <div class="v2-toolbar">
-            <div id="v2-score-pill" class="v2-score-pill">AGRIKNOW Skoru: yÃ¼kleniyor...</div>
-            <button type="button" id="v2-export-csv" class="v2-export-btn">v2 Analiz CSV Ä°ndir</button>
+            <div id="v2-score-pill" class="v2-score-pill">AGRIKNOW Skoru: yükleniyor...</div>
+            <button type="button" id="v2-export-csv" class="v2-export-btn">v2 Analiz CSV İndir</button>
           </div>
         </div>
         <div id="v2-comparative-strip" class="v2-kpi-strip"></div>
@@ -172,12 +172,12 @@
       <section class="v2-section">
         <div class="v2-header">
           <div>
-            <h2>BÃ¶lge ve ÃœrÃ¼n BazlÄ± AGRIKNOW Skor Tablosu (Aâ€“E)</h2>
-            <p>Risk dayanÄ±klÄ±lÄ±ÄŸÄ± (%55), iklim normallerine uyum (%35) ve veri gÃ¼venilirliÄŸi (%10) bileÅŸimi</p>
+            <h2>Bölge ve Ürün Bazlı AGRIKNOW Skor Tablosu (A–E)</h2>
+            <p>Risk dayanıklılığı (%55), iklim normallerine uyum (%35) ve veri güvenilirliği (%10) bileşimi</p>
           </div>
           <div class="v2-toolbar">
-            <button type="button" id="v2-tab-regions" class="v2-tab-btn active">BÃ¶lgesel Skorlar (7)</button>
-            <button type="button" id="v2-tab-crops" class="v2-tab-btn">ÃœrÃ¼n Profilleri</button>
+            <button type="button" id="v2-tab-regions" class="v2-tab-btn active">Bölgesel Skorlar (7)</button>
+            <button type="button" id="v2-tab-crops" class="v2-tab-btn">Ürün Profilleri</button>
           </div>
         </div>
         <div class="table-wrap">
@@ -191,12 +191,12 @@
       <section class="v2-section">
         <div class="v2-header">
           <div>
-            <h2>Fenoloji, Saha OperasyonlarÄ± ve 5'li Risk Endeksi</h2>
-            <p>ÃœrÃ¼n geliÅŸim evrelerine gÃ¶re Don, KuraklÄ±k, IsÄ±, YaÄŸÄ±ÅŸ ve HastalÄ±k risk daÄŸÄ±lÄ±mÄ±</p>
+            <h2>Fenoloji, Saha Operasyonları ve 5'li Risk Endeksi</h2>
+            <p>Ürün gelişim evrelerine göre Don, Kuraklık, Isı, Yağış ve Hastalık risk dağılımı</p>
           </div>
           <label class="v2-toggle">
             <input type="checkbox" id="v2-only-high-risk" />
-            <span>Sadece YÃ¼ksek/Kritik Risk (â‰¥55)</span>
+            <span>Sadece Yüksek/Kritik Risk (≥55)</span>
           </label>
         </div>
         <div id="v2-phenology-grid" class="v2-grid"></div>
@@ -205,8 +205,8 @@
       <section class="v2-section">
         <div class="v2-header">
           <div>
-            <h2>AÃ§Ä±k Veri KaynaklarÄ± ve API UÃ§larÄ± (v1)</h2>
-            <p>Aktif beslenen aÃ§Ä±k veri baÄŸlayÄ±cÄ±larÄ± ve planlanan kurumsal entegrasyonlar</p>
+            <h2>Açık Veri Kaynakları ve API Uçları (v1)</h2>
+            <p>Aktif beslenen açık veri bağlayıcıları ve planlanan kurumsal entegrasyonlar</p>
           </div>
         </div>
         <div id="v2-sources-bar" class="v2-sources-bar"></div>
@@ -224,7 +224,7 @@
     }
     strip.innerHTML = `
       <div class="v2-kpi-box">
-        <span>Ulusal Ort. SÄ±caklÄ±k</span>
+        <span>Ulusal Ort. Sıcaklık</span>
         <strong>${fmtTemp(b.avg_temp_c)}</strong>
       </div>
       <div class="v2-kpi-box">
@@ -232,7 +232,7 @@
         <strong>${b.avg_max_risk_score} / 100</strong>
       </div>
       <div class="v2-kpi-box">
-        <span>En YÃ¼ksek Riskli BÃ¶lge</span>
+        <span>En Yüksek Riskli Bölge</span>
         <strong>${b.highest_risk_region}</strong>
       </div>
       <div class="v2-kpi-box">
@@ -240,7 +240,7 @@
         <strong>${b.driest_anomaly_region}</strong>
       </div>
       <div class="v2-kpi-box">
-        <span>En SÄ±cak Anomali (86Y)</span>
+        <span>En Sıcak Anomali (86Y)</span>
         <strong>${b.warmest_anomaly_region}</strong>
       </div>
     `;
@@ -256,12 +256,12 @@
     if (state.scoreTab === "regions") {
       thead.innerHTML = `
         <tr>
-          <th>BÃ¶lge</th>
+          <th>Bölge</th>
           <th>AGRIKNOW Skoru</th>
           <th>Not</th>
-          <th>Ä°klim Uyumu</th>
+          <th>İklim Uyumu</th>
           <th>Maks. Risk</th>
-          <th>UyarÄ± SayÄ±sÄ±</th>
+          <th>Uyarı Sayısı</th>
         </tr>
       `;
       const rows = (state.scores.regions || []).filter((r) => {
@@ -284,16 +284,16 @@
             </tr>`
             )
             .join("")
-        : `<tr><td colspan="6" style="color:var(--muted,#5c6b63);">SeÃ§ili filtreye uygun bÃ¶lge skoru bulunamadÄ±.</td></tr>`;
+        : `<tr><td colspan="6" style="color:var(--muted,#5c6b63);">Seçili filtreye uygun bölge skoru bulunamadı.</td></tr>`;
     } else {
       thead.innerHTML = `
         <tr>
-          <th>BÃ¶lge</th>
-          <th>ÃœrÃ¼n</th>
+          <th>Bölge</th>
+          <th>Ürün</th>
           <th>Fenolojik Evre</th>
           <th>AGRIKNOW Skoru</th>
           <th>Not</th>
-          <th>BaskÄ±n Risk</th>
+          <th>Baskın Risk</th>
         </tr>
       `;
       const rows = (state.scores.crops || []).filter((c) => {
@@ -319,7 +319,7 @@
             </tr>`
             )
             .join("")
-        : `<tr><td colspan="6" style="color:var(--muted,#5c6b63);">SeÃ§ili filtreye uygun Ã¼rÃ¼n skoru bulunamadÄ±.</td></tr>`;
+        : `<tr><td colspan="6" style="color:var(--muted,#5c6b63);">Seçili filtreye uygun ürün skoru bulunamadı.</td></tr>`;
     }
   }
 
@@ -433,7 +433,7 @@
             </article>`
           )
           .join("")
-      : `<p style="font-size:0.86rem;color:var(--muted,#5c6b63);">SeÃ§ili filtre iÃ§in kritik erken uyarÄ± sinyali bulunmuyor.</p>`;
+      : `<p style="font-size:0.86rem;color:var(--muted,#5c6b63);">Seçili filtre için kritik erken uyarı sinyali bulunmuyor.</p>`;
   }
 
   function renderPhenology() {
@@ -468,10 +468,10 @@
         const s = r.scores || {};
         const bars = [
           ["Don", s.frost || 0],
-          ["KuraklÄ±k", s.drought || 0],
-          ["IsÄ±", s.heat || 0],
-          ["YaÄŸÄ±ÅŸ", s.precipitation || 0],
-          ["HastalÄ±k", s.disease || 0]
+          ["Kuraklık", s.drought || 0],
+          ["Isı", s.heat || 0],
+          ["Yağış", s.precipitation || 0],
+          ["Hastalık", s.disease || 0]
         ]
           .map(
             ([label, val]) => `
@@ -489,7 +489,7 @@
           <article class="v2-card">
             <div class="v2-card-head">
               <div>
-                <strong>${reg.region_name} â€” ${prof.crop_name}</strong>
+                <strong>${reg.region_name} — ${prof.crop_name}</strong>
                 <div><span class="v2-stage-pill">${prof.stage_name}</span></div>
               </div>
               <span class="v2-badge ${riskClass(r.level)}">Risk: ${r.total_risk}/100 (${r.level})</span>
@@ -497,7 +497,7 @@
             <div style="font-size:0.78rem;color:var(--muted,#5c6b63);"><strong>Hassasiyet:</strong> ${prof.sensitivity}</div>
             <div class="v2-bars">${bars}</div>
             <div>
-              <div style="font-size:0.78rem;font-weight:700;color:var(--primary,#1B4332);">Saha OperasyonlarÄ±</div>
+              <div style="font-size:0.78rem;font-weight:700;color:var(--primary,#1B4332);">Saha Operasyonları</div>
               <ul class="v2-ops">${ops}</ul>
             </div>
           </article>
@@ -507,7 +507,7 @@
 
     grid.innerHTML = cards.length
       ? cards.join("")
-      : `<p style="font-size:0.86rem;color:var(--muted,#5c6b63);">SeÃ§ili filtreye uygun fenoloji kaydÄ± bulunamadÄ±.</p>`;
+      : `<p style="font-size:0.86rem;color:var(--muted,#5c6b63);">Seçili filtreye uygun fenoloji kaydı bulunamadı.</p>`;
   }
 
   function renderEnrichedComparisonTable() {
@@ -521,12 +521,12 @@
       if (section) {
         const h2 = section.querySelector("h2");
         if (h2) {
-          h2.textContent = "86 YÄ±l (ERA5 1940â€“2025) vs. 20 YÄ±l BÃ¶lgesel Ä°klim & OlasÄ±lÄ±k KarÅŸÄ±laÅŸtÄ±rmasÄ±";
+          h2.textContent = "86 Yıl (ERA5 1940–2025) vs. 20 Yıl Bölgesel İklim & Olasılık Karşılaştırması";
         }
         const sub = section.querySelector("p");
         if (sub) {
           sub.textContent =
-            "SeÃ§ili ay iÃ§in Copernicus ERA5 86 yÄ±llÄ±k normaller, son 20 yÄ±l trendi, yaÄŸÄ±ÅŸ daÄŸÄ±lÄ±mÄ± (P20/P50/P80) ve don/sÄ±cak gÃ¼nÃ¼ olasÄ±lÄ±klarÄ±";
+            "Seçili ay için Copernicus ERA5 86 yıllık normaller, son 20 yıl trendi, yağış dağılımı (P20/P50/P80) ve don/sıcak günü olasılıkları";
         }
       }
 
@@ -536,14 +536,14 @@
         if (thead) {
           thead.innerHTML = `
             <tr>
-              <th>BÃ¶lge</th>
-              <th>GÃ¼ncel Ort.</th>
+              <th>Bölge</th>
+              <th>Güncel Ort.</th>
               <th>86Y Norm. (ERA5)</th>
               <th>20Y Trend</th>
               <th>86Y / 20Y Sapma</th>
-              <th>YaÄŸÄ±ÅŸ (P20 / P50 / P80)</th>
-              <th>Don GÃ¼nÃ¼ (â‰¤0Â°C)</th>
-              <th>SÄ±cak Stresi (â‰¥35Â°C)</th>
+              <th>Yağış (P20 / P50 / P80)</th>
+              <th>Don Günü (≤0°C)</th>
+              <th>Sıcak Stresi (≥35°C)</th>
             </tr>
           `;
         }
@@ -571,8 +571,8 @@
 
         const precipCell =
           mNorm.precip_p50_mm !== undefined
-            ? `<span title="86 yÄ±llÄ±k ERA5 yaÄŸÄ±ÅŸ yÃ¼zdelikleri (Kurak P20 / Medyan P50 / YaÄŸÄ±ÅŸlÄ± P80)">${mNorm.precip_p20_mm} / <strong>${mNorm.precip_p50_mm}</strong> / ${mNorm.precip_p80_mm} mm</span>`
-            : `${ref20.precip_mm ?? "â€“"} mm`;
+            ? `<span title="86 yıllık ERA5 yağış yüzdelikleri (Kurak P20 / Medyan P50 / Yağışlı P80)">${mNorm.precip_p20_mm} / <strong>${mNorm.precip_p50_mm}</strong> / ${mNorm.precip_p80_mm} mm</span>`
+            : `${ref20.precip_mm ?? "–"} mm`;
 
         const tr = document.createElement("tr");
         tr.dataset.v2Comp = "1";
@@ -669,11 +669,11 @@
           const btn = document.createElement("button");
           btn.type = "button";
           btn.className = `cal-cell ${tasks.length > 0 ? "has-task" : ""} ${m === activeMonth ? "current-month" : ""}`;
-          btn.textContent = tasks.length > 0 ? String(tasks.length) : "Â·";
+          btn.textContent = tasks.length > 0 ? String(tasks.length) : "·";
           btn.title =
             tasks.length > 0
               ? `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: ${tasks.map((t) => `${t.crop} (${t.stage})`).join(", ")}`
-              : `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: KayÄ±tlÄ± iÅŸlem yok`;
+              : `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: Kayıtlı işlem yok`;
 
           if (tasks.length > 0) {
             btn.addEventListener("click", () => {
@@ -685,9 +685,9 @@
               const meta = document.getElementById("report-meta");
               if (meta) {
                 const summary = tasks
-                  .map((t) => `â€¢ ${t.crop} â€” ${t.stage}${t.operations.length ? ` (${t.operations[0]})` : ""}`)
+                  .map((t) => `• ${t.crop} — ${t.stage}${t.operations.length ? ` (${t.operations[0]})` : ""}`)
                   .join(" | ");
-                meta.textContent = `${reg.name} Â· ${MONTH_NAMES_TR[m - 1]}: ${summary}`;
+                meta.textContent = `${reg.name} · ${MONTH_NAMES_TR[m - 1]}: ${summary}`;
               }
             });
           }
@@ -757,7 +757,7 @@
     if (pill) {
       if (scores && scores.national_index) {
         const n = scores.national_index;
-        pill.textContent = `AGRIKNOW Skoru: ${n.agriknow_score}/100 (${n.grade} Â· ${n.grade_label})`;
+        pill.textContent = `AGRIKNOW Skoru: ${n.agriknow_score}/100 (${n.grade} · ${n.grade_label})`;
       } else {
         pill.textContent = "AGRIKNOW Skoru: Veri bekleniyor";
       }
@@ -766,10 +766,10 @@
     const srcBar = document.getElementById("v2-sources-bar");
     if (srcBar && sources) {
       const activeChips = (sources.active_connectors || []).map(
-        (s) => `<span class="v2-source-chip">âœ“ ${s.name} (${s.status})</span>`
+        (s) => `<span class="v2-source-chip">✓ ${s.name} (${s.status})</span>`
       );
       const plannedChips = (sources.planned_institutional_connectors || []).map(
-        (s) => `<span class="v2-source-chip planned">â—· ${s.name}</span>`
+        (s) => `<span class="v2-source-chip planned">◷ ${s.name}</span>`
       );
       srcBar.innerHTML = [...activeChips, ...plannedChips].join("");
     }
