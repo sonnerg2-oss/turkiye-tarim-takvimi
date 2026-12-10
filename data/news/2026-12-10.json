@@ -1,15 +1,15 @@
 {
-  "updated_at_utc": "2026-12-10T11:02:25Z",
+  "updated_at_utc": "2026-12-10T19:15:48Z",
   "count": 35,
   "last_7d_count": 2,
   "by_source": {
     "TarımTürk — Hayvancılık": 15,
-    "Sabah": 1,
+    "Mersin Portal": 1,
     "Tarım Dünyası": 1,
+    "Sabah": 1,
     "United Nations Development Programme": 1,
     "MİA Haber": 1,
     "TRT Haber": 1,
-    "Yeni Şafak": 1,
     "Gıda Bülteni": 1,
     "Haberton": 1,
     "Anka Haber": 1,
@@ -191,13 +191,14 @@
       "category": "gubreleme_sulama"
     },
     {
-      "title": "Besler’in SAFER projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95’i aştı",
-      "summary": "Besler’in SAFER projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95’i aştı Sabah",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZDFoVFUxWEpqTVBKSTJxekdwcFhQelJDZE43YVNPdEl1a3dLam13bGZtTGNFbWRWOWMxakVLUEJHcjhycUlfUlBJOEI1Z05DSXNWb2tGdUNpVnUtU1hPanpOaVdNMUx5SEN3Y1lQMlRkVTd1MDRlYWsxZThITzB1NDZCZGswMDRhRFk4T3lHdVJ6b1V4NmpCUDk1UXoyakNyZk0zSldRTlEwQXVRSWJfS2NXWUY2bGQzUlEtbjBsdDlxbmNhYmfSAcgBQVVfeXFMT25MdHNIZmgwMS1DNEhSZko2MU9rREU1S21RNGtlcXlMQ2E4bGZEZGtpYmR1MldoeTV2V09sbGxsT0MyWGViTjRhbHBGRnVrQ1hvaG00RWR2VjQ5QnFlcHZYZmVxdjhGSEdPNHI3NktRa3M4dEF0QTZkZnh2d2Y2SVRtUjFZQzRCNXlTS0ZFc2N6ek16ckw4VDlZeFFFUndaVS12RVBCWm9zQ2FhcXFFeVd5WW8zTS0zQ1I4TEtxYVduRlVhRkYzZHA?oc=5",
-      "published_at": "Thu, 03 Dec 2026 12:51:26 GMT",
-      "source": "Sabah",
+      "title": "Mersin’de zeytin dalında kaldı: Üretici hasat masraflarını karşılayamıyor",
+      "summary": "Mersin’de zeytin dalında kaldı: Üretici hasat masraflarını karşılayamıyor Mersin Portal",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXJ4a09qbWkySnloQWM1SDAzUTJNVFh0bjZGUS0xbjJRSEhWSmRRcVJEeTVBamlaV216bnE1d3VPcTlXU0JuUlBQZFc1UzdKcUYyRU1rT04yZ28tcWFrbWdNZFlFS0JjUllJU09fM2NRY2FVSmJ2R0g3RXQ3Q2taN0E4aHJidFhKXzFVelRGR2gwTkMxdER4RlQtZHNtRUFoelE?oc=5",
+      "published_at": "Mon, 07 Dec 2026 13:51:00 GMT",
+      "source": "Mersin Portal",
       "regions": [
-        "all"
+        "akdeniz",
+        "ege"
       ],
       "category": "koruma_hasat"
     },
@@ -209,6 +210,17 @@
       "source": "Tarım Dünyası",
       "regions": [
         "ege"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "Besler’in SAFER projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95’i aştı",
+      "summary": "Besler’in SAFER projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95’i aştı Sabah",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZDFoVFUxWEpqTVBKSTJxekdwcFhQelJDZE43YVNPdEl1a3dLam13bGZtTGNFbWRWOWMxakVLUEJHcjhycUlfUlBJOEI1Z05DSXNWb2tGdUNpVnUtU1hPanpOaVdNMUx5SEN3Y1lQMlRkVTd1MDRlYWsxZThITzB1NDZCZGswMDRhRFk4T3lHdVJ6b1V4NmpCUDk1UXoyakNyZk0zSldRTlEwQXVRSWJfS2NXWUY2bGQzUlEtbjBsdDlxbmNhYmfSAcgBQVVfeXFMT25MdHNIZmgwMS1DNEhSZko2MU9rREU1S21RNGtlcXlMQ2E4bGZEZGtpYmR1MldoeTV2V09sbGxsT0MyWGViTjRhbHBGRnVrQ1hvaG00RWR2VjQ5QnFlcHZYZmVxdjhGSEdPNHI3NktRa3M4dEF0QTZkZnh2d2Y2SVRtUjFZQzRCNXlTS0ZFc2N6ek16ckw4VDlZeFFFUndaVS12RVBCWm9zQ2FhcXFFeVd5WW8zTS0zQ1I4TEtxYVduRlVhRkYzZHA?oc=5",
+      "published_at": "Thu, 03 Dec 2026 12:51:26 GMT",
+      "source": "Sabah",
+      "regions": [
+        "all"
       ],
       "category": "koruma_hasat"
     },
@@ -244,17 +256,6 @@
         "all"
       ],
       "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Yerli tarım dronuna hasat ürünlerini taşıma sistemi eklendi | Tarım ve Gıda Haberleri",
-      "summary": "Yerli tarım dronuna hasat ürünlerini taşıma sistemi eklendi | Tarım ve Gıda Haberleri Yeni Şafak",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0duNHI3M3BDbFc4UlpQRXFsWlQ5WER0WEVEZUR0eHM2WFhtN0R5VmtiQ0pjZ2daTFFaOU5xYmxIRzQzWFQ1ZmpvRW9FWV9kb0tSb3ZXVWNLTmk1X0dOeXhuMXF0NDZTeUNfbnFFaE13OGhkLW5OSjBsQ3lhU245azJucjEzbzNlLWRXMFkzbDh6X0lPQjIzQmFlSUlRT2ZRWkRfOThVR0t6alAx?oc=5",
-      "published_at": "Wed, 25 Nov 2026 12:53:47 GMT",
-      "source": "Yeni Şafak",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
     },
     {
       "title": "Tarlayı kuşlarla paylaşana destek: Çiftçiler hasat etmeden 265 milyon TL alacak",

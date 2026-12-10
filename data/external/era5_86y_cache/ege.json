@@ -1,0 +1,122 @@
+{
+  "1": {
+    "era5_temp_c": 7.3,
+    "era5_precip_mm": 128.7,
+    "precip_p20_mm": 64.7,
+    "precip_p50_mm": 115.0,
+    "precip_p80_mm": 188.2,
+    "frost_day_prob_pct": 20.7,
+    "heat_35c_prob_pct": 0.0,
+    "sample_years": 86
+  },
+  "2": {
+    "era5_temp_c": 8.2,
+    "era5_precip_mm": 104.2,
+    "precip_p20_mm": 47.0,
+    "precip_p50_mm": 94.9,
+    "precip_p80_mm": 163.7,
+    "frost_day_prob_pct": 17.1,
+    "heat_35c_prob_pct": 0.0,
+    "sample_years": 86
+  },
+  "3": {
+    "era5_temp_c": 10.5,
+    "era5_precip_mm": 87.7,
+    "precip_p20_mm": 48.3,
+    "precip_p50_mm": 78.1,
+    "precip_p80_mm": 130.2,
+    "frost_day_prob_pct": 5.9,
+    "heat_35c_prob_pct": 0.0,
+    "sample_years": 86
+  },
+  "4": {
+    "era5_temp_c": 15.0,
+    "era5_precip_mm": 64.4,
+    "precip_p20_mm": 27.0,
+    "precip_p50_mm": 60.7,
+    "precip_p80_mm": 95.3,
+    "frost_day_prob_pct": 0.0,
+    "heat_35c_prob_pct": 0.0,
+    "sample_years": 86
+  },
+  "5": {
+    "era5_temp_c": 20.2,
+    "era5_precip_mm": 38.5,
+    "precip_p20_mm": 12.1,
+    "precip_p50_mm": 33.1,
+    "precip_p80_mm": 59.7,
+    "frost_day_prob_pct": 0.0,
+    "heat_35c_prob_pct": 0.9,
+    "sample_years": 86
+  },
+  "6": {
+    "era5_temp_c": 25.1,
+    "era5_precip_mm": 16.4,
+    "precip_p20_mm": 3.2,
+    "precip_p50_mm": 10.1,
+    "precip_p80_mm": 28.7,
+    "frost_day_prob_pct": 0.0,
+    "heat_35c_prob_pct": 15.5,
+    "sample_years": 86
+  },
+  "7": {
+    "era5_temp_c": 28.1,
+    "era5_precip_mm": 4.3,
+    "precip_p20_mm": 0.3,
+    "precip_p50_mm": 1.9,
+    "precip_p80_mm": 7.4,
+    "frost_day_prob_pct": 0.0,
+    "heat_35c_prob_pct": 49.0,
+    "sample_years": 86
+  },
+  "8": {
+    "era5_temp_c": 27.9,
+    "era5_precip_mm": 3.7,
+    "precip_p20_mm": 0.4,
+    "precip_p50_mm": 2.0,
+    "precip_p80_mm": 5.2,
+    "frost_day_prob_pct": 0.0,
+    "heat_35c_prob_pct": 49.1,
+    "sample_years": 86
+  },
+  "9": {
+    "era5_temp_c": 23.7,
+    "era5_precip_mm": 18.6,
+    "precip_p20_mm": 1.6,
+    "precip_p50_mm": 9.5,
+    "precip_p80_mm": 33.9,
+    "frost_day_prob_pct": 0.0,
+    "heat_35c_prob_pct": 7.6,
+    "sample_years": 86
+  },
+  "10": {
+    "era5_temp_c": 18.1,
+    "era5_precip_mm": 55.4,
+    "precip_p20_mm": 17.8,
+    "precip_p50_mm": 43.5,
+    "precip_p80_mm": 82.1,
+    "frost_day_prob_pct": 0.0,
+    "heat_35c_prob_pct": 0.2,
+    "sample_years": 86
+  },
+  "11": {
+    "era5_temp_c": 13.1,
+    "era5_precip_mm": 108.6,
+    "precip_p20_mm": 59.7,
+    "precip_p50_mm": 96.7,
+    "precip_p80_mm": 147.2,
+    "frost_day_prob_pct": 0.7,
+    "heat_35c_prob_pct": 0.0,
+    "sample_years": 86
+  },
+  "12": {
+    "era5_temp_c": 9.0,
+    "era5_precip_mm": 137.4,
+    "precip_p20_mm": 80.6,
+    "precip_p50_mm": 119.7,
+    "precip_p80_mm": 183.3,
+    "frost_day_prob_pct": 9.1,
+    "heat_35c_prob_pct": 0.0,
+    "sample_years": 86
+  }
+}

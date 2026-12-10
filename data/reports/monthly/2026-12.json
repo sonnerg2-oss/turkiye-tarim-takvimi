@@ -4,7 +4,7 @@
   "period": "monthly",
   "period_label": "2026-12",
   "month": 12,
-  "generated_at_utc": "2026-12-10T11:02:23Z",
+  "generated_at_utc": "2026-12-10T19:15:46Z",
   "regions": [
     {
       "region_id": "ic_anadolu",
@@ -16,9 +16,9 @@
       "observed_precip_mm": 61.8,
       "observed_avg_rh_pct": 76.7,
       "reference_99y": {
-        "temp_c": 1.5,
-        "precip_mm": 43,
-        "delta_temp_c": 4.5,
+        "temp_c": 2.5,
+        "precip_mm": 58,
+        "delta_temp_c": 3.5,
         "note": "Kışa giriş ve soğuklama birikimi"
       },
       "reference_20y": {
@@ -28,8 +28,8 @@
         "trend_note": "Kar yağışı zamanlamasında değişim"
       },
       "regional_risk_summary": {
-        "max_total_risk": 57,
-        "level": "Yüksek",
+        "max_total_risk": 49,
+        "level": "Orta",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
         "critical_crop": "Kışlık Buğday"
@@ -52,12 +52,12 @@
             "scores": {
               "frost": 78,
               "drought": 24,
-              "heat": 20,
-              "precipitation": 45,
+              "heat": 19,
+              "precipitation": 14,
               "disease": 55
             },
-            "total_risk": 57,
-            "level": "Yüksek",
+            "total_risk": 49,
+            "level": "Orta",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -72,10 +72,9 @@
         }
       ],
       "warnings": [
-        "99 yıllık ortalamaya göre +4.5°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
+        "99 yıllık ortalamaya göre +3.5°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
         "Son 20 yıllık normallerin 2.4°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.",
-        "20 yıllık normal, 99 yıllık referansın +2.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.",
-        "AGRIKNOW Risk Uyarısı (57/100): Bölgede baskın risk 'Don Riski' seviyesinde."
+        "20 yıllık normal, 99 yıllık referansın +1.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
       ]
     },
     {
@@ -88,9 +87,9 @@
       "observed_precip_mm": 22.3,
       "observed_avg_rh_pct": 65.5,
       "reference_99y": {
-        "temp_c": 10.8,
-        "precip_mm": 182,
-        "delta_temp_c": 4.3,
+        "temp_c": 10.2,
+        "precip_mm": 255,
+        "delta_temp_c": 4.9,
         "note": "Yoğun kış yağışları ve hasat/koruma"
       },
       "reference_20y": {
@@ -145,8 +144,9 @@
         }
       ],
       "warnings": [
-        "99 yıllık ortalamaya göre +4.3°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
-        "Son 20 yıllık normallerin 4.3°C üzerinde: Yakın dönem iklim seyriyle belirgin fark."
+        "99 yıllık ortalamaya göre +4.9°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
+        "Son 20 yıllık normallerin 4.3°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.",
+        "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli."
       ]
     },
     {
@@ -159,9 +159,9 @@
       "observed_precip_mm": 103.0,
       "observed_avg_rh_pct": 68.3,
       "reference_99y": {
-        "temp_c": 7.8,
-        "precip_mm": 86,
-        "delta_temp_c": 3.1,
+        "temp_c": 6.9,
+        "precip_mm": 91,
+        "delta_temp_c": 4.0,
         "note": "Kışa geçiş ve yağışlı dönem"
       },
       "reference_20y": {
@@ -194,8 +194,8 @@
           "risk_index": {
             "scores": {
               "frost": 62,
-              "drought": 12,
-              "heat": 17,
+              "drought": 14,
+              "heat": 20,
               "precipitation": 14,
               "disease": 65
             },
@@ -215,8 +215,9 @@
         }
       ],
       "warnings": [
-        "99 yıllık ortalamaya göre +3.1°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
-        "Son 20 yıllık normallerin 3.1°C üzerinde: Yakın dönem iklim seyriyle belirgin fark."
+        "99 yıllık ortalamaya göre +4.0°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
+        "Son 20 yıllık normallerin 3.1°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.",
+        "20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
       ]
     },
     {
@@ -229,9 +230,9 @@
       "observed_precip_mm": 8.2,
       "observed_avg_rh_pct": 66.7,
       "reference_99y": {
-        "temp_c": 9.6,
-        "precip_mm": 118,
-        "delta_temp_c": 3.5,
+        "temp_c": 9.0,
+        "precip_mm": 137,
+        "delta_temp_c": 4.1,
         "note": "Kış yağışları ve koruma"
       },
       "reference_20y": {
@@ -266,7 +267,7 @@
             "scores": {
               "frost": 62,
               "drought": 98,
-              "heat": 29,
+              "heat": 30,
               "precipitation": 14,
               "disease": 55
             },
@@ -286,7 +287,7 @@
         }
       ],
       "warnings": [
-        "99 yıllık ortalamaya göre +3.5°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
+        "99 yıllık ortalamaya göre +4.1°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
         "Son 20 yıllık normallerin 3.7°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.",
         "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli."
       ]
@@ -301,9 +302,9 @@
       "observed_precip_mm": 109.2,
       "observed_avg_rh_pct": 70.1,
       "reference_99y": {
-        "temp_c": 6.8,
-        "precip_mm": 92,
-        "delta_temp_c": 4.2,
+        "temp_c": 6.5,
+        "precip_mm": 110,
+        "delta_temp_c": 4.5,
         "note": "Kış yağışları ve koruma"
       },
       "reference_20y": {
@@ -313,7 +314,7 @@
         "trend_note": "Kış yağışları ve drenaj kontrolü"
       },
       "regional_risk_summary": {
-        "max_total_risk": 38,
+        "max_total_risk": 40,
         "level": "Orta",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
@@ -336,12 +337,12 @@
           "risk_index": {
             "scores": {
               "frost": 62,
-              "drought": 24,
+              "drought": 38,
               "heat": 20,
               "precipitation": 24,
               "disease": 65
             },
-            "total_risk": 38,
+            "total_risk": 40,
             "level": "Orta",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
@@ -357,8 +358,9 @@
         }
       ],
       "warnings": [
-        "99 yıllık ortalamaya göre +4.2°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
-        "Son 20 yıllık normallerin 3.6°C üzerinde: Yakın dönem iklim seyriyle belirgin fark."
+        "99 yıllık ortalamaya göre +4.5°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
+        "Son 20 yıllık normallerin 3.6°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.",
+        "20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
       ]
     },
     {
@@ -371,9 +373,9 @@
       "observed_precip_mm": 81.9,
       "observed_avg_rh_pct": 75.2,
       "reference_99y": {
-        "temp_c": -4.8,
-        "precip_mm": 36,
-        "delta_temp_c": 5.3,
+        "temp_c": -5.2,
+        "precip_mm": 37,
+        "delta_temp_c": 5.7,
         "note": "Kış soğukları ve koruma"
       },
       "reference_20y": {
@@ -427,8 +429,9 @@
         }
       ],
       "warnings": [
-        "99 yıllık ortalamaya göre +5.3°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
+        "99 yıllık ortalamaya göre +5.7°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
         "Son 20 yıllık normallerin 4.7°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.",
+        "20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.",
         "AGRIKNOW Risk Uyarısı (79/100): Bölgede baskın risk 'Don Riski' seviyesinde."
       ]
     },
@@ -442,9 +445,9 @@
       "observed_precip_mm": 103.5,
       "observed_avg_rh_pct": 81.5,
       "reference_99y": {
-        "temp_c": 6.4,
-        "precip_mm": 66,
-        "delta_temp_c": 2.4,
+        "temp_c": 4.0,
+        "precip_mm": 92,
+        "delta_temp_c": 4.8,
         "note": "Kış yağışları ve nem birikimi"
       },
       "reference_20y": {
@@ -454,8 +457,8 @@
         "trend_note": "Kış yağış birikimi"
       },
       "regional_risk_summary": {
-        "max_total_risk": 56,
-        "level": "Yüksek",
+        "max_total_risk": 46,
+        "level": "Orta",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
         "critical_crop": "Antep Fıstığı"
@@ -477,13 +480,13 @@
           "risk_index": {
             "scores": {
               "frost": 78,
-              "drought": 20,
-              "heat": 15,
-              "precipitation": 55,
+              "drought": 24,
+              "heat": 20,
+              "precipitation": 24,
               "disease": 80
             },
-            "total_risk": 56,
-            "level": "Yüksek",
+            "total_risk": 46,
+            "level": "Orta",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -498,7 +501,8 @@
         }
       ],
       "warnings": [
-        "AGRIKNOW Risk Uyarısı (56/100): Bölgede baskın risk 'Don Riski' seviyesinde."
+        "99 yıllık ortalamaya göre +4.8°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.",
+        "20 yıllık normal, 99 yıllık referansın +3.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
       ]
     }
   ]

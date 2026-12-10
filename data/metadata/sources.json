@@ -1,6 +1,6 @@
 {
   "schema": "agriknow.sources.v1",
-  "updated_at_utc": "2026-12-10T11:02:11Z",
+  "updated_at_utc": "2026-12-10T19:15:33Z",
   "active_connectors": [
     {
       "id": "open_meteo_forecast",
@@ -16,7 +16,7 @@
       "name": "NASA POWER Agroclimatology API",
       "auth_required": false,
       "status": "active",
-      "last_sync_utc": "2026-12-10T11:02:11Z",
+      "last_sync_utc": "2026-12-10T19:15:33Z",
       "cadence": "weekly",
       "usage": "Güneş radyasyonu, yüzey toprak ıslaklığı, bağıl nem ve düzeltilmiş yağış",
       "output": "data/external/nasa_power/latest.json"

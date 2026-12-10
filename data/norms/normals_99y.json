@@ -1,73 +1,136 @@
 {
   "metadata": {
-    "reference_period": "99_years",
+    "reference_period": "long_term_era5_1940_2025_86y",
     "unit_temp": "celsius",
     "unit_precip": "mm",
-    "description": "Bölgesel uzun vadeli iklim referans normalleri (MGM/ERA5/Open-Meteo tarihsel serileriyle güncellenebilir)"
+    "description": "7 bölge temsil koordinatları için 1940-2025 (86 yıllık) ERA5 reanaliz normalleri, yağış yüzdelikleri (P20/P50/P80) ve don/sıcak günü olasılıkları",
+    "verification_status": "verified_with_era5_1940_2025",
+    "verified_at_utc": "2026-12-10T19:15:12Z",
+    "verification_source": "Copernicus ERA5 Seamless (Open-Meteo Archive, 1940-2025)"
   },
   "regions": {
     "ic_anadolu": {
       "name": "İç Anadolu",
       "months": {
         "1": {
-          "temp_c": -0.4,
-          "precip_mm": 42,
-          "note": "Kış dinlenmesi ve derin don riski"
+          "temp_c": 0.2,
+          "precip_mm": 58,
+          "note": "Kış dinlenmesi ve derin don riski",
+          "precip_p20_mm": 34.7,
+          "precip_p50_mm": 51.5,
+          "precip_p80_mm": 83.8,
+          "frost_day_prob_pct": 74.0,
+          "heat_35c_prob_pct": 0.0
         },
         "2": {
-          "temp_c": 1.2,
-          "precip_mm": 36,
-          "note": "Kış sonu soğukları ve kar erimesi"
+          "temp_c": 1.5,
+          "precip_mm": 48,
+          "note": "Kış sonu soğukları ve kar erimesi",
+          "precip_p20_mm": 26.9,
+          "precip_p50_mm": 44.0,
+          "precip_p80_mm": 67.4,
+          "frost_day_prob_pct": 67.3,
+          "heat_35c_prob_pct": 0.0
         },
         "3": {
           "temp_c": 5.5,
-          "precip_mm": 40,
-          "note": "İlkbahar erken uyanma ve geç don hassasiyeti"
+          "precip_mm": 53,
+          "note": "İlkbahar erken uyanma ve geç don hassasiyeti",
+          "precip_p20_mm": 34.3,
+          "precip_p50_mm": 51.3,
+          "precip_p80_mm": 70.8,
+          "frost_day_prob_pct": 43.2,
+          "heat_35c_prob_pct": 0.0
         },
         "4": {
-          "temp_c": 10.8,
-          "precip_mm": 48,
-          "note": "Bahar yağışları ve üst gübreleme/ekim penceresi"
+          "temp_c": 11.2,
+          "precip_mm": 51,
+          "note": "Bahar yağışları ve üst gübreleme/ekim penceresi",
+          "precip_p20_mm": 28.8,
+          "precip_p50_mm": 48.8,
+          "precip_p80_mm": 70.7,
+          "frost_day_prob_pct": 7.6,
+          "heat_35c_prob_pct": 0.0
         },
         "5": {
-          "temp_c": 15.6,
-          "precip_mm": 51,
-          "note": "Kritik gelişim ve çiçeklenme dönemi"
+          "temp_c": 16.1,
+          "precip_mm": 47,
+          "note": "Kritik gelişim ve çiçeklenme dönemi",
+          "precip_p20_mm": 23.8,
+          "precip_p50_mm": 44.5,
+          "precip_p80_mm": 69.0,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "6": {
-          "temp_c": 19.8,
-          "precip_mm": 34,
-          "note": "Yaz başlangıcı ve nem azalması"
+          "temp_c": 20.3,
+          "precip_mm": 26,
+          "note": "Yaz başlangıcı ve nem azalması",
+          "precip_p20_mm": 8.4,
+          "precip_p50_mm": 19.6,
+          "precip_p80_mm": 39.9,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.5
         },
         "7": {
-          "temp_c": 23.1,
-          "precip_mm": 15,
-          "note": "Kurak/sıcak yaz ve hasat hazırlığı"
+          "temp_c": 23.7,
+          "precip_mm": 9,
+          "note": "Kurak/sıcak yaz ve hasat hazırlığı",
+          "precip_p20_mm": 1.8,
+          "precip_p50_mm": 5.2,
+          "precip_p80_mm": 14.9,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 8.3
         },
         "8": {
-          "temp_c": 22.8,
-          "precip_mm": 12,
-          "note": "Yaz sonu hasat ve anız/toprak hazırlığı"
+          "temp_c": 23.8,
+          "precip_mm": 8,
+          "note": "Yaz sonu hasat ve anız/toprak hazırlığı",
+          "precip_p20_mm": 0.8,
+          "precip_p50_mm": 3.2,
+          "precip_p80_mm": 11.0,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 8.3
         },
         "9": {
-          "temp_c": 18.2,
-          "precip_mm": 18,
-          "note": "Sonbahar geçişi ve güzlük toprak işleme"
+          "temp_c": 19.6,
+          "precip_mm": 12,
+          "note": "Sonbahar geçişi ve güzlük toprak işleme",
+          "precip_p20_mm": 2.6,
+          "precip_p50_mm": 7.6,
+          "precip_p80_mm": 18.7,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.6
         },
         "10": {
-          "temp_c": 12.4,
-          "precip_mm": 31,
-          "note": "Kışlık tahıl ekim penceresi"
+          "temp_c": 14.0,
+          "precip_mm": 27,
+          "note": "Kışlık tahıl ekim penceresi",
+          "precip_p20_mm": 8.9,
+          "precip_p50_mm": 21.1,
+          "precip_p80_mm": 45.1,
+          "frost_day_prob_pct": 1.5,
+          "heat_35c_prob_pct": 0.0
         },
         "11": {
-          "temp_c": 6.2,
-          "precip_mm": 35,
-          "note": "Çıkış ve köklenme dönemi"
+          "temp_c": 7.7,
+          "precip_mm": 39,
+          "note": "Çıkış ve köklenme dönemi",
+          "precip_p20_mm": 20.7,
+          "precip_p50_mm": 34.6,
+          "precip_p80_mm": 58.0,
+          "frost_day_prob_pct": 18.9,
+          "heat_35c_prob_pct": 0.0
         },
         "12": {
-          "temp_c": 1.5,
-          "precip_mm": 43,
-          "note": "Kışa giriş ve soğuklama birikimi"
+          "temp_c": 2.5,
+          "precip_mm": 58,
+          "note": "Kışa giriş ve soğuklama birikimi",
+          "precip_p20_mm": 32.5,
+          "precip_p50_mm": 58.4,
+          "precip_p80_mm": 75.5,
+          "frost_day_prob_pct": 55.6,
+          "heat_35c_prob_pct": 0.0
         }
       }
     },
@@ -75,64 +138,124 @@
       "name": "Akdeniz",
       "months": {
         "1": {
-          "temp_c": 9.6,
-          "precip_mm": 185,
-          "note": "Kış yağışları ve narenciye/sera dönemi"
+          "temp_c": 8.5,
+          "precip_mm": 232,
+          "note": "Kış yağışları ve narenciye/sera dönemi",
+          "precip_p20_mm": 139.2,
+          "precip_p50_mm": 213.0,
+          "precip_p80_mm": 319.8,
+          "frost_day_prob_pct": 3.1,
+          "heat_35c_prob_pct": 0.0
         },
         "2": {
-          "temp_c": 10.4,
-          "precip_mm": 140,
-          "note": "Erken bahar hazırlıkları ve budama"
+          "temp_c": 9.1,
+          "precip_mm": 160,
+          "note": "Erken bahar hazırlıkları ve budama",
+          "precip_p20_mm": 94.2,
+          "precip_p50_mm": 145.7,
+          "precip_p80_mm": 213.1,
+          "frost_day_prob_pct": 2.7,
+          "heat_35c_prob_pct": 0.0
         },
         "3": {
-          "temp_c": 13.1,
-          "precip_mm": 92,
-          "note": "Bahar uyanışı ve erken ekimler"
+          "temp_c": 11.3,
+          "precip_mm": 110,
+          "note": "Bahar uyanışı ve erken ekimler",
+          "precip_p20_mm": 62.6,
+          "precip_p50_mm": 108.3,
+          "precip_p80_mm": 160.1,
+          "frost_day_prob_pct": 0.3,
+          "heat_35c_prob_pct": 0.0
         },
         "4": {
-          "temp_c": 16.8,
-          "precip_mm": 48,
-          "note": "Gelişim ve sulama planlaması"
+          "temp_c": 15.1,
+          "precip_mm": 69,
+          "note": "Gelişim ve sulama planlaması",
+          "precip_p20_mm": 31.5,
+          "precip_p50_mm": 58.3,
+          "precip_p80_mm": 105.2,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "5": {
-          "temp_c": 21.1,
-          "precip_mm": 28,
-          "note": "Erken hasat ve yazlık ürün yönetimi"
+          "temp_c": 19.8,
+          "precip_mm": 35,
+          "note": "Erken hasat ve yazlık ürün yönetimi",
+          "precip_p20_mm": 9.3,
+          "precip_p50_mm": 24.9,
+          "precip_p80_mm": 57.5,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.6
         },
         "6": {
-          "temp_c": 25.4,
-          "precip_mm": 9,
-          "note": "Yaz sıcakları ve sulama yoğunluğu"
+          "temp_c": 25.1,
+          "precip_mm": 7,
+          "note": "Yaz sıcakları ve sulama yoğunluğu",
+          "precip_p20_mm": 1.0,
+          "precip_p50_mm": 4.9,
+          "precip_p80_mm": 11.5,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 11.3
         },
         "7": {
-          "temp_c": 28.2,
-          "precip_mm": 3,
-          "note": "Yüksek sıcaklık ve buharlaşma"
+          "temp_c": 28.8,
+          "precip_mm": 2,
+          "note": "Yüksek sıcaklık ve buharlaşma",
+          "precip_p20_mm": 0.0,
+          "precip_p50_mm": 0.4,
+          "precip_p80_mm": 1.8,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 44.7
         },
         "8": {
-          "temp_c": 28.0,
-          "precip_mm": 5,
-          "note": "Yaz sonu ve güzlük üretim hazırlığı"
+          "temp_c": 28.5,
+          "precip_mm": 1,
+          "note": "Yaz sonu ve güzlük üretim hazırlığı",
+          "precip_p20_mm": 0.0,
+          "precip_p50_mm": 0.2,
+          "precip_p80_mm": 1.6,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 41.4
         },
         "9": {
-          "temp_c": 24.3,
-          "precip_mm": 19,
-          "note": "Sonbahar ekim ve dikim başlangıcı"
+          "temp_c": 24.7,
+          "precip_mm": 16,
+          "note": "Sonbahar ekim ve dikim başlangıcı",
+          "precip_p20_mm": 0.3,
+          "precip_p50_mm": 3.5,
+          "precip_p80_mm": 26.3,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 6.7
         },
         "10": {
-          "temp_c": 19.5,
-          "precip_mm": 68,
-          "note": "Sonbahar yağışları ve fide/tohum hazırlığı"
+          "temp_c": 19.3,
+          "precip_mm": 87,
+          "note": "Sonbahar yağışları ve fide/tohum hazırlığı",
+          "precip_p20_mm": 28.5,
+          "precip_p50_mm": 65.5,
+          "precip_p80_mm": 130.9,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.3
         },
         "11": {
-          "temp_c": 14.2,
-          "precip_mm": 125,
-          "note": "Kışlık ürün gelişimi"
+          "temp_c": 14.1,
+          "precip_mm": 144,
+          "note": "Kışlık ürün gelişimi",
+          "precip_p20_mm": 75.8,
+          "precip_p50_mm": 137.7,
+          "precip_p80_mm": 215.8,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "12": {
-          "temp_c": 10.8,
-          "precip_mm": 182,
-          "note": "Yoğun kış yağışları ve hasat/koruma"
+          "temp_c": 10.2,
+          "precip_mm": 255,
+          "note": "Yoğun kış yağışları ve hasat/koruma",
+          "precip_p20_mm": 165.3,
+          "precip_p50_mm": 236.1,
+          "precip_p80_mm": 338.8,
+          "frost_day_prob_pct": 0.3,
+          "heat_35c_prob_pct": 0.0
         }
       }
     },
@@ -140,64 +263,124 @@
       "name": "Karadeniz",
       "months": {
         "1": {
-          "temp_c": 6.4,
-          "precip_mm": 78,
-          "note": "Kış dinlenmesi ve yüksek kesimlerde kar"
+          "temp_c": 4.6,
+          "precip_mm": 86,
+          "note": "Kış dinlenmesi ve yüksek kesimlerde kar",
+          "precip_p20_mm": 57.1,
+          "precip_p50_mm": 80.8,
+          "precip_p80_mm": 116.2,
+          "frost_day_prob_pct": 29.5,
+          "heat_35c_prob_pct": 0.0
         },
         "2": {
-          "temp_c": 6.8,
-          "precip_mm": 62,
-          "note": "Kış sonu budama ve bakım hazırlığı"
+          "temp_c": 5.0,
+          "precip_mm": 77,
+          "note": "Kış sonu budama ve bakım hazırlığı",
+          "precip_p20_mm": 52.7,
+          "precip_p50_mm": 77.0,
+          "precip_p80_mm": 101.9,
+          "frost_day_prob_pct": 31.0,
+          "heat_35c_prob_pct": 0.0
         },
         "3": {
-          "temp_c": 8.9,
-          "precip_mm": 64,
-          "note": "İlkbahar uyanışı ve geç don takibi"
+          "temp_c": 6.8,
+          "precip_mm": 90,
+          "note": "İlkbahar uyanışı ve geç don takibi",
+          "precip_p20_mm": 60.6,
+          "precip_p50_mm": 90.7,
+          "precip_p80_mm": 114.3,
+          "frost_day_prob_pct": 18.0,
+          "heat_35c_prob_pct": 0.0
         },
         "4": {
-          "temp_c": 12.6,
-          "precip_mm": 61,
-          "note": "Bahçe bakımı, gübreleme ve toprak işleme"
+          "temp_c": 11.0,
+          "precip_mm": 88,
+          "note": "Bahçe bakımı, gübreleme ve toprak işleme",
+          "precip_p20_mm": 56.1,
+          "precip_p50_mm": 82.3,
+          "precip_p80_mm": 126.5,
+          "frost_day_prob_pct": 0.8,
+          "heat_35c_prob_pct": 0.0
         },
         "5": {
-          "temp_c": 16.8,
-          "precip_mm": 58,
-          "note": "Vejetatif gelişim ve nem/mantar takibi"
+          "temp_c": 15.2,
+          "precip_mm": 76,
+          "note": "Vejetatif gelişim ve nem/mantar takibi",
+          "precip_p20_mm": 48.9,
+          "precip_p50_mm": 73.9,
+          "precip_p80_mm": 96.8,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "6": {
-          "temp_c": 20.6,
-          "precip_mm": 68,
-          "note": "Meyve/tane tutumu ve bakım işlemleri"
+          "temp_c": 19.4,
+          "precip_mm": 57,
+          "note": "Meyve/tane tutumu ve bakım işlemleri",
+          "precip_p20_mm": 36.9,
+          "precip_p50_mm": 56.2,
+          "precip_p80_mm": 76.4,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "7": {
-          "temp_c": 23.1,
-          "precip_mm": 54,
-          "note": "Yaz gelişimi ve hasat öncesi hazırlık"
+          "temp_c": 22.0,
+          "precip_mm": 35,
+          "note": "Yaz gelişimi ve hasat öncesi hazırlık",
+          "precip_p20_mm": 16.6,
+          "precip_p50_mm": 32.2,
+          "precip_p80_mm": 47.3,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "8": {
-          "temp_c": 23.0,
-          "precip_mm": 57,
-          "note": "Ana hasat dönemi ve kurutma/depolama"
+          "temp_c": 22.3,
+          "precip_mm": 38,
+          "note": "Ana hasat dönemi ve kurutma/depolama",
+          "precip_p20_mm": 13.5,
+          "precip_p50_mm": 36.6,
+          "precip_p80_mm": 57.9,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "9": {
-          "temp_c": 19.4,
-          "precip_mm": 72,
-          "note": "Hasat sonrası bahçe/toprak iyileştirme"
+          "temp_c": 19.1,
+          "precip_mm": 62,
+          "note": "Hasat sonrası bahçe/toprak iyileştirme",
+          "precip_p20_mm": 33.8,
+          "precip_p50_mm": 52.4,
+          "precip_p80_mm": 89.5,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "10": {
           "temp_c": 15.1,
-          "precip_mm": 98,
-          "note": "Sonbahar yağışları ve güzlük hazırlık"
+          "precip_mm": 89,
+          "note": "Sonbahar yağışları ve güzlük hazırlık",
+          "precip_p20_mm": 55.6,
+          "precip_p50_mm": 81.9,
+          "precip_p80_mm": 112.5,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "11": {
-          "temp_c": 10.7,
-          "precip_mm": 92,
-          "note": "Kış hazırlığı ve koruma"
+          "temp_c": 11.0,
+          "precip_mm": 85,
+          "note": "Kış hazırlığı ve koruma",
+          "precip_p20_mm": 51.8,
+          "precip_p50_mm": 85.0,
+          "precip_p80_mm": 114.2,
+          "frost_day_prob_pct": 1.0,
+          "heat_35c_prob_pct": 0.0
         },
         "12": {
-          "temp_c": 7.8,
-          "precip_mm": 86,
-          "note": "Kışa geçiş ve yağışlı dönem"
+          "temp_c": 6.9,
+          "precip_mm": 91,
+          "note": "Kışa geçiş ve yağışlı dönem",
+          "precip_p20_mm": 57.6,
+          "precip_p50_mm": 84.4,
+          "precip_p80_mm": 130.0,
+          "frost_day_prob_pct": 12.2,
+          "heat_35c_prob_pct": 0.0
         }
       }
     },
@@ -205,64 +388,124 @@
       "name": "Ege",
       "months": {
         "1": {
-          "temp_c": 8.2,
-          "precip_mm": 115,
-          "note": "Kış yağışları, zeytin/bağ budama hazırlığı"
+          "temp_c": 7.3,
+          "precip_mm": 129,
+          "note": "Kış yağışları, zeytin/bağ budama hazırlığı",
+          "precip_p20_mm": 64.7,
+          "precip_p50_mm": 115.0,
+          "precip_p80_mm": 188.2,
+          "frost_day_prob_pct": 20.7,
+          "heat_35c_prob_pct": 0.0
         },
         "2": {
-          "temp_c": 9.3,
-          "precip_mm": 92,
-          "note": "Budama ve toprak işleme"
+          "temp_c": 8.2,
+          "precip_mm": 104,
+          "note": "Budama ve toprak işleme",
+          "precip_p20_mm": 47.0,
+          "precip_p50_mm": 94.9,
+          "precip_p80_mm": 163.7,
+          "frost_day_prob_pct": 17.1,
+          "heat_35c_prob_pct": 0.0
         },
         "3": {
-          "temp_c": 12.1,
-          "precip_mm": 68,
-          "note": "İlkbahar uyanışı ve erken ekim"
+          "temp_c": 10.5,
+          "precip_mm": 88,
+          "note": "İlkbahar uyanışı ve erken ekim",
+          "precip_p20_mm": 48.3,
+          "precip_p50_mm": 78.1,
+          "precip_p80_mm": 130.2,
+          "frost_day_prob_pct": 5.9,
+          "heat_35c_prob_pct": 0.0
         },
         "4": {
-          "temp_c": 16.2,
-          "precip_mm": 45,
-          "note": "Bahar gelişimi ve hastalık/zararlı izleme"
+          "temp_c": 15.0,
+          "precip_mm": 64,
+          "note": "Bahar gelişimi ve hastalık/zararlı izleme",
+          "precip_p20_mm": 27.0,
+          "precip_p50_mm": 60.7,
+          "precip_p80_mm": 95.3,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "5": {
-          "temp_c": 21.0,
-          "precip_mm": 28,
-          "note": "Çiçeklenme/gelişim ve sulama başlangıcı"
+          "temp_c": 20.2,
+          "precip_mm": 38,
+          "note": "Çiçeklenme/gelişim ve sulama başlangıcı",
+          "precip_p20_mm": 12.1,
+          "precip_p50_mm": 33.1,
+          "precip_p80_mm": 59.7,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.9
         },
         "6": {
-          "temp_c": 25.4,
-          "precip_mm": 11,
-          "note": "Yaz sıcakları ve sulama planı"
+          "temp_c": 25.1,
+          "precip_mm": 16,
+          "note": "Yaz sıcakları ve sulama planı",
+          "precip_p20_mm": 3.2,
+          "precip_p50_mm": 10.1,
+          "precip_p80_mm": 28.7,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 15.5
         },
         "7": {
           "temp_c": 28.1,
           "precip_mm": 4,
-          "note": "Yüksek sıcaklık ve hasat/kurutma"
+          "note": "Yüksek sıcaklık ve hasat/kurutma",
+          "precip_p20_mm": 0.3,
+          "precip_p50_mm": 1.9,
+          "precip_p80_mm": 7.4,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 49.0
         },
         "8": {
-          "temp_c": 27.6,
-          "precip_mm": 5,
-          "note": "Yaz hasatları ve toprak hazırlığı"
+          "temp_c": 27.9,
+          "precip_mm": 4,
+          "note": "Yaz hasatları ve toprak hazırlığı",
+          "precip_p20_mm": 0.4,
+          "precip_p50_mm": 2.0,
+          "precip_p80_mm": 5.2,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 49.1
         },
         "9": {
-          "temp_c": 23.4,
-          "precip_mm": 20,
-          "note": "Sonbahar başlangıcı ve hasat/ekim"
+          "temp_c": 23.7,
+          "precip_mm": 19,
+          "note": "Sonbahar başlangıcı ve hasat/ekim",
+          "precip_p20_mm": 1.6,
+          "precip_p50_mm": 9.5,
+          "precip_p80_mm": 33.9,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 7.6
         },
         "10": {
-          "temp_c": 18.2,
-          "precip_mm": 48,
-          "note": "Güzlük ekim ve yağış başlangıcı"
+          "temp_c": 18.1,
+          "precip_mm": 55,
+          "note": "Güzlük ekim ve yağış başlangıcı",
+          "precip_p20_mm": 17.8,
+          "precip_p50_mm": 43.5,
+          "precip_p80_mm": 82.1,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.2
         },
         "11": {
           "temp_c": 13.1,
-          "precip_mm": 88,
-          "note": "Kışlık gelişim ve yağış birikimi"
+          "precip_mm": 109,
+          "note": "Kışlık gelişim ve yağış birikimi",
+          "precip_p20_mm": 59.7,
+          "precip_p50_mm": 96.7,
+          "precip_p80_mm": 147.2,
+          "frost_day_prob_pct": 0.7,
+          "heat_35c_prob_pct": 0.0
         },
         "12": {
-          "temp_c": 9.6,
-          "precip_mm": 118,
-          "note": "Kış yağışları ve koruma"
+          "temp_c": 9.0,
+          "precip_mm": 137,
+          "note": "Kış yağışları ve koruma",
+          "precip_p20_mm": 80.6,
+          "precip_p50_mm": 119.7,
+          "precip_p80_mm": 183.3,
+          "frost_day_prob_pct": 9.1,
+          "heat_35c_prob_pct": 0.0
         }
       }
     },
@@ -270,64 +513,124 @@
       "name": "Marmara",
       "months": {
         "1": {
-          "temp_c": 5.3,
-          "precip_mm": 84,
-          "note": "Kış soğukları ve don/yağış takibi"
+          "temp_c": 4.3,
+          "precip_mm": 105,
+          "note": "Kış soğukları ve don/yağış takibi",
+          "precip_p20_mm": 61.2,
+          "precip_p50_mm": 103.2,
+          "precip_p80_mm": 153.8,
+          "frost_day_prob_pct": 34.5,
+          "heat_35c_prob_pct": 0.0
         },
         "2": {
-          "temp_c": 6.2,
-          "precip_mm": 66,
-          "note": "Kış sonu hazırlıkları"
+          "temp_c": 5.1,
+          "precip_mm": 93,
+          "note": "Kış sonu hazırlıkları",
+          "precip_p20_mm": 61.8,
+          "precip_p50_mm": 90.5,
+          "precip_p80_mm": 125.9,
+          "frost_day_prob_pct": 32.9,
+          "heat_35c_prob_pct": 0.0
         },
         "3": {
-          "temp_c": 9.1,
-          "precip_mm": 62,
-          "note": "İlkbahar uyanışı ve üst gübreleme"
+          "temp_c": 7.7,
+          "precip_mm": 93,
+          "note": "İlkbahar uyanışı ve üst gübreleme",
+          "precip_p20_mm": 61.8,
+          "precip_p50_mm": 92.6,
+          "precip_p80_mm": 121.5,
+          "frost_day_prob_pct": 17.1,
+          "heat_35c_prob_pct": 0.0
         },
         "4": {
-          "temp_c": 13.5,
-          "precip_mm": 52,
-          "note": "Bahar ekimleri ve gelişim"
+          "temp_c": 12.6,
+          "precip_mm": 82,
+          "note": "Bahar ekimleri ve gelişim",
+          "precip_p20_mm": 54.2,
+          "precip_p50_mm": 75.5,
+          "precip_p80_mm": 106.8,
+          "frost_day_prob_pct": 0.9,
+          "heat_35c_prob_pct": 0.0
         },
         "5": {
-          "temp_c": 18.2,
-          "precip_mm": 42,
-          "note": "Gelişim ve nem/hastalık kontrolü"
+          "temp_c": 17.4,
+          "precip_mm": 69,
+          "note": "Gelişim ve nem/hastalık kontrolü",
+          "precip_p20_mm": 33.9,
+          "precip_p50_mm": 68.3,
+          "precip_p80_mm": 91.6,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "6": {
-          "temp_c": 22.4,
-          "precip_mm": 34,
-          "note": "Erken yaz ve hasat/sulama hazırlığı"
+          "temp_c": 21.5,
+          "precip_mm": 54,
+          "note": "Erken yaz ve hasat/sulama hazırlığı",
+          "precip_p20_mm": 23.7,
+          "precip_p50_mm": 48.6,
+          "precip_p80_mm": 73.6,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.6
         },
         "7": {
-          "temp_c": 24.9,
-          "precip_mm": 24,
-          "note": "Yaz sıcakları ve hububat/meyve hasadı"
+          "temp_c": 23.6,
+          "precip_mm": 30,
+          "note": "Yaz sıcakları ve hububat/meyve hasadı",
+          "precip_p20_mm": 8.5,
+          "precip_p50_mm": 19.8,
+          "precip_p80_mm": 56.5,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 2.3
         },
         "8": {
-          "temp_c": 24.6,
+          "temp_c": 23.7,
           "precip_mm": 26,
-          "note": "Yaz sonu hasat ve toprak işleme"
+          "note": "Yaz sonu hasat ve toprak işleme",
+          "precip_p20_mm": 5.3,
+          "precip_p50_mm": 16.0,
+          "precip_p80_mm": 43.6,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 2.9
         },
         "9": {
-          "temp_c": 20.4,
-          "precip_mm": 45,
-          "note": "Sonbahar hazırlığı ve ekim başlangıcı"
+          "temp_c": 20.3,
+          "precip_mm": 46,
+          "note": "Sonbahar hazırlığı ve ekim başlangıcı",
+          "precip_p20_mm": 10.1,
+          "precip_p50_mm": 38.1,
+          "precip_p80_mm": 73.6,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.4
         },
         "10": {
-          "temp_c": 15.2,
-          "precip_mm": 68,
-          "note": "Kışlık ekim penceresi"
+          "temp_c": 15.7,
+          "precip_mm": 73,
+          "note": "Kışlık ekim penceresi",
+          "precip_p20_mm": 35.3,
+          "precip_p50_mm": 65.5,
+          "precip_p80_mm": 98.6,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "11": {
-          "temp_c": 10.4,
-          "precip_mm": 82,
-          "note": "Köklenme ve kışa hazırlık"
+          "temp_c": 10.9,
+          "precip_mm": 86,
+          "note": "Köklenme ve kışa hazırlık",
+          "precip_p20_mm": 53.1,
+          "precip_p50_mm": 81.7,
+          "precip_p80_mm": 122.2,
+          "frost_day_prob_pct": 3.6,
+          "heat_35c_prob_pct": 0.0
         },
         "12": {
-          "temp_c": 6.8,
-          "precip_mm": 92,
-          "note": "Kış yağışları ve koruma"
+          "temp_c": 6.5,
+          "precip_mm": 110,
+          "note": "Kış yağışları ve koruma",
+          "precip_p20_mm": 68.7,
+          "precip_p50_mm": 104.4,
+          "precip_p80_mm": 145.8,
+          "frost_day_prob_pct": 17.0,
+          "heat_35c_prob_pct": 0.0
         }
       }
     },
@@ -335,64 +638,124 @@
       "name": "Doğu Anadolu",
       "months": {
         "1": {
-          "temp_c": -7.8,
-          "precip_mm": 34,
-          "note": "Sert kış ve derin kar örtüsü"
+          "temp_c": -7.3,
+          "precip_mm": 40,
+          "note": "Sert kış ve derin kar örtüsü",
+          "precip_p20_mm": 20.9,
+          "precip_p50_mm": 36.1,
+          "precip_p80_mm": 56.8,
+          "frost_day_prob_pct": 99.9,
+          "heat_35c_prob_pct": 0.0
         },
         "2": {
-          "temp_c": -6.1,
-          "precip_mm": 36,
-          "note": "Kış şartlarının devamı ve planlama"
+          "temp_c": -5.5,
+          "precip_mm": 45,
+          "note": "Kış şartlarının devamı ve planlama",
+          "precip_p20_mm": 26.9,
+          "precip_p50_mm": 40.7,
+          "precip_p80_mm": 61.0,
+          "frost_day_prob_pct": 99.8,
+          "heat_35c_prob_pct": 0.0
         },
         "3": {
-          "temp_c": -0.6,
-          "precip_mm": 44,
-          "note": "Kar erimesi başlangıcı ve don riski"
+          "temp_c": -1.6,
+          "precip_mm": 64,
+          "note": "Kar erimesi başlangıcı ve don riski",
+          "precip_p20_mm": 45.1,
+          "precip_p50_mm": 64.9,
+          "precip_p80_mm": 80.3,
+          "frost_day_prob_pct": 97.0,
+          "heat_35c_prob_pct": 0.0
         },
         "4": {
-          "temp_c": 6.2,
-          "precip_mm": 62,
-          "note": "Erken bahar hazırlıkları ve nem takibi"
+          "temp_c": 3.8,
+          "precip_mm": 78,
+          "note": "Erken bahar hazırlıkları ve nem takibi",
+          "precip_p20_mm": 58.3,
+          "precip_p50_mm": 76.6,
+          "precip_p80_mm": 96.9,
+          "frost_day_prob_pct": 67.0,
+          "heat_35c_prob_pct": 0.0
         },
         "5": {
-          "temp_c": 11.8,
-          "precip_mm": 68,
-          "note": "Bahar ekimleri ve çayır/mera gelişimi"
+          "temp_c": 9.4,
+          "precip_mm": 103,
+          "note": "Bahar ekimleri ve çayır/mera gelişimi",
+          "precip_p20_mm": 71.1,
+          "precip_p50_mm": 106.6,
+          "precip_p80_mm": 130.3,
+          "frost_day_prob_pct": 9.9,
+          "heat_35c_prob_pct": 0.0
         },
         "6": {
-          "temp_c": 16.4,
-          "precip_mm": 41,
-          "note": "Kısa yaz gelişimi ve sulama"
+          "temp_c": 13.8,
+          "precip_mm": 75,
+          "note": "Kısa yaz gelişimi ve sulama",
+          "precip_p20_mm": 46.8,
+          "precip_p50_mm": 72.4,
+          "precip_p80_mm": 100.6,
+          "frost_day_prob_pct": 0.2,
+          "heat_35c_prob_pct": 0.0
         },
         "7": {
-          "temp_c": 20.5,
-          "precip_mm": 18,
-          "note": "Yaz gelişimi ve erken hasat hazırlığı"
+          "temp_c": 17.2,
+          "precip_mm": 43,
+          "note": "Yaz gelişimi ve erken hasat hazırlığı",
+          "precip_p20_mm": 21.6,
+          "precip_p50_mm": 40.8,
+          "precip_p80_mm": 65.1,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "8": {
-          "temp_c": 20.2,
-          "precip_mm": 15,
-          "note": "Hasat ve güzlük hazırlık"
+          "temp_c": 17.6,
+          "precip_mm": 31,
+          "note": "Hasat ve güzlük hazırlık",
+          "precip_p20_mm": 13.9,
+          "precip_p50_mm": 27.3,
+          "precip_p80_mm": 41.3,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "9": {
-          "temp_c": 15.4,
-          "precip_mm": 22,
-          "note": "Sonbahar ekimleri ve hasat tamamlama"
+          "temp_c": 14.0,
+          "precip_mm": 26,
+          "note": "Sonbahar ekimleri ve hasat tamamlama",
+          "precip_p20_mm": 13.1,
+          "precip_p50_mm": 23.8,
+          "precip_p80_mm": 36.4,
+          "frost_day_prob_pct": 0.6,
+          "heat_35c_prob_pct": 0.0
         },
         "10": {
-          "temp_c": 9.1,
+          "temp_c": 7.9,
           "precip_mm": 45,
-          "note": "Erken don riski ve kışa hazırlık"
+          "note": "Erken don riski ve kışa hazırlık",
+          "precip_p20_mm": 23.9,
+          "precip_p50_mm": 40.3,
+          "precip_p80_mm": 67.1,
+          "frost_day_prob_pct": 16.8,
+          "heat_35c_prob_pct": 0.0
         },
         "11": {
-          "temp_c": 2.1,
-          "precip_mm": 42,
-          "note": "Kışa giriş ve don uyarısı"
+          "temp_c": 0.9,
+          "precip_mm": 43,
+          "note": "Kışa giriş ve don uyarısı",
+          "precip_p20_mm": 22.6,
+          "precip_p50_mm": 40.0,
+          "precip_p80_mm": 67.6,
+          "frost_day_prob_pct": 72.7,
+          "heat_35c_prob_pct": 0.0
         },
         "12": {
-          "temp_c": -4.8,
-          "precip_mm": 36,
-          "note": "Kış soğukları ve koruma"
+          "temp_c": -5.2,
+          "precip_mm": 37,
+          "note": "Kış soğukları ve koruma",
+          "precip_p20_mm": 21.7,
+          "precip_p50_mm": 35.9,
+          "precip_p80_mm": 52.6,
+          "frost_day_prob_pct": 99.3,
+          "heat_35c_prob_pct": 0.0
         }
       }
     },
@@ -400,64 +763,124 @@
       "name": "Güneydoğu Anadolu",
       "months": {
         "1": {
-          "temp_c": 4.2,
-          "precip_mm": 68,
-          "note": "Kış yağışları ve toprak nem birikimi"
+          "temp_c": 1.8,
+          "precip_mm": 98,
+          "note": "Kış yağışları ve toprak nem birikimi",
+          "precip_p20_mm": 59.8,
+          "precip_p50_mm": 95.7,
+          "precip_p80_mm": 134.0,
+          "frost_day_prob_pct": 68.2,
+          "heat_35c_prob_pct": 0.0
         },
         "2": {
-          "temp_c": 6.4,
-          "precip_mm": 62,
-          "note": "Kış sonu hazırlıkları ve gübreleme"
+          "temp_c": 3.4,
+          "precip_mm": 90,
+          "note": "Kış sonu hazırlıkları ve gübreleme",
+          "precip_p20_mm": 56.6,
+          "precip_p50_mm": 89.2,
+          "precip_p80_mm": 122.9,
+          "frost_day_prob_pct": 57.8,
+          "heat_35c_prob_pct": 0.0
         },
         "3": {
-          "temp_c": 11.1,
-          "precip_mm": 58,
-          "note": "İlkbahar uyanışı ve ekim hazırlığı"
+          "temp_c": 7.7,
+          "precip_mm": 104,
+          "note": "İlkbahar uyanışı ve ekim hazırlığı",
+          "precip_p20_mm": 59.3,
+          "precip_p50_mm": 97.6,
+          "precip_p80_mm": 139.4,
+          "frost_day_prob_pct": 24.1,
+          "heat_35c_prob_pct": 0.0
         },
         "4": {
-          "temp_c": 16.6,
-          "precip_mm": 46,
-          "note": "Bahar gelişimi ve pamuk/hububat takibi"
+          "temp_c": 13.2,
+          "precip_mm": 93,
+          "note": "Bahar gelişimi ve pamuk/hububat takibi",
+          "precip_p20_mm": 50.3,
+          "precip_p50_mm": 84.7,
+          "precip_p80_mm": 125.8,
+          "frost_day_prob_pct": 1.3,
+          "heat_35c_prob_pct": 0.0
         },
         "5": {
-          "temp_c": 22.8,
-          "precip_mm": 26,
-          "note": "Sıcaklık artışı ve sulama/hasat hazırlığı"
+          "temp_c": 18.7,
+          "precip_mm": 58,
+          "note": "Sıcaklık artışı ve sulama/hasat hazırlığı",
+          "precip_p20_mm": 20.4,
+          "precip_p50_mm": 49.5,
+          "precip_p80_mm": 83.9,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "6": {
-          "temp_c": 28.9,
-          "precip_mm": 5,
-          "note": "Kurak/sıcak yaz ve hasat dönemi"
+          "temp_c": 25.0,
+          "precip_mm": 9,
+          "note": "Kurak/sıcak yaz ve hasat dönemi",
+          "precip_p20_mm": 2.3,
+          "precip_p50_mm": 6.6,
+          "precip_p80_mm": 14.9,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 17.4
         },
         "7": {
-          "temp_c": 32.8,
+          "temp_c": 30.0,
           "precip_mm": 1,
-          "note": "Aşırı sıcaklık ve yüksek su ihtiyacı"
+          "note": "Aşırı sıcaklık ve yüksek su ihtiyacı",
+          "precip_p20_mm": 0.0,
+          "precip_p50_mm": 0.6,
+          "precip_p80_mm": 1.5,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 79.1
         },
         "8": {
-          "temp_c": 32.1,
-          "precip_mm": 2,
-          "note": "Yaz sonu ve hasat/toprak işleme"
+          "temp_c": 29.9,
+          "precip_mm": 1,
+          "note": "Yaz sonu ve hasat/toprak işleme",
+          "precip_p20_mm": 0.0,
+          "precip_p50_mm": 0.3,
+          "precip_p80_mm": 1.3,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 82.7
         },
         "9": {
-          "temp_c": 27.1,
-          "precip_mm": 7,
-          "note": "Sonbahar hazırlığı ve toprak işleme"
+          "temp_c": 24.9,
+          "precip_mm": 5,
+          "note": "Sonbahar hazırlığı ve toprak işleme",
+          "precip_p20_mm": 0.5,
+          "precip_p50_mm": 2.2,
+          "precip_p80_mm": 6.7,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 19.3
         },
         "10": {
-          "temp_c": 20.1,
-          "precip_mm": 34,
-          "note": "Güzlük ekim penceresi"
+          "temp_c": 17.6,
+          "precip_mm": 44,
+          "note": "Güzlük ekim penceresi",
+          "precip_p20_mm": 11.6,
+          "precip_p50_mm": 29.9,
+          "precip_p80_mm": 86.3,
+          "frost_day_prob_pct": 0.0,
+          "heat_35c_prob_pct": 0.0
         },
         "11": {
-          "temp_c": 12.2,
-          "precip_mm": 52,
-          "note": "Kışlık çıkış ve gelişim"
+          "temp_c": 9.9,
+          "precip_mm": 68,
+          "note": "Kışlık çıkış ve gelişim",
+          "precip_p20_mm": 37.2,
+          "precip_p50_mm": 63.1,
+          "precip_p80_mm": 103.9,
+          "frost_day_prob_pct": 9.6,
+          "heat_35c_prob_pct": 0.0
         },
         "12": {
-          "temp_c": 6.4,
-          "precip_mm": 66,
-          "note": "Kış yağışları ve nem birikimi"
+          "temp_c": 4.0,
+          "precip_mm": 92,
+          "note": "Kış yağışları ve nem birikimi",
+          "precip_p20_mm": 46.4,
+          "precip_p50_mm": 81.8,
+          "precip_p80_mm": 128.5,
+          "frost_day_prob_pct": 46.1,
+          "heat_35c_prob_pct": 0.0
         }
       }
     }

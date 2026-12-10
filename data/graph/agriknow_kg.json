@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-10T11:02:27Z",
+  "generated_at_utc": "2026-12-10T19:15:49Z",
   "active_month": 12,
   "stats": {
     "node_count": 47,
@@ -481,7 +481,7 @@
       "source": "stage:bugday:HARDENING",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 45,
+      "score": 48,
       "level": "Orta"
     },
     {
@@ -539,7 +539,7 @@
       "source": "stage:findik:EARLY_DORMANCY",
       "target": "risk:precipitation",
       "relation": "EXPOSED_TO_RISK",
-      "score": 64,
+      "score": 61,
       "level": "Yüksek"
     },
     {
@@ -563,7 +563,7 @@
       "source": "stage:zeytin:LATE_HARVEST_REST",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 34,
+      "score": 33,
       "level": "Orta"
     },
     {
@@ -592,7 +592,7 @@
       "source": "stage:aycicegi:WINTER_CONSERVATION",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 34,
+      "score": 36,
       "level": "Orta"
     },
     {
@@ -638,10 +638,10 @@
     },
     {
       "source": "stage:antep_fistigi:EARLY_DORMANCY",
-      "target": "risk:precipitation",
+      "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 57,
-      "level": "Yüksek"
+      "score": 51,
+      "level": "Orta"
     },
     {
       "source": "stage:antep_fistigi:EARLY_DORMANCY",
