@@ -536,7 +536,7 @@ document.querySelectorAll(".nav-btn[data-period]").forEach((btn) => {
     btn.classList.add("active");
     currentPeriod = btn.dataset.period;
     populateArchiveSelect();
-    await loadReport(currentPeriod, "latest");
+    await loadReport(currentPeriod);
   });
 });
 
