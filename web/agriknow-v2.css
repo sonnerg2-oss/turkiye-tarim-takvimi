@@ -150,3 +150,18 @@
   background: #faf5ee;
   color: #7c4a19;
 }
+
+@media (min-width: 900px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  .sidebar-card {
+    margin-top: auto;
+    position: sticky;
+    bottom: 1rem;
+  }
+}
