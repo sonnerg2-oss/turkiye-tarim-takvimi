@@ -24,6 +24,8 @@
     legacyCalendar: {}
   };
 
+  let isRenderingMatrix = false;
+
   function riskClass(level) {
     const map = { "Düşük": "dusuk", "Orta": "orta", "Yüksek": "yuksek", "Kritik": "kritik" };
     return map[level] || "dusuk";
@@ -251,65 +253,72 @@
 
   function renderEnrichedCalendarMatrix() {
     const tbody = document.getElementById("calendar-matrix-tbody");
-    if (!tbody || !state.phenology) return;
+    if (!tbody || !state.phenology || isRenderingMatrix) return;
 
-    const { region, query } = getActiveFilters();
-    const activeReport = state.reports[state.period] || state.reports.weekly;
-    const activeMonth = activeReport ? Number(activeReport.month) : new Date().getMonth() + 1;
+    isRenderingMatrix = true;
+    try {
+      const { region, query } = getActiveFilters();
+      const activeReport = state.reports[state.period] || state.reports.weekly;
+      const activeMonth = activeReport ? Number(activeReport.month) : new Date().getMonth() + 1;
 
-    const visibleRegions = REGION_LIST.filter((r) => region === "all" || r.id === region);
-    tbody.innerHTML = "";
+      const visibleRegions = REGION_LIST.filter((r) => region === "all" || r.id === region);
+      tbody.innerHTML = "";
 
-    visibleRegions.forEach((reg) => {
-      const tr = document.createElement("tr");
-      const nameTd = document.createElement("td");
-      nameTd.innerHTML = `<strong>${reg.name}</strong>`;
-      tr.appendChild(nameTd);
+      visibleRegions.forEach((reg) => {
+        const tr = document.createElement("tr");
+        tr.dataset.v2Row = "1";
 
-      for (let m = 1; m <= 12; m++) {
-        const td = document.createElement("td");
-        let tasks = getMergedTasksForCell(reg.id, m);
+        const nameTd = document.createElement("td");
+        nameTd.innerHTML = `<strong>${reg.name}</strong>`;
+        tr.appendChild(nameTd);
 
-        if (query) {
-          tasks = tasks.filter((t) =>
-            `${reg.name} ${t.crop} ${t.stage} ${(t.operations || []).join(" ")}`
-              .toLocaleLowerCase("tr")
-              .includes(query)
-          );
+        for (let m = 1; m <= 12; m++) {
+          const td = document.createElement("td");
+          let tasks = getMergedTasksForCell(reg.id, m);
+
+          if (query) {
+            tasks = tasks.filter((t) =>
+              `${reg.name} ${t.crop} ${t.stage} ${(t.operations || []).join(" ")}`
+                .toLocaleLowerCase("tr")
+                .includes(query)
+            );
+          }
+
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = `cal-cell ${tasks.length > 0 ? "has-task" : ""} ${m === activeMonth ? "current-month" : ""}`;
+          btn.textContent = tasks.length > 0 ? String(tasks.length) : "·";
+          btn.title =
+            tasks.length > 0
+              ? `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: ${tasks.map((t) => `${t.crop} (${t.stage})`).join(", ")}`
+              : `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: Kayıtlı işlem yok`;
+
+          if (tasks.length > 0) {
+            btn.addEventListener("click", () => {
+              const regionSelect = document.getElementById("filter-region");
+              if (regionSelect && regionSelect.value !== reg.id) {
+                regionSelect.value = reg.id;
+                regionSelect.dispatchEvent(new Event("change"));
+              }
+              const meta = document.getElementById("report-meta");
+              if (meta) {
+                const summary = tasks
+                  .map((t) => `• ${t.crop} — ${t.stage}${t.operations.length ? ` (${t.operations[0]})` : ""}`)
+                  .join(" | ");
+                meta.textContent = `${reg.name} · ${MONTH_NAMES_TR[m - 1]}: ${summary}`;
+              }
+            });
+          }
+
+          td.appendChild(btn);
+          tr.appendChild(td);
         }
 
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = `cal-cell ${tasks.length > 0 ? "has-task" : ""} ${m === activeMonth ? "current-month" : ""}`;
-        btn.textContent = tasks.length > 0 ? String(tasks.length) : "·";
-        btn.title =
-          tasks.length > 0
-            ? `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: ${tasks.map((t) => `${t.crop} (${t.stage})`).join(", ")}`
-            : `${reg.name} - ${MONTH_NAMES_TR[m - 1]}: Kayıtlı işlem yok`;
-
-        if (tasks.length > 0) {
-          btn.addEventListener("click", () => {
-            const regionSelect = document.getElementById("filter-region");
-            if (regionSelect && regionSelect.value !== reg.id) {
-              regionSelect.value = reg.id;
-              regionSelect.dispatchEvent(new Event("change"));
-            }
-            const meta = document.getElementById("report-meta");
-            if (meta) {
-              const summary = tasks
-                .map((t) => `• ${t.crop} — ${t.stage}${t.operations.length ? ` (${t.operations[0]})` : ""}`)
-                .join(" | ");
-              meta.textContent = `${reg.name} · ${MONTH_NAMES_TR[m - 1]}: ${summary}`;
-            }
-          });
-        }
-
-        td.appendChild(btn);
-        tr.appendChild(td);
-      }
-
-      tbody.appendChild(tr);
-    });
+        tbody.appendChild(tr);
+      });
+    } finally {
+      isRenderingMatrix = false;
+    }
   }
 
   function syncAllV2Views() {
@@ -363,8 +372,22 @@
       srcBar.innerHTML = [...activeChips, ...plannedChips].join("");
     }
 
+    // app.js asenkron yükleme veya filtre sonrası matrisi ezerse fenoloji katmanını otomatik koru
+    const matrixTbody = document.getElementById("calendar-matrix-tbody");
+    if (matrixTbody) {
+      const observer = new MutationObserver(() => {
+        if (isRenderingMatrix || !state.phenology) return;
+        if (matrixTbody.children.length > 0 && !matrixTbody.querySelector("tr[data-v2-row='1']")) {
+          renderEnrichedCalendarMatrix();
+        }
+      });
+      observer.observe(matrixTbody, { childList: true });
+    }
+
     document.getElementById("filter-region")?.addEventListener("change", syncAllV2Views);
     document.getElementById("filter-search")?.addEventListener("input", syncAllV2Views);
+    document.getElementById("filter-archive")?.addEventListener("change", syncAllV2Views);
+    document.getElementById("category-chips")?.addEventListener("click", syncAllV2Views);
     document.getElementById("v2-only-high-risk")?.addEventListener("change", syncAllV2Views);
 
     document.getElementById("btn-weekly")?.addEventListener("click", () => {
