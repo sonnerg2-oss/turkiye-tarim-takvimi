@@ -13,12 +13,16 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
 jobs:
   deploy:
-    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
     steps:
       - name: Depoyu Klonla
         uses: actions/checkout@v4
@@ -27,12 +31,13 @@ jobs:
         run: |
           rm -rf web/data
           mkdir -p web/data
-          for dir in reports crops norms news zones graph api external metadata; do
-            if [ -d "data/$dir" ]; then
-              cp -r "data/$dir" "web/data/$dir"
-            fi
-          done
-          ls -la web/data
+          [ -d data/reports ] && cp -r data/reports web/data/reports || true
+          [ -d data/crops ] && cp -r data/crops web/data/crops || true
+          [ -d data/norms ] && cp -r data/norms web/data/norms || true
+          [ -d data/news ] && cp -r data/news web/data/news || true
+          [ -d data/api ] && cp -r data/api web/data/api || true
+          [ -d data/metadata ] && cp -r data/metadata web/data/metadata || true
+          ls -la web web/data
 
       - name: Pages Artifact Yükle
         uses: actions/upload-pages-artifact@v3
