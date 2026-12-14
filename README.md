@@ -9,46 +9,46 @@
 
 <!-- REPORT_START -->
 ### Aylık Tarımsal Süreç ve Risk Bülteni (`2026-12`)
-- **Oluşturulma (UTC):** `2026-12-10T19:15:46Z`
+- **Oluşturulma (UTC):** `2026-12-14T13:52:15Z`
 - **Takvim Ayı:** `12`
 
 | Bölge | Ort. Sıcaklık | 99 Yıl Farkı | 20 Yıl Farkı | Risk Skoru | Baskın Risk & Fenoloji |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **İç Anadolu** | 6.0°C | +3.5°C | +2.4°C | **49/100** (Orta) | **Kışlık Buğday** (Kışa Giriş ve Soğuklama) — Don Riski |
-| **Akdeniz** | 15.1°C | +4.9°C | +4.3°C | **38/100** (Orta) | **Narenciye (Portakal/Limon/Mandalin)** (Kış Hasadı ve Don Koruması) — Don Riski |
-| **Karadeniz** | 10.9°C | +4.0°C | +3.1°C | **38/100** (Orta) | **Fındık** (Kış Dinlenmesi Başlangıcı) — Don Riski |
-| **Ege** | 13.1°C | +4.1°C | +3.7°C | **40/100** (Orta) | **Zeytin** (Hasat Tamamlama ve Kış Koruması) — Don Riski |
-| **Marmara** | 11.0°C | +4.5°C | +3.6°C | **40/100** (Orta) | **Yağlık Ayçiçeği (Trakya Münavebe)** (Kış Toprak Koruması) — Don Riski |
-| **Doğu Anadolu** | 0.5°C | +5.7°C | +4.7°C | **79/100** (Kritik) | **Kayısı** (Kış Dinlenmesi) — Don Riski |
-| **Güneydoğu Anadolu** | 8.8°C | +4.8°C | +1.7°C | **46/100** (Orta) | **Antep Fıstığı** (Kış Dinlenmesine Giriş) — Don Riski |
+| **İç Anadolu** | 5.3°C | +2.8°C | +1.7°C | **56/100** (Yüksek) | **Kışlık Buğday** (Kışa Giriş ve Soğuklama) — Don Riski |
+| **Akdeniz** | 14.7°C | +4.5°C | +3.9°C | **38/100** (Orta) | **Narenciye (Portakal/Limon/Mandalin)** (Kış Hasadı ve Don Koruması) — Don Riski |
+| **Karadeniz** | 10.1°C | +3.2°C | +2.3°C | **52/100** (Orta) | **Fındık** (Kış Dinlenmesi Başlangıcı) — Don Riski |
+| **Ege** | 12.3°C | +3.3°C | +2.9°C | **53/100** (Orta) | **Patates (İç Ege)** (Kış Depo Koruması) — Don Riski |
+| **Marmara** | 9.8°C | +3.3°C | +2.4°C | **57/100** (Yüksek) | **Şeftali & Meyve Kuşağı** (Kış Dinlenmesine Giriş) — Don Riski |
+| **Doğu Anadolu** | -0.5°C | +4.7°C | +3.7°C | **85/100** (Kritik) | **Yazlık Buğday / Arpa** (Kış Dinlenmesi) — Don Riski |
+| **Güneydoğu Anadolu** | 8.1°C | +4.1°C | +3.1°C | **49/100** (Orta) | **Kırmızı Mercimek** (Köklenme ve Kışa Giriş) — Don Riski |
 
 #### Bölgesel Notlar ve Uyarılar
 - **İç Anadolu:** Kar yağışı zamanlamasında değişim
-  - ⚠️ 99 yıllık ortalamaya göre +3.5°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
-  - ⚠️ Son 20 yıllık normallerin 2.4°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
+  - ⚠️ 99 yıllık ortalamaya göre +2.8°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +1.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
+  - ⚠️ AGRIKNOW Risk Uyarısı (56/100): Bölgede baskın risk 'Don Riski' seviyesinde.
 - **Akdeniz:** Ani sağanak riski ve drenaj önemi
-  - ⚠️ 99 yıllık ortalamaya göre +4.9°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
-  - ⚠️ Son 20 yıllık normallerin 4.3°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
-  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
+  - ⚠️ 99 yıllık ortalamaya göre +4.5°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
+  - ⚠️ Son 20 yıllık normallerin 3.9°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
 - **Karadeniz:** Kış sıcaklık ortalamasında yükseliş
-  - ⚠️ 99 yıllık ortalamaya göre +4.0°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
-  - ⚠️ Son 20 yıllık normallerin 3.1°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
+  - ⚠️ 99 yıllık ortalamaya göre +3.2°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
+  - ⚠️ Son 20 yıllık normallerin 2.3°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
 - **Ege:** Kış yağışları ve koruma
-  - ⚠️ 99 yıllık ortalamaya göre +4.1°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
-  - ⚠️ Son 20 yıllık normallerin 3.7°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
-  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
+  - ⚠️ 99 yıllık ortalamaya göre +3.3°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
+  - ⚠️ Son 20 yıllık normallerin 2.9°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
 - **Marmara:** Kış yağışları ve drenaj kontrolü
-  - ⚠️ 99 yıllık ortalamaya göre +4.5°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
-  - ⚠️ Son 20 yıllık normallerin 3.6°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
+  - ⚠️ 99 yıllık ortalamaya göre +3.3°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
+  - ⚠️ Son 20 yıllık normallerin 2.4°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
+  - ⚠️ AGRIKNOW Risk Uyarısı (57/100): Bölgede baskın risk 'Don Riski' seviyesinde.
 - **Doğu Anadolu:** Kış soğukları ve koruma
-  - ⚠️ 99 yıllık ortalamaya göre +5.7°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
-  - ⚠️ Son 20 yıllık normallerin 4.7°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
+  - ⚠️ 99 yıllık ortalamaya göre +4.7°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
+  - ⚠️ Son 20 yıllık normallerin 3.7°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
-  - ⚠️ AGRIKNOW Risk Uyarısı (79/100): Bölgede baskın risk 'Don Riski' seviyesinde.
+  - ⚠️ AGRIKNOW Risk Uyarısı (85/100): Bölgede baskın risk 'Don Riski' seviyesinde.
 - **Güneydoğu Anadolu:** Kış yağış birikimi
-  - ⚠️ 99 yıllık ortalamaya göre +4.8°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
-  - ⚠️ 20 yıllık normal, 99 yıllık referansın +3.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
+  - ⚠️ 99 yıllık ortalamaya göre +4.1°C sıcaklık sapması: Erken fenolojik uyanma ve nem kaybı riski.
+  - ⚠️ Son 20 yıllık normallerin 3.1°C üzerinde: Yakın dönem iklim seyriyle belirgin fark.
+  - ⚠️ 20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
 <!-- REPORT_END -->

@@ -1,13 +1,16 @@
 import argparse
 import json
+import time
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Optional
 import requests
 
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 NORMS_20_PATH = BASE_DIR / "data" / "norms" / "normals_20y.json"
 OUT_PATH = BASE_DIR / "data" / "external" / "era5" / "latest.json"
+CACHE_86Y_DIR = BASE_DIR / "data" / "external" / "era5_86y_cache"
 
 ARCHIVE_URL = "https://archive-api.open-meteo.com/v1/archive"
 
@@ -22,22 +25,57 @@ REGIONS = {
 }
 
 
-def fetch_era5_series(lat: float, lon: float, start_date: str, end_date: str) -> dict:
-    resp = requests.get(
-        ARCHIVE_URL,
-        params={
-            "latitude": lat,
-            "longitude": lon,
-            "start_date": start_date,
-            "end_date": end_date,
-            "daily": "temperature_2m_mean,precipitation_sum",
-            "models": "era5_seamless",
-            "timezone": "Europe/Istanbul",
-        },
-        timeout=45,
-    )
-    resp.raise_for_status()
-    return resp.json()
+def fetch_era5_series(lat: float, lon: float, start_date: str, end_date: str, max_retries: int = 4) -> dict:
+    last_exc = None
+    for attempt in range(max_retries):
+        try:
+            resp = requests.get(
+                ARCHIVE_URL,
+                params={
+                    "latitude": lat,
+                    "longitude": lon,
+                    "start_date": start_date,
+                    "end_date": end_date,
+                    "daily": "temperature_2m_mean,precipitation_sum",
+                    "models": "era5_seamless",
+                    "timezone": "Europe/Istanbul",
+                },
+                timeout=45,
+            )
+            if resp.status_code == 429 or 500 <= resp.status_code < 600:
+                retry_after = resp.headers.get("Retry-After")
+                wait_s = float(retry_after) if retry_after and retry_after.isdigit() else (2.5 * (2 ** attempt))
+                if attempt < max_retries - 1:
+                    time.sleep(min(wait_s, 20.0))
+                    continue
+            resp.raise_for_status()
+            return resp.json()
+        except Exception as exc:
+            last_exc = exc
+            if attempt < max_retries - 1:
+                time.sleep(min(2.5 * (2 ** attempt), 15.0))
+    raise last_exc
+
+
+def load_cache_fallback(reg_id: str, prev_regions: dict) -> Optional[dict]:
+    if reg_id in prev_regions and prev_regions[reg_id].get("months"):
+        return prev_regions[reg_id]["months"]
+    cache_file = CACHE_86Y_DIR / f"{reg_id}.json"
+    if not cache_file.exists():
+        return None
+    raw = json.loads(cache_file.read_text(encoding="utf-8"))
+    months_out = {}
+    for m in range(1, 13):
+        mk = str(m)
+        cell = raw.get(mk, {})
+        t_val = cell.get("era5_temp_c")
+        p_val = cell.get("era5_precip_mm")
+        months_out[mk] = {
+            "temp_c": round(float(t_val), 2) if t_val is not None else None,
+            "precip_mm": round(float(p_val), 1) if p_val is not None else 0.0,
+            "avg_monthly_gdd_base5": round(max(0.0, float(t_val) - 5.0) * 30.4, 1) if t_val is not None else 0.0,
+        }
+    return months_out
 
 
 def aggregate_monthly_normals(daily: dict, years_count: int) -> dict:
@@ -77,10 +115,19 @@ def run(sync_normals_20y: bool = False) -> dict:
     end_date = f"{end_year}-12-31"
     years_count = end_year - start_year + 1
 
+    prev_regions = {}
+    if OUT_PATH.exists():
+        try:
+            prev_regions = json.loads(OUT_PATH.read_text(encoding="utf-8")).get("regions", {})
+        except Exception:
+            prev_regions = {}
+
     regions_out = {}
     errors = []
 
-    for reg_id, info in REGIONS.items():
+    for idx, (reg_id, info) in enumerate(REGIONS.items()):
+        if idx > 0:
+            time.sleep(1.2)
         try:
             raw = fetch_era5_series(info["lat"], info["lon"], start_date, end_date)
             months_norm = aggregate_monthly_normals(raw.get("daily", {}), years_count)
@@ -91,7 +138,17 @@ def run(sync_normals_20y: bool = False) -> dict:
                 "months": months_norm,
             }
         except Exception as exc:
-            errors.append({"region_id": reg_id, "error": str(exc)})
+            fallback_months = load_cache_fallback(reg_id, prev_regions)
+            if fallback_months:
+                regions_out[reg_id] = {
+                    "name": info["name"],
+                    "lat": info["lat"],
+                    "lon": info["lon"],
+                    "months": fallback_months,
+                    "source_note": "era5_cache_fallback",
+                }
+            else:
+                errors.append({"region_id": reg_id, "error": str(exc)})
 
     payload = {
         "source": "Open-Meteo Historical Weather API (ERA5 Seamless Reanalysis)",

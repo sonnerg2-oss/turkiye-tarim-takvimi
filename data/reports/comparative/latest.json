@@ -1,77 +1,26 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-10T19:15:49Z",
+  "generated_at_utc": "2026-12-14T13:52:16Z",
   "base_period": "weekly",
-  "period_label": "2026-W50",
+  "period_label": "2026-W51",
   "national_benchmarks": {
-    "avg_temp_c": 3.8,
-    "avg_max_risk_score": 47.7,
+    "avg_temp_c": 3.5,
+    "avg_max_risk_score": 51.6,
     "highest_risk_region": "Doğu Anadolu",
     "driest_anomaly_region": "Akdeniz",
-    "warmest_anomaly_region": "Güneydoğu Anadolu"
+    "warmest_anomaly_region": "Akdeniz"
   },
   "regions": [
     {
       "region_id": "dogu_anadolu",
       "region_name": "Doğu Anadolu",
-      "observed_temp_c": -5.6,
-      "delta_vs_national_temp_c": -9.4,
-      "delta_vs_99y_temp_c": -0.4,
-      "delta_vs_20y_temp_c": -1.4,
-      "precip_anomaly_pct_vs_20y": 203.6,
-      "max_risk_score": 77,
-      "delta_vs_national_risk": 29.3,
-      "dominant_risk_label": "Don Riski",
-      "yoy_comparison": {
-        "status": "insufficient_yoy_history",
-        "temp_diff_c": null,
-        "risk_diff": null
-      }
-    },
-    {
-      "region_id": "karadeniz",
-      "region_name": "Karadeniz",
-      "observed_temp_c": 5.2,
-      "delta_vs_national_temp_c": 1.4,
-      "delta_vs_99y_temp_c": -1.7,
-      "delta_vs_20y_temp_c": -2.6,
-      "precip_anomaly_pct_vs_20y": 74.7,
-      "max_risk_score": 61,
-      "delta_vs_national_risk": 13.3,
-      "dominant_risk_label": "Aşırı Yağış / Drenaj",
-      "yoy_comparison": {
-        "status": "insufficient_yoy_history",
-        "temp_diff_c": null,
-        "risk_diff": null
-      }
-    },
-    {
-      "region_id": "guneydogu",
-      "region_name": "Güneydoğu Anadolu",
-      "observed_temp_c": 5.9,
-      "delta_vs_national_temp_c": 2.1,
-      "delta_vs_99y_temp_c": 1.9,
-      "delta_vs_20y_temp_c": -1.2,
-      "precip_anomaly_pct_vs_20y": 100.9,
-      "max_risk_score": 51,
-      "delta_vs_national_risk": 3.3,
-      "dominant_risk_label": "Don Riski",
-      "yoy_comparison": {
-        "status": "insufficient_yoy_history",
-        "temp_diff_c": null,
-        "risk_diff": null
-      }
-    },
-    {
-      "region_id": "ic_anadolu",
-      "region_name": "İç Anadolu",
-      "observed_temp_c": 0.7,
-      "delta_vs_national_temp_c": -3.1,
-      "delta_vs_99y_temp_c": -1.8,
-      "delta_vs_20y_temp_c": -2.9,
-      "precip_anomaly_pct_vs_20y": -10.9,
-      "max_risk_score": 48,
-      "delta_vs_national_risk": 0.3,
+      "observed_temp_c": -8.1,
+      "delta_vs_national_temp_c": -11.6,
+      "delta_vs_99y_temp_c": -2.9,
+      "delta_vs_20y_temp_c": -3.9,
+      "precip_anomaly_pct_vs_20y": 188.1,
+      "max_risk_score": 86,
+      "delta_vs_national_risk": 34.4,
       "dominant_risk_label": "Don Riski",
       "yoy_comparison": {
         "status": "insufficient_yoy_history",
@@ -82,13 +31,30 @@
     {
       "region_id": "marmara",
       "region_name": "Marmara",
-      "observed_temp_c": 3.4,
-      "delta_vs_national_temp_c": -0.4,
-      "delta_vs_99y_temp_c": -3.1,
-      "delta_vs_20y_temp_c": -4.0,
-      "precip_anomaly_pct_vs_20y": 0.5,
-      "max_risk_score": 36,
-      "delta_vs_national_risk": -11.7,
+      "observed_temp_c": 5.1,
+      "delta_vs_national_temp_c": 1.6,
+      "delta_vs_99y_temp_c": -1.4,
+      "delta_vs_20y_temp_c": -2.3,
+      "precip_anomaly_pct_vs_20y": 155.1,
+      "max_risk_score": 67,
+      "delta_vs_national_risk": 15.4,
+      "dominant_risk_label": "Aşırı Yağış / Drenaj",
+      "yoy_comparison": {
+        "status": "insufficient_yoy_history",
+        "temp_diff_c": null,
+        "risk_diff": null
+      }
+    },
+    {
+      "region_id": "ic_anadolu",
+      "region_name": "İç Anadolu",
+      "observed_temp_c": 0.6,
+      "delta_vs_national_temp_c": -2.9,
+      "delta_vs_99y_temp_c": -1.9,
+      "delta_vs_20y_temp_c": -3.0,
+      "precip_anomaly_pct_vs_20y": 67.2,
+      "max_risk_score": 54,
+      "delta_vs_national_risk": 2.4,
       "dominant_risk_label": "Don Riski",
       "yoy_comparison": {
         "status": "insufficient_yoy_history",
@@ -99,13 +65,47 @@
     {
       "region_id": "ege",
       "region_name": "Ege",
-      "observed_temp_c": 6.5,
-      "delta_vs_national_temp_c": 2.7,
-      "delta_vs_99y_temp_c": -2.5,
-      "delta_vs_20y_temp_c": -2.9,
-      "precip_anomaly_pct_vs_20y": -97.2,
-      "max_risk_score": 33,
-      "delta_vs_national_risk": -14.7,
+      "observed_temp_c": 7.8,
+      "delta_vs_national_temp_c": 4.3,
+      "delta_vs_99y_temp_c": -1.2,
+      "delta_vs_20y_temp_c": -1.6,
+      "precip_anomaly_pct_vs_20y": -27.3,
+      "max_risk_score": 44,
+      "delta_vs_national_risk": -7.6,
+      "dominant_risk_label": "Don Riski",
+      "yoy_comparison": {
+        "status": "insufficient_yoy_history",
+        "temp_diff_c": null,
+        "risk_diff": null
+      }
+    },
+    {
+      "region_id": "guneydogu",
+      "region_name": "Güneydoğu Anadolu",
+      "observed_temp_c": 2.6,
+      "delta_vs_national_temp_c": -0.9,
+      "delta_vs_99y_temp_c": -1.4,
+      "delta_vs_20y_temp_c": -2.4,
+      "precip_anomaly_pct_vs_20y": 5.6,
+      "max_risk_score": 43,
+      "delta_vs_national_risk": -8.6,
+      "dominant_risk_label": "Don Riski",
+      "yoy_comparison": {
+        "status": "insufficient_yoy_history",
+        "temp_diff_c": null,
+        "risk_diff": null
+      }
+    },
+    {
+      "region_id": "karadeniz",
+      "region_name": "Karadeniz",
+      "observed_temp_c": 6.1,
+      "delta_vs_national_temp_c": 2.6,
+      "delta_vs_99y_temp_c": -0.8,
+      "delta_vs_20y_temp_c": -1.7,
+      "precip_anomaly_pct_vs_20y": -21.7,
+      "max_risk_score": 35,
+      "delta_vs_national_risk": -16.6,
       "dominant_risk_label": "Don Riski",
       "yoy_comparison": {
         "status": "insufficient_yoy_history",
@@ -116,13 +116,13 @@
     {
       "region_id": "akdeniz",
       "region_name": "Akdeniz",
-      "observed_temp_c": 10.2,
-      "delta_vs_national_temp_c": 6.4,
-      "delta_vs_99y_temp_c": 0.0,
-      "delta_vs_20y_temp_c": -0.6,
-      "precip_anomaly_pct_vs_20y": -99.0,
-      "max_risk_score": 28,
-      "delta_vs_national_risk": -19.7,
+      "observed_temp_c": 10.3,
+      "delta_vs_national_temp_c": 6.8,
+      "delta_vs_99y_temp_c": 0.1,
+      "delta_vs_20y_temp_c": -0.5,
+      "precip_anomaly_pct_vs_20y": -39.2,
+      "max_risk_score": 32,
+      "delta_vs_national_risk": -19.6,
       "dominant_risk_label": "Don Riski",
       "yoy_comparison": {
         "status": "insufficient_yoy_history",

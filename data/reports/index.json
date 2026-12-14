@@ -1,6 +1,13 @@
 {
-  "updated_at_utc": "2026-12-10T19:15:49Z",
+  "updated_at_utc": "2026-12-14T13:52:16Z",
   "weekly": [
+    {
+      "report_id": "weekly-2026-W51",
+      "period_label": "2026-W51",
+      "month": 12,
+      "generated_at_utc": "2026-12-14T13:51:53Z",
+      "path": "data/reports/weekly/2026-W51.json"
+    },
     {
       "report_id": "weekly-2026-W50",
       "period_label": "2026-W50",
@@ -14,7 +21,7 @@
       "report_id": "monthly-2026-12",
       "period_label": "2026-12",
       "month": 12,
-      "generated_at_utc": "2026-12-10T19:15:46Z",
+      "generated_at_utc": "2026-12-14T13:52:15Z",
       "path": "data/reports/monthly/2026-12.json"
     }
   ]

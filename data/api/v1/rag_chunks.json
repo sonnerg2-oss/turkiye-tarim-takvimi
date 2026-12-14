@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
-  "generated_at_utc": "2026-12-10T19:15:49Z",
+  "generated_at_utc": "2026-12-14T13:52:16Z",
   "active_month": 12,
-  "count": 7,
+  "count": 13,
   "chunks": [
     {
       "chunk_id": "bugday_ic_anadolu-m12",
@@ -11,8 +11,8 @@
       "crop_id": "bugday",
       "month": 12,
       "stage_code": "HARDENING",
-      "total_risk": 48,
-      "text": "Bölge: İç Anadolu | Ürün: Kışlık Buğday | Ay: 12 | Fenolojik Evre: Kışa Giriş ve Soğuklama | Hassasiyet: Ani sıfır altı sıcaklıklar ve yüzey göllenmesi | Operasyonlar: Tarla kenarı tahliye kanallarının açılması | Güncel Toplam Risk: 48/100 (Orta), Baskın Risk: Don Riski."
+      "total_risk": 54,
+      "text": "Bölge: İç Anadolu | Ürün: Kışlık Buğday | Ay: 12 | Fenolojik Evre: Kışa Giriş ve Soğuklama | Hassasiyet: Ani sıfır altı sıcaklıklar ve yüzey göllenmesi | Operasyonlar: Tarla kenarı tahliye kanallarının açılması | Güncel Toplam Risk: 54/100 (Orta), Baskın Risk: Don Riski."
     },
     {
       "chunk_id": "narenciye_akdeniz-m12",
@@ -21,8 +21,8 @@
       "crop_id": "narenciye",
       "month": 12,
       "stage_code": "WINTER_HARVEST",
-      "total_risk": 28,
-      "text": "Bölge: Akdeniz | Ürün: Narenciye (Portakal/Limon/Mandalin) | Ay: 12 | Fenolojik Evre: Kış Hasadı ve Don Koruması | Hassasiyet: Gece donları ve yoğun kış yağışları | Operasyonlar: Hasat devamı; Don uyarı takibi ve bahçe drenaj kontrolü | Güncel Toplam Risk: 28/100 (Düşük), Baskın Risk: Don Riski."
+      "total_risk": 32,
+      "text": "Bölge: Akdeniz | Ürün: Narenciye (Portakal/Limon/Mandalin) | Ay: 12 | Fenolojik Evre: Kış Hasadı ve Don Koruması | Hassasiyet: Gece donları ve yoğun kış yağışları | Operasyonlar: Hasat devamı; Don uyarı takibi ve bahçe drenaj kontrolü | Güncel Toplam Risk: 32/100 (Orta), Baskın Risk: Don Riski."
     },
     {
       "chunk_id": "findik_karadeniz-m12",
@@ -31,8 +31,8 @@
       "crop_id": "findik",
       "month": 12,
       "stage_code": "EARLY_DORMANCY",
-      "total_risk": 61,
-      "text": "Bölge: Karadeniz | Ürün: Fındık | Ay: 12 | Fenolojik Evre: Kış Dinlenmesi Başlangıcı | Hassasiyet: Kış soğukları ve fırtına | Operasyonlar: Budama planlaması ve bahçe koruma | Güncel Toplam Risk: 61/100 (Yüksek), Baskın Risk: Aşırı Yağış / Drenaj."
+      "total_risk": 35,
+      "text": "Bölge: Karadeniz | Ürün: Fındık | Ay: 12 | Fenolojik Evre: Kış Dinlenmesi Başlangıcı | Hassasiyet: Kış soğukları ve fırtına | Operasyonlar: Budama planlaması ve bahçe koruma | Güncel Toplam Risk: 35/100 (Orta), Baskın Risk: Don Riski."
     },
     {
       "chunk_id": "zeytin_ege-m12",
@@ -41,8 +41,8 @@
       "crop_id": "zeytin",
       "month": 12,
       "stage_code": "LATE_HARVEST_REST",
-      "total_risk": 33,
-      "text": "Bölge: Ege | Ürün: Zeytin | Ay: 12 | Fenolojik Evre: Hasat Tamamlama ve Kış Koruması | Hassasiyet: Kış yağışları ve erken don | Operasyonlar: Hasat tamamlama; Drenaj ve toprak koruma önlemleri | Güncel Toplam Risk: 33/100 (Orta), Baskın Risk: Don Riski."
+      "total_risk": 34,
+      "text": "Bölge: Ege | Ürün: Zeytin | Ay: 12 | Fenolojik Evre: Hasat Tamamlama ve Kış Koruması | Hassasiyet: Kış yağışları ve erken don | Operasyonlar: Hasat tamamlama; Drenaj ve toprak koruma önlemleri | Güncel Toplam Risk: 34/100 (Orta), Baskın Risk: Don Riski."
     },
     {
       "chunk_id": "aycicegi_marmara-m12",
@@ -51,8 +51,8 @@
       "crop_id": "aycicegi",
       "month": 12,
       "stage_code": "WINTER_CONSERVATION",
-      "total_risk": 36,
-      "text": "Bölge: Marmara | Ürün: Yağlık Ayçiçeği (Trakya Münavebe) | Ay: 12 | Fenolojik Evre: Kış Toprak Koruması | Hassasiyet: Su birikimi ve drenaj tıkanıklığı | Operasyonlar: Tarla drenaj kanalları kontrolü | Güncel Toplam Risk: 36/100 (Orta), Baskın Risk: Don Riski."
+      "total_risk": 67,
+      "text": "Bölge: Marmara | Ürün: Yağlık Ayçiçeği (Trakya Münavebe) | Ay: 12 | Fenolojik Evre: Kış Toprak Koruması | Hassasiyet: Su birikimi ve drenaj tıkanıklığı | Operasyonlar: Tarla drenaj kanalları kontrolü | Güncel Toplam Risk: 67/100 (Yüksek), Baskın Risk: Aşırı Yağış / Drenaj."
     },
     {
       "chunk_id": "kayisi_dogu_anadolu-m12",
@@ -61,8 +61,8 @@
       "crop_id": "kayisi",
       "month": 12,
       "stage_code": "DORMANCY",
-      "total_risk": 77,
-      "text": "Bölge: Doğu Anadolu | Ürün: Kayısı | Ay: 12 | Fenolojik Evre: Kış Dinlenmesi | Hassasiyet: Sert kış soğukları ve don | Operasyonlar: Bahçe kış koruması ve ekipman bakımı | Güncel Toplam Risk: 77/100 (Kritik), Baskın Risk: Don Riski."
+      "total_risk": 80,
+      "text": "Bölge: Doğu Anadolu | Ürün: Kayısı | Ay: 12 | Fenolojik Evre: Kış Dinlenmesi | Hassasiyet: Sert kış soğukları ve don | Operasyonlar: Bahçe kış koruması ve ekipman bakımı | Güncel Toplam Risk: 80/100 (Kritik), Baskın Risk: Don Riski."
     },
     {
       "chunk_id": "antep_fistigi_guneydogu-m12",
@@ -71,8 +71,68 @@
       "crop_id": "antep_fistigi",
       "month": 12,
       "stage_code": "EARLY_DORMANCY",
-      "total_risk": 51,
-      "text": "Bölge: Güneydoğu Anadolu | Ürün: Antep Fıstığı | Ay: 12 | Fenolojik Evre: Kış Dinlenmesine Giriş | Hassasiyet: Kış yağış birikimi ve ani don | Operasyonlar: Nem birikimi takibi ve budama takvimi hazırlığı | Güncel Toplam Risk: 51/100 (Orta), Baskın Risk: Don Riski."
+      "total_risk": 40,
+      "text": "Bölge: Güneydoğu Anadolu | Ürün: Antep Fıstığı | Ay: 12 | Fenolojik Evre: Kış Dinlenmesine Giriş | Hassasiyet: Kış yağış birikimi ve ani don | Operasyonlar: Nem birikimi takibi ve budama takvimi hazırlığı | Güncel Toplam Risk: 40/100 (Orta), Baskın Risk: Don Riski."
+    },
+    {
+      "chunk_id": "arpa_orta_kizilirmak-m12",
+      "region_id": "ic_anadolu",
+      "sub_zone_id": "orta_kizilirmak_sakarya",
+      "crop_id": "arpa",
+      "month": 12,
+      "stage_code": "HARDENING",
+      "total_risk": 54,
+      "text": "Bölge: İç Anadolu | Ürün: Kışlık Arpa | Ay: 12 | Fenolojik Evre: Kışa Giriş ve Soğuklama | Hassasiyet: Ani sıfır altı sıcaklık ve göllenme | Operasyonlar: Tahliye kanallarının kontrolü | Güncel Toplam Risk: 54/100 (Orta), Baskın Risk: Don Riski."
+    },
+    {
+      "chunk_id": "celtik_orta_karadeniz-m12",
+      "region_id": "karadeniz",
+      "sub_zone_id": "orta_karadeniz_ic",
+      "crop_id": "celtik",
+      "month": 12,
+      "stage_code": "WINTER_REST",
+      "total_risk": 30,
+      "text": "Bölge: Karadeniz | Ürün: Çeltik (Bafra–Çarşamba) | Ay: 12 | Fenolojik Evre: Kış Dinlenmesi ve Drenaj | Hassasiyet: Kış sağanakları ve yüzey suyu | Operasyonlar: Tahliye kanalları ve set kontrolü | Güncel Toplam Risk: 30/100 (Orta), Baskın Risk: Don Riski."
+    },
+    {
+      "chunk_id": "patates_ic_ege-m12",
+      "region_id": "ege",
+      "sub_zone_id": "ic_ege_gecis",
+      "crop_id": "patates",
+      "month": 12,
+      "stage_code": "WINTER_STORAGE",
+      "total_risk": 44,
+      "text": "Bölge: Ege | Ürün: Patates (İç Ege) | Ay: 12 | Fenolojik Evre: Kış Depo Koruması | Hassasiyet: Şiddetli don ve depo nemi | Operasyonlar: Depo izolasyon ve sıcaklık takibi | Güncel Toplam Risk: 44/100 (Orta), Baskın Risk: Don Riski."
+    },
+    {
+      "chunk_id": "seftali_guney_marmara-m12",
+      "region_id": "marmara",
+      "sub_zone_id": "guney_marmara",
+      "crop_id": "seftali",
+      "month": 12,
+      "stage_code": "EARLY_DORMANCY",
+      "total_risk": 66,
+      "text": "Bölge: Marmara | Ürün: Şeftali & Meyve Kuşağı | Ay: 12 | Fenolojik Evre: Kış Dinlenmesine Giriş | Hassasiyet: Ani soğuma ve drenaj sorunu | Operasyonlar: Bahçe drenaj ve kış budama planı | Güncel Toplam Risk: 66/100 (Yüksek), Baskın Risk: Aşırı Yağış / Drenaj."
+    },
+    {
+      "chunk_id": "yazlik_bugday_erzurum_kars-m12",
+      "region_id": "dogu_anadolu",
+      "sub_zone_id": "erzurum_kars_platosu",
+      "crop_id": "yazlik_bugday",
+      "month": 12,
+      "stage_code": "WINTER_DORMANCY",
+      "total_risk": 86,
+      "text": "Bölge: Doğu Anadolu | Ürün: Yazlık Buğday / Arpa | Ay: 12 | Fenolojik Evre: Kış Dinlenmesi | Hassasiyet: Aşırı don ve kar fırtınası | Operasyonlar: Kış koruma ve gelecek sezon planlaması | Güncel Toplam Risk: 86/100 (Kritik), Baskın Risk: Don Riski."
+    },
+    {
+      "chunk_id": "kirmizi_mercimek_dicle-m12",
+      "region_id": "guneydogu",
+      "sub_zone_id": "dicle_diyarbakir",
+      "crop_id": "kirmizi_mercimek",
+      "month": 12,
+      "stage_code": "ESTABLISHMENT",
+      "total_risk": 43,
+      "text": "Bölge: Güneydoğu Anadolu | Ürün: Kırmızı Mercimek | Ay: 12 | Fenolojik Evre: Köklenme ve Kışa Giriş | Hassasiyet: Ani don ve yüzey suyu | Operasyonlar: Tarla drenaj ve nem birikimi takibi | Güncel Toplam Risk: 43/100 (Orta), Baskın Risk: Don Riski."
     }
   ]
 }

@@ -4,7 +4,7 @@
   "auth_required": false,
   "period": "2006-2025",
   "years_count": 20,
-  "updated_at_utc": "2026-12-10T11:01:53Z",
+  "updated_at_utc": "2026-12-14T13:50:52Z",
   "regions": {
     "ic_anadolu": {
       "name": "İç Anadolu",
@@ -407,12 +407,74 @@
           "avg_monthly_gdd_base5": 0.2
         }
       }
+    },
+    "guneydogu": {
+      "name": "Güneydoğu Anadolu",
+      "lat": 37.91,
+      "lon": 40.23,
+      "months": {
+        "1": {
+          "temp_c": 2.97,
+          "precip_mm": 97.9,
+          "avg_monthly_gdd_base5": 11.8
+        },
+        "2": {
+          "temp_c": 4.99,
+          "precip_mm": 78.2,
+          "avg_monthly_gdd_base5": 37.7
+        },
+        "3": {
+          "temp_c": 9.3,
+          "precip_mm": 99.9,
+          "avg_monthly_gdd_base5": 137.8
+        },
+        "4": {
+          "temp_c": 14.33,
+          "precip_mm": 82.3,
+          "avg_monthly_gdd_base5": 280.0
+        },
+        "5": {
+          "temp_c": 19.44,
+          "precip_mm": 60.1,
+          "avg_monthly_gdd_base5": 447.5
+        },
+        "6": {
+          "temp_c": 26.4,
+          "precip_mm": 6.2,
+          "avg_monthly_gdd_base5": 642.1
+        },
+        "7": {
+          "temp_c": 31.05,
+          "precip_mm": 0.9,
+          "avg_monthly_gdd_base5": 807.4
+        },
+        "8": {
+          "temp_c": 31.25,
+          "precip_mm": 1.2,
+          "avg_monthly_gdd_base5": 813.9
+        },
+        "9": {
+          "temp_c": 25.89,
+          "precip_mm": 9.7,
+          "avg_monthly_gdd_base5": 626.6
+        },
+        "10": {
+          "temp_c": 18.65,
+          "precip_mm": 44.4,
+          "avg_monthly_gdd_base5": 423.1
+        },
+        "11": {
+          "temp_c": 10.55,
+          "precip_mm": 58.4,
+          "avg_monthly_gdd_base5": 169.1
+        },
+        "12": {
+          "temp_c": 5.05,
+          "precip_mm": 83.5,
+          "avg_monthly_gdd_base5": 39.1
+        }
+      }
     }
   },
-  "errors": [
-    {
-      "region_id": "guneydogu",
-      "error": "429 Client Error: Too Many Requests for url: https://archive-api.open-meteo.com/v1/archive?latitude=37.91&longitude=40.23&start_date=2006-01-01&end_date=2025-12-31&daily=temperature_2m_mean%2Cprecipitation_sum&models=era5_seamless&timezone=Europe%2FIstanbul"
-    }
-  ]
+  "errors": []
 }

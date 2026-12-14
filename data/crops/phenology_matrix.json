@@ -1600,6 +1600,132 @@
           }
         }
       }
+    },
+    {
+      "profile_id": "arpa_orta_kizilirmak",
+      "crop_id": "arpa",
+      "crop_name": "Kışlık Arpa",
+      "region_id": "ic_anadolu",
+      "sub_zone_id": "orta_kizilirmak_sakarya",
+      "months": {
+        "1": {"stage_code": "DORMANCY", "stage_name": "Kış Dinlenmesi", "category": "koruma_hasat", "sensitivity": "Kar örtüsüz şiddetli don (-15°C altı)", "operations": ["Kar örtüsü ve drenaj kontrolü"], "risk_weights": {"frost": 0.45, "drought": 0.25, "heat": 0.0, "precipitation": 0.2, "disease": 0.1}},
+        "2": {"stage_code": "LATE_DORMANCY", "stage_name": "Geç Kış Dinlenmesi", "category": "gubreleme_sulama", "sensitivity": "Don-çözülme döngüsü ve göllenme", "operations": ["Üst gübre planlaması"], "risk_weights": {"frost": 0.4, "drought": 0.25, "heat": 0.05, "precipitation": 0.2, "disease": 0.1}},
+        "3": {"stage_code": "TILLERING", "stage_name": "Kardeşlenme", "category": "gubreleme_sulama", "sensitivity": "Geç donlar ve erken kuraklık", "operations": ["Üst azot uygulaması", "Yabancı ot kontrolü"], "risk_weights": {"frost": 0.3, "drought": 0.3, "heat": 0.05, "precipitation": 0.15, "disease": 0.2}},
+        "4": {"stage_code": "STEM_ELONGATION", "stage_name": "Sapa Kalkma", "category": "gubreleme_sulama", "sensitivity": "İlkbahar kuraklığı ve pas hastalıkları", "operations": ["Hastalık gözlemi ve yaprak gübresi"], "risk_weights": {"frost": 0.2, "drought": 0.35, "heat": 0.1, "precipitation": 0.15, "disease": 0.2}},
+        "5": {"stage_code": "HEADING", "stage_name": "Başaklanma ve Çiçeklenme", "category": "koruma_hasat", "sensitivity": "Sıcak rüzgarlar ve su stresi", "operations": ["Süne ve pas mücadelesi"], "risk_weights": {"frost": 0.05, "drought": 0.4, "heat": 0.25, "precipitation": 0.15, "disease": 0.15}},
+        "6": {"stage_code": "GRAIN_FILLING", "stage_name": "Dane Dolumu ve Erken Hasat", "category": "koruma_hasat", "sensitivity": "Aşırı sıcak ve dolu riski", "operations": ["Biçerdöver hazırlığı ve erken hasat"], "risk_weights": {"frost": 0.0, "drought": 0.3, "heat": 0.35, "precipitation": 0.25, "disease": 0.1}},
+        "7": {"stage_code": "HARVEST", "stage_name": "Hasat ve Anız Yönetimi", "category": "koruma_hasat", "sensitivity": "Hasat dönemi yağış ve yangın riski", "operations": ["Hasat tamamlama ve anız koruma"], "risk_weights": {"frost": 0.0, "drought": 0.25, "heat": 0.35, "precipitation": 0.3, "disease": 0.1}},
+        "8": {"stage_code": "FALLOW_PREP", "stage_name": "Nadas ve Toprak Dinlendirme", "category": "toprak_hazirligi", "sensitivity": "Toprak nemi kaybı", "operations": ["Yüzeysel toprak işleme"], "risk_weights": {"frost": 0.0, "drought": 0.5, "heat": 0.35, "precipitation": 0.1, "disease": 0.05}},
+        "9": {"stage_code": "SEEDBED_PREP", "stage_name": "Tohum Yatağı Hazırlığı", "category": "toprak_hazirligi", "sensitivity": "Yetersiz sonbahar nemi", "operations": ["Toprak analizi ve tohum yatağı hazırlığı"], "risk_weights": {"frost": 0.05, "drought": 0.5, "heat": 0.2, "precipitation": 0.15, "disease": 0.1}},
+        "10": {"stage_code": "SOWING", "stage_name": "Güzlük Ekim", "category": "ekim_dikim", "sensitivity": "Çimlenme için toprak nemi yetersizliği", "operations": ["Taban gübresi ile güzlük ekim"], "risk_weights": {"frost": 0.15, "drought": 0.45, "heat": 0.1, "precipitation": 0.2, "disease": 0.1}},
+        "11": {"stage_code": "EMERGENCE", "stage_name": "Çıkış ve Köklenme", "category": "ekim_dikim", "sensitivity": "Erken sert donlar", "operations": ["Çıkış kontrolü ve tarla gözlemi"], "risk_weights": {"frost": 0.35, "drought": 0.3, "heat": 0.05, "precipitation": 0.2, "disease": 0.1}},
+        "12": {"stage_code": "HARDENING", "stage_name": "Kışa Giriş ve Soğuklama", "category": "koruma_hasat", "sensitivity": "Ani sıfır altı sıcaklık ve göllenme", "operations": ["Tahliye kanallarının kontrolü"], "risk_weights": {"frost": 0.45, "drought": 0.2, "heat": 0.0, "precipitation": 0.25, "disease": 0.1}}
+      }
+    },
+    {
+      "profile_id": "celtik_orta_karadeniz",
+      "crop_id": "celtik",
+      "crop_name": "Çeltik (Bafra–Çarşamba)",
+      "region_id": "karadeniz",
+      "sub_zone_id": "orta_karadeniz_ic",
+      "months": {
+        "1": {"stage_code": "WINTER_DRAINAGE", "stage_name": "Kış Drenaj ve Tava Bakımı", "category": "toprak_hazirligi", "sensitivity": "Aşırı kış yağışları ve taşkın", "operations": ["Drenaj kanalı temizliği"], "risk_weights": {"frost": 0.25, "drought": 0.05, "heat": 0.0, "precipitation": 0.55, "disease": 0.15}},
+        "2": {"stage_code": "SOIL_PLANNING", "stage_name": "Toprak ve Su Planlaması", "category": "toprak_hazirligi", "sensitivity": "Yüksek taban suyu ve geç soğuklar", "operations": ["Lazer tesviye ve sulama planı"], "risk_weights": {"frost": 0.25, "drought": 0.1, "heat": 0.0, "precipitation": 0.5, "disease": 0.15}},
+        "3": {"stage_code": "FIELD_PREP", "stage_name": "Tava Hazırlığı ve Sürüm", "category": "toprak_hazirligi", "sensitivity": "Aşırı yağışla tarlaya giriş gecikmesi", "operations": ["İlk sürüm ve set onarımı"], "risk_weights": {"frost": 0.2, "drought": 0.1, "heat": 0.05, "precipitation": 0.5, "disease": 0.15}},
+        "4": {"stage_code": "LEVELING", "stage_name": "Lazer Tesviye ve Tohum Hazırlığı", "category": "toprak_hazirligi", "sensitivity": "Düşük su sıcaklığı ve sağanak", "operations": ["Tohum ıslatma ve tava su dolumu"], "risk_weights": {"frost": 0.15, "drought": 0.2, "heat": 0.05, "precipitation": 0.4, "disease": 0.2}},
+        "5": {"stage_code": "SOWING", "stage_name": "Çeltik Ekimi ve Çıkış", "category": "ekim_dikim", "sensitivity": "Serin gece sıcaklıkları ve yabancı ot", "operations": ["Su içine ekim ve yabancı ot kontrolü"], "risk_weights": {"frost": 0.1, "drought": 0.25, "heat": 0.1, "precipitation": 0.3, "disease": 0.25}},
+        "6": {"stage_code": "TILLERING", "stage_name": "Kardeşlenme ve Su Yönetimi", "category": "gubreleme_sulama", "sensitivity": "Sulama kesintisi ve yanıklık hastalığı", "operations": ["Üst gübreleme ve su seviyesi ayarı"], "risk_weights": {"frost": 0.0, "drought": 0.35, "heat": 0.15, "precipitation": 0.2, "disease": 0.3}},
+        "7": {"stage_code": "PANICLE_INITIATION", "stage_name": "Salkım Oluşumu", "category": "gubreleme_sulama", "sensitivity": "Yüksek nemde çeltik yanıklığı (Pyricularia)", "operations": ["Hastalık takibi ve düzenli sulama"], "risk_weights": {"frost": 0.0, "drought": 0.3, "heat": 0.2, "precipitation": 0.15, "disease": 0.35}},
+        "8": {"stage_code": "FLOWERING_FILLING", "stage_name": "Çiçeklenme ve Dane Dolumu", "category": "koruma_hasat", "sensitivity": "Aşırı sıcak ve yüksek nem", "operations": ["Fungal koruma ve su derinliği kontrolü"], "risk_weights": {"frost": 0.0, "drought": 0.25, "heat": 0.25, "precipitation": 0.2, "disease": 0.3}},
+        "9": {"stage_code": "RIPENING_HARVEST", "stage_name": "Olgunlaşma ve Hasat Başlangıcı", "category": "koruma_hasat", "sensitivity": "Sağanak yağış ve yatma riski", "operations": ["Tava suyu tahliyesi ve hasat başlangıcı"], "risk_weights": {"frost": 0.0, "drought": 0.1, "heat": 0.15, "precipitation": 0.5, "disease": 0.25}},
+        "10": {"stage_code": "LATE_HARVEST", "stage_name": "Hasat Tamamlama ve Kurutma", "category": "koruma_hasat", "sensitivity": "Sonbahar yağışları ve kurutma nemi", "operations": ["Hasat tamamlama ve dane kurutma"], "risk_weights": {"frost": 0.05, "drought": 0.05, "heat": 0.05, "precipitation": 0.6, "disease": 0.25}},
+        "11": {"stage_code": "STUBBLE_MGMT", "stage_name": "Anız İşleme ve Kış Hazırlığı", "category": "toprak_hazirligi", "sensitivity": "Aşırı ıslak toprak ve taşkın", "operations": ["Anız parçalama ve drenaj açma"], "risk_weights": {"frost": 0.15, "drought": 0.05, "heat": 0.0, "precipitation": 0.6, "disease": 0.2}},
+        "12": {"stage_code": "WINTER_REST", "stage_name": "Kış Dinlenmesi ve Drenaj", "category": "koruma_hasat", "sensitivity": "Kış sağanakları ve yüzey suyu", "operations": ["Tahliye kanalları ve set kontrolü"], "risk_weights": {"frost": 0.25, "drought": 0.05, "heat": 0.0, "precipitation": 0.55, "disease": 0.15}}
+      }
+    },
+    {
+      "profile_id": "patates_ic_ege",
+      "crop_id": "patates",
+      "crop_name": "Patates (İç Ege)",
+      "region_id": "ege",
+      "sub_zone_id": "ic_ege_gecis",
+      "months": {
+        "1": {"stage_code": "STORAGE_WINTER", "stage_name": "Depo ve Tohumluk Koruması", "category": "koruma_hasat", "sensitivity": "Depo don riski ve nem dengesi", "operations": ["Tohumluk depo sıcaklık/nem kontrolü"], "risk_weights": {"frost": 0.45, "drought": 0.15, "heat": 0.0, "precipitation": 0.25, "disease": 0.15}},
+        "2": {"stage_code": "SEED_PREP", "stage_name": "Tohumluk Seçimi ve Tarla Planı", "category": "toprak_hazirligi", "sensitivity": "Sert donlar ve toprak tavı", "operations": ["Sertifikalı tohumluk temini"], "risk_weights": {"frost": 0.4, "drought": 0.15, "heat": 0.0, "precipitation": 0.3, "disease": 0.15}},
+        "3": {"stage_code": "SOIL_PREP", "stage_name": "Derin Sürüm ve Toprak Hazırlığı", "category": "toprak_hazirligi", "sensitivity": "Geç donlar ve aşırı ıslaklık", "operations": ["Toprak işleme ve taban gübreleme"], "risk_weights": {"frost": 0.35, "drought": 0.2, "heat": 0.05, "precipitation": 0.25, "disease": 0.15}},
+        "4": {"stage_code": "PLANTING", "stage_name": "Yumru Dikimi", "category": "ekim_dikim", "sensitivity": "İlkbahar geç donları ve soğuk toprak", "operations": ["Sırt hazırlığı ve patates dikimi"], "risk_weights": {"frost": 0.35, "drought": 0.2, "heat": 0.05, "precipitation": 0.25, "disease": 0.15}},
+        "5": {"stage_code": "EMERGENCE", "stage_name": "Çıkış ve Boğaz Doldurma", "category": "budama_bakim", "sensitivity": "Geç gece donları ve mildiyö başlangıcı", "operations": ["Çapa ve boğaz doldurma"], "risk_weights": {"frost": 0.25, "drought": 0.25, "heat": 0.1, "precipitation": 0.15, "disease": 0.25}},
+        "6": {"stage_code": "TUBER_INITIATION", "stage_name": "Yumru Bağlama", "category": "gubreleme_sulama", "sensitivity": "Su stresi ve patates böceği", "operations": ["Düzenli damla/yağmurlama sulama", "Mildiyö ve böcek kontrolü"], "risk_weights": {"frost": 0.0, "drought": 0.35, "heat": 0.2, "precipitation": 0.15, "disease": 0.3}},
+        "7": {"stage_code": "TUBER_BULKING", "stage_name": "Yumru İrileşme", "category": "gubreleme_sulama", "sensitivity": "Aşırı sıcaklık (32°C+) ve düzensiz sulama", "operations": ["Potasyum takviyesi ve sulama yönetimi"], "risk_weights": {"frost": 0.0, "drought": 0.35, "heat": 0.3, "precipitation": 0.1, "disease": 0.25}},
+        "8": {"stage_code": "MATURATION", "stage_name": "Olgunlaşma ve Kabuk Bağlama", "category": "koruma_hasat", "sensitivity": "Sıcaklık stresi ve yumru çürüklüğü", "operations": ["Sulamanın kademeli azaltılması"], "risk_weights": {"frost": 0.0, "drought": 0.3, "heat": 0.3, "precipitation": 0.15, "disease": 0.25}},
+        "9": {"stage_code": "HARVEST", "stage_name": "Ana Söküm ve Hasat", "category": "koruma_hasat", "sensitivity": "Erken yağış ve söküm yaralanması", "operations": ["Hasat ve havalandırmalı depolama"], "risk_weights": {"frost": 0.05, "drought": 0.15, "heat": 0.2, "precipitation": 0.4, "disease": 0.2}},
+        "10": {"stage_code": "LATE_HARVEST", "stage_name": "Geç Söküm ve Depolama", "category": "koruma_hasat", "sensitivity": "Erken sonbahar donları", "operations": ["Hasat tamamlama ve depo dezenfeksiyonu"], "risk_weights": {"frost": 0.25, "drought": 0.1, "heat": 0.05, "precipitation": 0.4, "disease": 0.2}},
+        "11": {"stage_code": "AUTUMN_TILLAGE", "stage_name": "Sonbahar Sürümü", "category": "toprak_hazirligi", "sensitivity": "Ani don ve aşırı yağış", "operations": ["Münavebe tarlası derin sürümü"], "risk_weights": {"frost": 0.3, "drought": 0.15, "heat": 0.0, "precipitation": 0.4, "disease": 0.15}},
+        "12": {"stage_code": "WINTER_STORAGE", "stage_name": "Kış Depo Koruması", "category": "koruma_hasat", "sensitivity": "Şiddetli don ve depo nemi", "operations": ["Depo izolasyon ve sıcaklık takibi"], "risk_weights": {"frost": 0.45, "drought": 0.15, "heat": 0.0, "precipitation": 0.25, "disease": 0.15}}
+      }
+    },
+    {
+      "profile_id": "seftali_guney_marmara",
+      "crop_id": "seftali",
+      "crop_name": "Şeftali & Meyve Kuşağı",
+      "region_id": "marmara",
+      "sub_zone_id": "guney_marmara",
+      "months": {
+        "1": {"stage_code": "DORMANCY", "stage_name": "Kış Dinlenmesi ve Soğuklama", "category": "budama_bakim", "sensitivity": "Yetersiz soğuklama veya şiddetli don", "operations": ["Kış budaması ve bordo bulamacı"], "risk_weights": {"frost": 0.4, "drought": 0.15, "heat": 0.0, "precipitation": 0.25, "disease": 0.2}},
+        "2": {"stage_code": "BUD_SWELL", "stage_name": "Tomurcuk Kabarması", "category": "budama_bakim", "sensitivity": "Yaprak kıvırcıklığı (Taphrina) ve don", "operations": ["Budama tamamlama ve koruyucu ilaçlama"], "risk_weights": {"frost": 0.4, "drought": 0.1, "heat": 0.05, "precipitation": 0.2, "disease": 0.25}},
+        "3": {"stage_code": "BLOOM", "stage_name": "Çiçeklenme", "category": "koruma_hasat", "sensitivity": "İlkbahar geç donları (-2°C altı) ve monilya", "operations": ["Don nöbeti ve monilya önlemi"], "risk_weights": {"frost": 0.5, "drought": 0.1, "heat": 0.05, "precipitation": 0.15, "disease": 0.2}},
+        "4": {"stage_code": "FRUIT_SET", "stage_name": "Meyve Tutumu", "category": "budama_bakim", "sensitivity": "Geç donlar ve sağanak yağış", "operations": ["Meyve seyreltme hazırlığı ve besleme"], "risk_weights": {"frost": 0.35, "drought": 0.15, "heat": 0.05, "precipitation": 0.2, "disease": 0.25}},
+        "5": {"stage_code": "THINNING", "stage_name": "Meyve Seyreltme ve Büyüme", "category": "gubreleme_sulama", "sensitivity": "Dolu riski ve yaprak biti/zararlılar", "operations": ["Meyve seyreltme ve damla sulama başlangıcı"], "risk_weights": {"frost": 0.05, "drought": 0.25, "heat": 0.15, "precipitation": 0.25, "disease": 0.3}},
+        "6": {"stage_code": "EARLY_HARVEST", "stage_name": "Erkenci Hasat ve İrileşme", "category": "koruma_hasat", "sensitivity": "Yüksek sıcaklık ve Akdeniz meyve sineği", "operations": ["Erkenci çeşit hasadı ve düzenli sulama"], "risk_weights": {"frost": 0.0, "drought": 0.3, "heat": 0.25, "precipitation": 0.15, "disease": 0.3}},
+        "7": {"stage_code": "PEAK_HARVEST", "stage_name": "Ana Hasat Dönemi", "category": "koruma_hasat", "sensitivity": "Sıcak dalgaları ve meyve yumuşaması", "operations": ["Kademeli hasat ve soğuk zincir"], "risk_weights": {"frost": 0.0, "drought": 0.3, "heat": 0.35, "precipitation": 0.1, "disease": 0.25}},
+        "8": {"stage_code": "LATE_HARVEST", "stage_name": "Geççi Çeşit Hasadı", "category": "koruma_hasat", "sensitivity": "Kuraklık stresi ve monilya", "operations": ["Geççi hasat ve hasat sonrası sulama"], "risk_weights": {"frost": 0.0, "drought": 0.35, "heat": 0.3, "precipitation": 0.1, "disease": 0.25}},
+        "9": {"stage_code": "POST_HARVEST", "stage_name": "Hasat Sonrası Besleme", "category": "gubreleme_sulama", "sensitivity": "Sonbahar kuraklığı ve göz oluşumu", "operations": ["Çinko/bor uygulaması ve bahçe temizliği"], "risk_weights": {"frost": 0.05, "drought": 0.35, "heat": 0.2, "precipitation": 0.2, "disease": 0.2}},
+        "10": {"stage_code": "SENESCENCE", "stage_name": "Yaprak Sararması", "category": "budama_bakim", "sensitivity": "Erken don ve aşırı yağış", "operations": ["Toprak analizi ve taban gübreleme"], "risk_weights": {"frost": 0.15, "drought": 0.2, "heat": 0.05, "precipitation": 0.35, "disease": 0.25}},
+        "11": {"stage_code": "LEAF_FALL", "stage_name": "Yaprak Dökümü ve Kış Bakımı", "category": "budama_bakim", "sensitivity": "Kış mantar enfeksiyonları", "operations": ["Yaprak dökümü sonrası bakırlı ilaçlama"], "risk_weights": {"frost": 0.25, "drought": 0.15, "heat": 0.0, "precipitation": 0.35, "disease": 0.25}},
+        "12": {"stage_code": "EARLY_DORMANCY", "stage_name": "Kış Dinlenmesine Giriş", "category": "koruma_hasat", "sensitivity": "Ani soğuma ve drenaj sorunu", "operations": ["Bahçe drenaj ve kış budama planı"], "risk_weights": {"frost": 0.4, "drought": 0.1, "heat": 0.0, "precipitation": 0.3, "disease": 0.2}}
+      }
+    },
+    {
+      "profile_id": "yazlik_bugday_erzurum_kars",
+      "crop_id": "yazlik_bugday",
+      "crop_name": "Yazlık Buğday / Arpa",
+      "region_id": "dogu_anadolu",
+      "sub_zone_id": "erzurum_kars_platosu",
+      "months": {
+        "1": {"stage_code": "DEEP_WINTER", "stage_name": "Derin Kış ve Kar Örtüsü", "category": "koruma_hasat", "sensitivity": "Aşırı soğuklar (-20°C altı)", "operations": ["Tohumluk ve makine bakımı"], "risk_weights": {"frost": 0.6, "drought": 0.1, "heat": 0.0, "precipitation": 0.25, "disease": 0.05}},
+        "2": {"stage_code": "SNOW_PACK", "stage_name": "Kar Birikimi Dönemi", "category": "koruma_hasat", "sensitivity": "Şiddetli don ve tipi", "operations": ["Girdi ve sertifikalı tohum tedariki"], "risk_weights": {"frost": 0.6, "drought": 0.1, "heat": 0.0, "precipitation": 0.25, "disease": 0.05}},
+        "3": {"stage_code": "THAW_PREP", "stage_name": "Erime Öncesi Hazırlık", "category": "toprak_hazirligi", "sensitivity": "Ani kar erimesi ve don", "operations": ["Toprak tavı takibi ve drenaj kontrolü"], "risk_weights": {"frost": 0.5, "drought": 0.1, "heat": 0.0, "precipitation": 0.35, "disease": 0.05}},
+        "4": {"stage_code": "SEEDBED_PREP", "stage_name": "Tarla Hazırlığı ve İlk Ekim", "category": "toprak_hazirligi", "sensitivity": "Geç donlar ve çamur/aşırı nem", "operations": ["Toprak işleme ve erken ekim başlangıcı"], "risk_weights": {"frost": 0.4, "drought": 0.15, "heat": 0.0, "precipitation": 0.35, "disease": 0.1}},
+        "5": {"stage_code": "SOWING_EMERGENCE", "stage_name": "Ana Ekim ve Çıkış", "category": "ekim_dikim", "sensitivity": "Gece donları ve yağış düzensizliği", "operations": ["Yazlık hububat ekimi ve taban gübresi"], "risk_weights": {"frost": 0.3, "drought": 0.25, "heat": 0.05, "precipitation": 0.25, "disease": 0.15}},
+        "6": {"stage_code": "TILLERING", "stage_name": "Kardeşlenme ve Sapa Kalkma", "category": "gubreleme_sulama", "sensitivity": "İlkbahar sonu kuraklığı ve dolu", "operations": ["Üst gübreleme ve yabancı ot mücadelesi"], "risk_weights": {"frost": 0.1, "drought": 0.35, "heat": 0.1, "precipitation": 0.25, "disease": 0.2}},
+        "7": {"stage_code": "HEADING_FILLING", "stage_name": "Başaklanma ve Dane Dolumu", "category": "koruma_hasat", "sensitivity": "Yaz kuraklığı, sıcak rüzgar ve pas", "operations": ["Hastalık/zararlı kontrolü"], "risk_weights": {"frost": 0.0, "drought": 0.4, "heat": 0.25, "precipitation": 0.15, "disease": 0.2}},
+        "8": {"stage_code": "HARVEST", "stage_name": "Hasat Dönemi", "category": "koruma_hasat", "sensitivity": "Ani yaz sağanakları ve dolu", "operations": ["Biçerdöver hasadı ve depolama"], "risk_weights": {"frost": 0.0, "drought": 0.25, "heat": 0.25, "precipitation": 0.4, "disease": 0.1}},
+        "9": {"stage_code": "LATE_HARVEST_TILLAGE", "stage_name": "Hasat Tamamlama ve Güz Sürümü", "category": "toprak_hazirligi", "sensitivity": "Erken sonbahar donları", "operations": ["Güz sürümü ve anız değerlendirme"], "risk_weights": {"frost": 0.25, "drought": 0.25, "heat": 0.1, "precipitation": 0.3, "disease": 0.1}},
+        "10": {"stage_code": "AUTUMN_PREP", "stage_name": "Kışlık Hazırlık ve Depo Koruma", "category": "toprak_hazirligi", "sensitivity": "Erken kar ve don", "operations": ["Toprak hazırlığı tamamlama"], "risk_weights": {"frost": 0.4, "drought": 0.15, "heat": 0.0, "precipitation": 0.35, "disease": 0.1}},
+        "11": {"stage_code": "EARLY_WINTER", "stage_name": "Kışa Giriş", "category": "koruma_hasat", "sensitivity": "Sert don ve kar yağışı", "operations": ["Tahıl ambarı ve yem stoku kontrolü"], "risk_weights": {"frost": 0.55, "drought": 0.1, "heat": 0.0, "precipitation": 0.3, "disease": 0.05}},
+        "12": {"stage_code": "WINTER_DORMANCY", "stage_name": "Kış Dinlenmesi", "category": "koruma_hasat", "sensitivity": "Aşırı don ve kar fırtınası", "operations": ["Kış koruma ve gelecek sezon planlaması"], "risk_weights": {"frost": 0.6, "drought": 0.1, "heat": 0.0, "precipitation": 0.25, "disease": 0.05}}
+      }
+    },
+    {
+      "profile_id": "kirmizi_mercimek_dicle",
+      "crop_id": "kirmizi_mercimek",
+      "crop_name": "Kırmızı Mercimek",
+      "region_id": "guneydogu",
+      "sub_zone_id": "dicle_diyarbakir",
+      "months": {
+        "1": {"stage_code": "WINTER_GROWTH", "stage_name": "Kışlık Yavaş Gelişme", "category": "koruma_hasat", "sensitivity": "Şiddetli don ve tarla göllenmesi", "operations": ["Drenaj ve çıkış kontrolü"], "risk_weights": {"frost": 0.4, "drought": 0.2, "heat": 0.0, "precipitation": 0.3, "disease": 0.1}},
+        "2": {"stage_code": "VEGETATIVE", "stage_name": "Vejetatif Gelişme", "category": "gubreleme_sulama", "sensitivity": "Geç don ve aşırı yağışa bağlı kök çürüklüğü", "operations": ["Yabancı ot kontrolü"], "risk_weights": {"frost": 0.3, "drought": 0.25, "heat": 0.05, "precipitation": 0.2, "disease": 0.2}},
+        "3": {"stage_code": "BRANCHING", "stage_name": "Dallanma ve Tomurcuklanma", "category": "budama_bakim", "sensitivity": "İlkbahar kuraklığı ve antraknoz", "operations": ["Yabancı ot ve hastalık takibi"], "risk_weights": {"frost": 0.15, "drought": 0.35, "heat": 0.1, "precipitation": 0.2, "disease": 0.2}},
+        "4": {"stage_code": "FLOWERING_POD", "stage_name": "Çiçeklenme ve Bakla Tutumu", "category": "koruma_hasat", "sensitivity": "Sıcak/kuru rüzgarlar ve kuraklık", "operations": ["Yaprak biti ve hastalık kontrolü"], "risk_weights": {"frost": 0.05, "drought": 0.45, "heat": 0.25, "precipitation": 0.1, "disease": 0.15}},
+        "5": {"stage_code": "MATURATION_HARVEST", "stage_name": "Olgunlaşma ve Hasat", "category": "koruma_hasat", "sensitivity": "Aşırı sıcakla bakla çatlaması ve dolu", "operations": ["Erken sabah saatlerinde hasat"], "risk_weights": {"frost": 0.0, "drought": 0.3, "heat": 0.4, "precipitation": 0.2, "disease": 0.1}},
+        "6": {"stage_code": "POST_HARVEST", "stage_name": "Hasat Tamamlama ve Depolama", "category": "koruma_hasat", "sensitivity": "Depo zararlıları (tohum böceği) ve aşırı sıcak", "operations": ["Temizleme, fümigasyon ve depolama"], "risk_weights": {"frost": 0.0, "drought": 0.35, "heat": 0.4, "precipitation": 0.1, "disease": 0.15}},
+        "7": {"stage_code": "SUMMER_REST", "stage_name": "Yaz Dinlenmesi (Münavebe)", "category": "toprak_hazirligi", "sensitivity": "Toprak nemi kaybı ve aşırı sıcak", "operations": ["Anız koruma ve münavebe planlaması"], "risk_weights": {"frost": 0.0, "drought": 0.5, "heat": 0.4, "precipitation": 0.05, "disease": 0.05}},
+        "8": {"stage_code": "SUMMER_TILLAGE", "stage_name": "Güz Öncesi Toprak Hazırlığı", "category": "toprak_hazirligi", "sensitivity": "Yüksek buharlaşma ve kuraklık", "operations": ["Yüzeysel sürüm hazırlığı"], "risk_weights": {"frost": 0.0, "drought": 0.5, "heat": 0.4, "precipitation": 0.05, "disease": 0.05}},
+        "9": {"stage_code": "SEEDBED_PREP", "stage_name": "Tohum Yatağı Hazırlığı", "category": "toprak_hazirligi", "sensitivity": "Sonbahar yağış gecikmesi", "operations": ["Toprak işleme ve sertifikalı tohum hazırlığı"], "risk_weights": {"frost": 0.0, "drought": 0.55, "heat": 0.25, "precipitation": 0.15, "disease": 0.05}},
+        "10": {"stage_code": "SOWING", "stage_name": "Güzlük Ekim Başlangıcı", "category": "ekim_dikim", "sensitivity": "Çimlenme nemi eksikliği", "operations": ["Taban gübresi ile güzlük ekim"], "risk_weights": {"frost": 0.05, "drought": 0.5, "heat": 0.15, "precipitation": 0.2, "disease": 0.1}},
+        "11": {"stage_code": "EMERGENCE", "stage_name": "Ekim Tamamlama ve Çıkış", "category": "ekim_dikim", "sensitivity": "Düzensiz yağış ve erken don", "operations": ["Çıkış kontrolü"], "risk_weights": {"frost": 0.2, "drought": 0.4, "heat": 0.05, "precipitation": 0.25, "disease": 0.1}},
+        "12": {"stage_code": "ESTABLISHMENT", "stage_name": "Köklenme ve Kışa Giriş", "category": "koruma_hasat", "sensitivity": "Ani don ve yüzey suyu", "operations": ["Tarla drenaj ve nem birikimi takibi"], "risk_weights": {"frost": 0.35, "drought": 0.25, "heat": 0.0, "precipitation": 0.3, "disease": 0.1}}
+      }
     }
   ]
 }

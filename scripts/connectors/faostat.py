@@ -1,4 +1,7 @@
+import csv
+import io
 import json
+import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 import requests
@@ -6,7 +9,7 @@ import requests
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 OUT_PATH = BASE_DIR / "data" / "external" / "faostat" / "latest.json"
 
-FAOSTAT_QCL_URL = "https://faostatservices.fao.org/api/v1/en/data/QCL"
+FAOSTAT_BULK_ASIA_URL = "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_Asia.zip"
 
 CROP_ITEMS = {
     "15": {"crop_id": "bugday", "crop_name": "Buğday"},
@@ -21,6 +24,7 @@ CROP_ITEMS = {
 
 ELEMENT_MAP = {
     "5312": "area_harvested_ha",
+    "5412": "yield_kg_per_ha",
     "5419": "yield_hg_per_ha",
     "5510": "production_tonnes",
 }
@@ -28,20 +32,56 @@ ELEMENT_MAP = {
 
 def fetch_faostat_turkey(years: list[int]) -> list[dict]:
     resp = requests.get(
-        FAOSTAT_QCL_URL,
-        params={
-            "area": "223",
-            "item": ",".join(CROP_ITEMS.keys()),
-            "element": ",".join(ELEMENT_MAP.keys()),
-            "year": ",".join(str(y) for y in years),
-            "output_type": "objects",
-        },
-        timeout=35,
+        FAOSTAT_BULK_ASIA_URL,
+        timeout=60,
         headers={"User-Agent": "AgriknowBot/1.0"},
     )
     resp.raise_for_status()
-    body = resp.json()
-    return body.get("data", []) if isinstance(body, dict) else []
+
+    year_strs = {str(y) for y in years}
+    rows: list[dict] = []
+
+    with zipfile.ZipFile(io.BytesIO(resp.content)) as zf:
+        csv_names = [n for n in zf.namelist() if n.lower().endswith(".csv") and "flags" not in n.lower() and "areacodes" not in n.lower() and "itemcodes" not in n.lower()]
+        if not csv_names:
+            return rows
+        target_csv = max(csv_names, key=lambda n: zf.getinfo(n).file_size)
+        with zf.open(target_csv) as raw_f:
+            reader = csv.DictReader(io.TextIOWrapper(raw_f, encoding="utf-8-sig", errors="replace"))
+            fieldnames = reader.fieldnames or []
+            is_wide = any(fn.startswith("Y") and fn[1:].isdigit() for fn in fieldnames)
+
+            for rec in reader:
+                area_code = str(rec.get("Area Code", "")).strip()
+                if area_code != "223":
+                    continue
+                item_code = str(rec.get("Item Code", "")).strip()
+                elem_code = str(rec.get("Element Code", "")).strip()
+                if item_code not in CROP_ITEMS or elem_code not in ELEMENT_MAP:
+                    continue
+
+                if is_wide:
+                    for y_str in year_strs:
+                        val = rec.get(f"Y{y_str}")
+                        if val is not None and str(val).strip() != "":
+                            rows.append({
+                                "Item Code": item_code,
+                                "Element Code": elem_code,
+                                "Year": y_str,
+                                "Value": val,
+                            })
+                else:
+                    y_str = str(rec.get("Year", "")).strip()
+                    val = rec.get("Value")
+                    if y_str in year_strs and val is not None and str(val).strip() != "":
+                        rows.append({
+                            "Item Code": item_code,
+                            "Element Code": elem_code,
+                            "Year": y_str,
+                            "Value": val,
+                        })
+
+    return rows
 
 
 def run() -> dict:
@@ -80,8 +120,18 @@ def run() -> dict:
                 continue
 
             crops_summary[crop_id]["years"][year][metric_key] = round(num_val, 2)
-            if metric_key == "yield_hg_per_ha":
+            if metric_key == "yield_kg_per_ha":
+                crops_summary[crop_id]["years"][year]["yield_kg_per_da"] = round(num_val / 10.0, 1)
+            elif metric_key == "yield_hg_per_ha":
                 crops_summary[crop_id]["years"][year]["yield_kg_per_da"] = round(num_val / 100.0, 1)
+
+        for crop_entry in crops_summary.values():
+            for y_metrics in crop_entry["years"].values():
+                if "yield_kg_per_da" not in y_metrics:
+                    area = y_metrics.get("area_harvested_ha")
+                    prod = y_metrics.get("production_tonnes")
+                    if area and prod and area > 0:
+                        y_metrics["yield_kg_per_da"] = round((prod * 1000.0) / (area * 10.0), 1)
 
         status = "live_faostat" if crops_summary else "empty_response"
     except Exception as exc:

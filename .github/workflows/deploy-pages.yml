@@ -36,6 +36,7 @@ jobs:
           [ -d data/norms ] && cp -r data/norms web/data/norms || true
           [ -d data/news ] && cp -r data/news web/data/news || true
           [ -d data/api ] && cp -r data/api web/data/api || true
+          [ -d data/graph ] && cp -r data/graph web/data/graph || true
           [ -d data/metadata ] && cp -r data/metadata web/data/metadata || true
           ls -la web web/data
 

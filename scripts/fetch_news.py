@@ -4,6 +4,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
+from typing import Optional
 import xml.etree.ElementTree as ET
 import requests
 
@@ -13,12 +14,12 @@ NEWS_DIR = BASE_DIR / "data" / "news"
 RSS_SOURCES = [
     {
         "source_name": "Tarım ve Orman Bakanlığı Duyurular",
-        "url": "https://www.tarimorman.gov.tr/Rss/Duyurular",
+        "url": "https://news.google.com/rss/search?q=site:tarimorman.gov.tr&hl=tr&gl=TR&ceid=TR:tr",
         "default_category": "koruma_hasat",
     },
     {
         "source_name": "Tarım ve Orman Bakanlığı Haberler",
-        "url": "https://www.tarimorman.gov.tr/Rss/Haberler",
+        "url": "https://news.google.com/rss/search?q=%22Tar%C4%B1m+ve+Orman+Bakanl%C4%B1%C4%9F%C4%B1%22+destek+OR+duyuru&hl=tr&gl=TR&ceid=TR:tr",
         "default_category": "gubreleme_sulama",
     },
     {
@@ -43,7 +44,7 @@ RSS_SOURCES = [
     },
     {
         "source_name": "FAO Newsroom",
-        "url": "https://www.fao.org/feeds/cmd/detail/en/news/rss.xml",
+        "url": "https://news.google.com/rss/search?q=site:fao.org+agriculture+OR+food&hl=en&gl=US&ceid=US:en",
         "default_category": "koruma_hasat",
     },
     {
@@ -89,8 +90,27 @@ def extract_clean_title_and_source(raw_title: str, fallback_source: str) -> tupl
 
 
 def detect_regions(text_lower: str) -> list[str]:
-    matched = [reg_id for reg_id, kws in REGION_KEYWORDS.items() if any(kw in text_lower for kw in kws)]
+    matched = [
+        reg_id
+        for reg_id, kws in REGION_KEYWORDS.items()
+        if any(re.search(rf"(?<!\w){re.escape(kw)}(?!\w)", text_lower) for kw in kws)
+    ]
     return matched or ["all"]
+
+
+def parse_pub_datetime(pub_raw: str) -> Optional[datetime]:
+    if not pub_raw:
+        return None
+    try:
+        dt = parsedate_to_datetime(pub_raw)
+        return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+    except Exception:
+        pass
+    try:
+        dt = datetime.fromisoformat(pub_raw.replace("Z", "+00:00"))
+        return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+    except Exception:
+        return None
 
 
 def detect_category(text_lower: str, fallback: str) -> str:
@@ -100,9 +120,16 @@ def detect_category(text_lower: str, fallback: str) -> str:
     return fallback
 
 
+def sanitize_xml(xml_text: str) -> str:
+    cleaned = xml_text.lstrip("\ufeff \t\r\n")
+    cleaned = re.sub(r'"(xmlns:[a-zA-Z0-9_-]+=)', r'" \1', cleaned)
+    cleaned = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)", "&amp;", cleaned)
+    return cleaned
+
+
 def parse_rss_items(xml_text: str, source_meta: dict) -> list[dict]:
     items = []
-    root = ET.fromstring(xml_text)
+    root = ET.fromstring(sanitize_xml(xml_text))
     raw_entries = root.findall(".//item") or root.findall(".//{http://www.w3.org/2005/Atom}entry")
 
     for entry in raw_entries[:15]:
@@ -156,9 +183,19 @@ def main() -> None:
         try:
             resp = requests.get(src["url"], timeout=20, headers={"User-Agent": "AgriknowBot/1.0"})
             resp.raise_for_status()
-            all_items.extend(parse_rss_items(resp.text, src))
+            feed_items = parse_rss_items(resp.text, src)
+            feed_items.sort(
+                key=lambda x: parse_pub_datetime(x.get("published_at", "")) or datetime.min.replace(tzinfo=timezone.utc),
+                reverse=True,
+            )
+            all_items.extend(feed_items[:8])
         except Exception as exc:
             errors.append({"source": src["source_name"], "error": str(exc)})
+
+    all_items.sort(
+        key=lambda x: parse_pub_datetime(x.get("published_at", "")) or datetime.min.replace(tzinfo=timezone.utc),
+        reverse=True,
+    )
 
     seen_titles = set()
     unique_items = []
@@ -174,16 +211,9 @@ def main() -> None:
     for item in unique_items[:35]:
         src_name = item.get("source", "Diğer")
         by_source[src_name] = by_source.get(src_name, 0) + 1
-        pub_raw = item.get("published_at", "")
-        if pub_raw:
-            try:
-                dt = parsedate_to_datetime(pub_raw)
-                if dt.tzinfo is None:
-                    dt = dt.replace(tzinfo=timezone.utc)
-                if dt >= seven_days_ago:
-                    last_7d_count += 1
-            except Exception:
-                pass
+        dt = parse_pub_datetime(item.get("published_at", ""))
+        if dt and dt >= seven_days_ago:
+            last_7d_count += 1
 
     payload = {
         "updated_at_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),

@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-10T19:15:49Z",
+  "generated_at_utc": "2026-12-14T13:52:16Z",
   "active_month": 12,
   "stats": {
-    "node_count": 47,
-    "edge_count": 45
+    "node_count": 65,
+    "edge_count": 69
   },
   "nodes": [
     {
@@ -301,11 +301,6 @@
       "sensitivity": "Kış soğukları ve fırtına"
     },
     {
-      "id": "risk:precipitation",
-      "type": "RiskFactor",
-      "label": "Aşırı Yağış / Drenaj"
-    },
-    {
       "id": "op:findik_karadeniz:m12:1",
       "type": "FieldOperation",
       "label": "Budama planlaması ve bahçe koruma",
@@ -350,6 +345,11 @@
       "sensitivity": "Su birikimi ve drenaj tıkanıklığı"
     },
     {
+      "id": "risk:precipitation",
+      "type": "RiskFactor",
+      "label": "Aşırı Yağış / Drenaj"
+    },
+    {
       "id": "op:aycicegi_marmara:m12:1",
       "type": "FieldOperation",
       "label": "Tarla drenaj kanalları kontrolü",
@@ -391,6 +391,120 @@
       "id": "op:antep_fistigi_guneydogu:m12:1",
       "type": "FieldOperation",
       "label": "Nem birikimi takibi ve budama takvimi hazırlığı",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:arpa",
+      "type": "Crop",
+      "label": "Kışlık Arpa"
+    },
+    {
+      "id": "stage:arpa:HARDENING",
+      "type": "PhenologicalStage",
+      "label": "Kışa Giriş ve Soğuklama",
+      "crop_id": "arpa",
+      "month": 12,
+      "sensitivity": "Ani sıfır altı sıcaklık ve göllenme"
+    },
+    {
+      "id": "op:arpa_orta_kizilirmak:m12:1",
+      "type": "FieldOperation",
+      "label": "Tahliye kanallarının kontrolü",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:celtik",
+      "type": "Crop",
+      "label": "Çeltik (Bafra–Çarşamba)"
+    },
+    {
+      "id": "stage:celtik:WINTER_REST",
+      "type": "PhenologicalStage",
+      "label": "Kış Dinlenmesi ve Drenaj",
+      "crop_id": "celtik",
+      "month": 12,
+      "sensitivity": "Kış sağanakları ve yüzey suyu"
+    },
+    {
+      "id": "op:celtik_orta_karadeniz:m12:1",
+      "type": "FieldOperation",
+      "label": "Tahliye kanalları ve set kontrolü",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:patates",
+      "type": "Crop",
+      "label": "Patates (İç Ege)"
+    },
+    {
+      "id": "stage:patates:WINTER_STORAGE",
+      "type": "PhenologicalStage",
+      "label": "Kış Depo Koruması",
+      "crop_id": "patates",
+      "month": 12,
+      "sensitivity": "Şiddetli don ve depo nemi"
+    },
+    {
+      "id": "op:patates_ic_ege:m12:1",
+      "type": "FieldOperation",
+      "label": "Depo izolasyon ve sıcaklık takibi",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:seftali",
+      "type": "Crop",
+      "label": "Şeftali & Meyve Kuşağı"
+    },
+    {
+      "id": "stage:seftali:EARLY_DORMANCY",
+      "type": "PhenologicalStage",
+      "label": "Kış Dinlenmesine Giriş",
+      "crop_id": "seftali",
+      "month": 12,
+      "sensitivity": "Ani soğuma ve drenaj sorunu"
+    },
+    {
+      "id": "op:seftali_guney_marmara:m12:1",
+      "type": "FieldOperation",
+      "label": "Bahçe drenaj ve kış budama planı",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:yazlik_bugday",
+      "type": "Crop",
+      "label": "Yazlık Buğday / Arpa"
+    },
+    {
+      "id": "stage:yazlik_bugday:WINTER_DORMANCY",
+      "type": "PhenologicalStage",
+      "label": "Kış Dinlenmesi",
+      "crop_id": "yazlik_bugday",
+      "month": 12,
+      "sensitivity": "Aşırı don ve kar fırtınası"
+    },
+    {
+      "id": "op:yazlik_bugday_erzurum_kars:m12:1",
+      "type": "FieldOperation",
+      "label": "Kış koruma ve gelecek sezon planlaması",
+      "category": "koruma_hasat"
+    },
+    {
+      "id": "crop:kirmizi_mercimek",
+      "type": "Crop",
+      "label": "Kırmızı Mercimek"
+    },
+    {
+      "id": "stage:kirmizi_mercimek:ESTABLISHMENT",
+      "type": "PhenologicalStage",
+      "label": "Köklenme ve Kışa Giriş",
+      "crop_id": "kirmizi_mercimek",
+      "month": 12,
+      "sensitivity": "Ani don ve yüzey suyu"
+    },
+    {
+      "id": "op:kirmizi_mercimek_dicle:m12:1",
+      "type": "FieldOperation",
+      "label": "Tarla drenaj ve nem birikimi takibi",
       "category": "koruma_hasat"
     }
   ],
@@ -481,7 +595,7 @@
       "source": "stage:bugday:HARDENING",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 48,
+      "score": 54,
       "level": "Orta"
     },
     {
@@ -510,8 +624,8 @@
       "source": "stage:narenciye:WINTER_HARVEST",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 28,
-      "level": "Düşük"
+      "score": 32,
+      "level": "Orta"
     },
     {
       "source": "stage:narenciye:WINTER_HARVEST",
@@ -537,10 +651,10 @@
     },
     {
       "source": "stage:findik:EARLY_DORMANCY",
-      "target": "risk:precipitation",
+      "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 61,
-      "level": "Yüksek"
+      "score": 35,
+      "level": "Orta"
     },
     {
       "source": "stage:findik:EARLY_DORMANCY",
@@ -563,7 +677,7 @@
       "source": "stage:zeytin:LATE_HARVEST_REST",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 33,
+      "score": 34,
       "level": "Orta"
     },
     {
@@ -590,10 +704,10 @@
     },
     {
       "source": "stage:aycicegi:WINTER_CONSERVATION",
-      "target": "risk:frost",
+      "target": "risk:precipitation",
       "relation": "EXPOSED_TO_RISK",
-      "score": 36,
-      "level": "Orta"
+      "score": 67,
+      "level": "Yüksek"
     },
     {
       "source": "stage:aycicegi:WINTER_CONSERVATION",
@@ -616,7 +730,7 @@
       "source": "stage:kayisi:DORMANCY",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 77,
+      "score": 80,
       "level": "Kritik"
     },
     {
@@ -640,12 +754,156 @@
       "source": "stage:antep_fistigi:EARLY_DORMANCY",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 51,
+      "score": 40,
       "level": "Orta"
     },
     {
       "source": "stage:antep_fistigi:EARLY_DORMANCY",
       "target": "op:antep_fistigi_guneydogu:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:orta_kizilirmak_sakarya",
+      "target": "crop:arpa",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:arpa",
+      "target": "stage:arpa:HARDENING",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "ic_anadolu"
+    },
+    {
+      "source": "stage:arpa:HARDENING",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 54,
+      "level": "Orta"
+    },
+    {
+      "source": "stage:arpa:HARDENING",
+      "target": "op:arpa_orta_kizilirmak:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:orta_karadeniz_ic",
+      "target": "crop:celtik",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:celtik",
+      "target": "stage:celtik:WINTER_REST",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "karadeniz"
+    },
+    {
+      "source": "stage:celtik:WINTER_REST",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 30,
+      "level": "Orta"
+    },
+    {
+      "source": "stage:celtik:WINTER_REST",
+      "target": "op:celtik_orta_karadeniz:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:ic_ege_gecis",
+      "target": "crop:patates",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:patates",
+      "target": "stage:patates:WINTER_STORAGE",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "ege"
+    },
+    {
+      "source": "stage:patates:WINTER_STORAGE",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 44,
+      "level": "Orta"
+    },
+    {
+      "source": "stage:patates:WINTER_STORAGE",
+      "target": "op:patates_ic_ege:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:guney_marmara",
+      "target": "crop:seftali",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:seftali",
+      "target": "stage:seftali:EARLY_DORMANCY",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "marmara"
+    },
+    {
+      "source": "stage:seftali:EARLY_DORMANCY",
+      "target": "risk:precipitation",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 66,
+      "level": "Yüksek"
+    },
+    {
+      "source": "stage:seftali:EARLY_DORMANCY",
+      "target": "op:seftali_guney_marmara:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:erzurum_kars_platosu",
+      "target": "crop:yazlik_bugday",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:yazlik_bugday",
+      "target": "stage:yazlik_bugday:WINTER_DORMANCY",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "dogu_anadolu"
+    },
+    {
+      "source": "stage:yazlik_bugday:WINTER_DORMANCY",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 86,
+      "level": "Kritik"
+    },
+    {
+      "source": "stage:yazlik_bugday:WINTER_DORMANCY",
+      "target": "op:yazlik_bugday_erzurum_kars:m12:1",
+      "relation": "REQUIRES_OPERATION"
+    },
+    {
+      "source": "zone:dicle_diyarbakir",
+      "target": "crop:kirmizi_mercimek",
+      "relation": "CULTIVATES"
+    },
+    {
+      "source": "crop:kirmizi_mercimek",
+      "target": "stage:kirmizi_mercimek:ESTABLISHMENT",
+      "relation": "IN_STAGE",
+      "month": 12,
+      "region_id": "guneydogu"
+    },
+    {
+      "source": "stage:kirmizi_mercimek:ESTABLISHMENT",
+      "target": "risk:frost",
+      "relation": "EXPOSED_TO_RISK",
+      "score": 43,
+      "level": "Orta"
+    },
+    {
+      "source": "stage:kirmizi_mercimek:ESTABLISHMENT",
+      "target": "op:kirmizi_mercimek_dicle:m12:1",
       "relation": "REQUIRES_OPERATION"
     }
   ]
