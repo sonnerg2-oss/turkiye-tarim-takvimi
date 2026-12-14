@@ -2,7 +2,7 @@
   "api_version": "v1",
   "schema": "agriknow.score.v1",
   "period_label": "2026-W51",
-  "generated_at_utc": "2026-12-14T13:52:16Z",
+  "generated_at_utc": "2026-12-14T18:19:45Z",
   "methodology": {
     "scale": "0-100 (100 = en ideal tarımsal koşul)",
     "weights": {

@@ -1,8 +1,9 @@
 {
-  "updated_at_utc": "2026-12-14T13:56:12Z",
+  "updated_at_utc": "2026-12-14T18:19:38Z",
   "count": 35,
   "last_7d_count": 18,
   "by_source": {
+    "TBMM": 1,
     "Hürriyet": 1,
     "Muğla Gazetesi": 1,
     "Denizli Yeni Olay Haber": 1,
@@ -11,17 +12,28 @@
     "kayserihaber.com": 1,
     "Sabah": 1,
     "Yeni Şafak": 1,
-    "Gazetecin": 1,
     "Food and Agriculture Organization": 5,
-    "TarımTürk — Hayvancılık": 7,
+    "TarımTürk — Hayvancılık": 5,
     "Analiz Gazetesi": 1,
+    "Tarım Orman Bakanlığı": 1,
     "Tarım Dünyası": 2,
-    "Gazete Vatan": 1,
+    "Gazete Vatan": 2,
+    "Haber Dairesi": 1,
     "A Haber": 1,
-    "Gıda Bülteni": 1,
-    "Haberton": 1
+    "Çukurova Metropol": 1
   },
   "items": [
+    {
+      "title": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İLE TARIM VE ORMAN BAKANLIKLARININ 2027 YILI BÜTÇELERİ TBMM GENEL KURULUNDA",
+      "summary": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İLE TARIM VE ORMAN BAKANLIKLARININ 2027 YILI BÜTÇELERİ TBMM GENEL KURULUNDA TBMM",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSF9WMDhCZVlMVmRhOE94VXZkMGdiZU5HMGttSDJNOUFfYUtYc0xtanQyWFJBTGJfU0pocDlNTjItQl91WWRzUkFzZjFhX0Fndk54UUJMaEZyb2VHem52T3lxRnVDdlA3R0RwS25QSVdTS1NCR1B3bTV2LTBFZDM5cnUxUjdhdFU?oc=5",
+      "published_at": "Mon, 14 Dec 2026 16:11:21 GMT",
+      "source": "TBMM",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
     {
       "title": "Tarım ve Orman Bakanlığı 128 personel alımı 2026 || Başvuru şartları neler, kimler başvurabilir, son tarih ne zaman? İşte branş dağılımı!",
       "summary": "Tarım ve Orman Bakanlığı 128 personel alımı 2026 || Başvuru şartları neler, kimler başvurabilir, son tarih ne zaman? İşte branş dağılımı! Hürriyet",
@@ -105,17 +117,6 @@
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQXzNXcjhGVGxPLVB4dlJvcTJiU0NUcHlKZVlxX0kycTdWSDVwQThyVWU1Q1NkeVpEZHNzZDZRQXhDQklONzkzMW5FVU1iSHJ5ci15NlpSaXVaTlVKdFVqamUxRDRFWTlHcXhQeklRcU8tQmNJSHFpbUo4QTFpRjAxbXplYzlMWEFnOU5CWWlxTjJsUkk1RVV0YkIzNFVRTElwajI2SGlNU1NuREFlbGxKSWNNd2dHZU40SGlDYURyTUNNOTFXRnNLSGFNNTZVUExxdW5XV0hleG5HNEdmNEV4WWlxVGZ3UGpIZnBlWjVXSk1YdlU?oc=5",
       "published_at": "Sun, 13 Dec 2026 05:47:00 GMT",
       "source": "Yeni Şafak",
-      "regions": [
-        "all"
-      ],
-      "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Tarım ve Orman Bakanlığı 922 milyon lirayı hesaplara aktarıyor",
-      "summary": "Tarım ve Orman Bakanlığı 922 milyon lirayı hesaplara aktarıyor Gazetecin",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNi1EUk85elhrcE9zbjhEUGRxQ3czR2VwWl9mYzl6cUpqUW9TQkhubEl1Vld4STY3UmNZYnhYOF81cHBGdTFuTTNzYk9JTl9hYnJiaHRQRVNUMnJXTHR3UkpCVDRjV2RsaHpEMHZ5LWtibmpndG16Sm1XRFlCdEhMZDV4SVZxZFB3dWVvVjN2eWhCbGFaYVZuX0s4bnZzak4zMXJzcw?oc=5",
-      "published_at": "Sat, 12 Dec 2026 13:32:00 GMT",
-      "source": "Gazetecin",
       "regions": [
         "all"
       ],
@@ -243,9 +244,31 @@
       "category": "koruma_hasat"
     },
     {
+      "title": "TKDR_TR_2023.pdf",
+      "summary": "TKDR_TR_2023.pdf Tarım Orman Bakanlığı",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmFjdnM1SlpHb1lneUo0M0FiZ2JSc2hJLVhfMGtGenhkRFBWX2hzNG56ZTVpaWV3YnhvS2ZiNG9paDkxWlhyQnc0UWUyLWx2N19iSDBxWTgxanc2Qk9WbHEtekM0TmJsakpIb0toTGcxaTVhS1dsT2FUQkw4SjlqWldtMHF5cldZYUxvbVJhNHRRWWs?oc=5",
+      "published_at": "Fri, 04 Dec 2026 12:39:15 GMT",
+      "source": "Tarım Orman Bakanlığı",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
       "title": "World Soil Day: Planning Meeting for World Soil Week and Day Ceremonies",
       "summary": "World Soil Day: Planning Meeting for World Soil Week and Day Ceremonies Food and Agriculture Organization",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTkIwVGlkUWRIUEllNHlnX1pPak1FYTBHSkJlSTJPNFRsMTV1UmptX0ZWZDVkdzY0OGxITGVWNUcyRU9rTWNZRFVMSXdqSzBITGxVY1FOMjNzRndVZzhGdWt5VXNLdWVkTDRmRkdSNFNQbVlmTDlBaUN0OGVsT3RyLW5pcHBfY1Vzd0NGNl9HLTlMc3RRT2xXdi1abUNOaEN5emZOaWF1a0VqS2VaMlc2a0RKbzl5aVQyNm96bXpROE9ZaU1ad2I1eS1rUGFaM3poeGZkODdiSEZoS1R3RkxUbnUxRFlUUDRQQmd6TDZQYkNTdmtselhnOUpSQk0?oc=5",
+      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "Food and Agriculture Organization",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "World Soil Day: Soil Importance and Its Vital Role in Life",
+      "summary": "World Soil Day: Soil Importance and Its Vital Role in Life Food and Agriculture Organization",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbThOLW5ZX1RGOVhCSk0zaWE0dHVKSnFSU3kzTmtZdXNSeUtSckpUd1NkUnRBc2c2Vk1wOTlRLUdwMVpxT1JhZXZGZ25kZ0ZkcHNPZTItZVdVVXVmNGk2d2I5eTZGVWtobEg3S0lRMWRMQ2w5T2NUdjdPX3puX045dGJDRE1fMHhQelFCSEN3aHRkMUVGcVl0NkNxeEkxYVVfMEZ3Mld5WDROeS1ELXFQd2toeFBJX1M5VFcxemVrSnVHMkRHS0ZPUlktSnJ4dEhtNFhQNkpMREhJT2JHZGVwN19DaVdZYnZONVdR?oc=5",
       "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
       "source": "Food and Agriculture Organization",
       "regions": [
@@ -320,11 +343,33 @@
       "category": "koruma_hasat"
     },
     {
+      "title": "Konya’da ceviz bahçelerinde çifte sevinç! Hasat ve destek aynı anda geldi",
+      "summary": "Konya’da ceviz bahçelerinde çifte sevinç! Hasat ve destek aynı anda geldi Haber Dairesi",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3ZUNGkybGROaURPZnV0eXhlSFNqSWhFTnVMOFdwQXBwbTV5U0tXQkZBNUtBVndPR3lXQTItMVg2TUVNZFExTmZ2YnZER2NPNW16Vmxnc1MzN0R3QTJkNVN2clMzbEJWLXJpSThMOHRZZVN1NWpseTRHUm8xdEtCWGU0SlhVclNvdHY4ZjZocnREcjdmZzVhd2JGdU9OY2pOWlk4cGh3OG84dTR2UXRB?oc=5",
+      "published_at": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "source": "Haber Dairesi",
+      "regions": [
+        "ic_anadolu"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
       "title": "Türkiye'nin tarım merkezinde hasat devam ediyor! Tarlalarda ve bahçelerde bereket var",
       "summary": "Türkiye'nin tarım merkezinde hasat devam ediyor! Tarlalarda ve bahçelerde bereket var A Haber",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOC1KcUNDVm5CUHlVazNpdmJodnV4U0lxbEhJekxGWHNfamNPOXh3RHc0QXY1aDhnaHYyLU01ZzJEc0tQMWlkbG5kQ3VmZUtzSmxuWkhCY0h0YUZ1cVdyb184cWFJR0JJSXE0TGdaYW5wQjhWWlFHa242N2R3b21RVnF4M1pDaWJNME1nbFoxcXRxYXI4YVdQeGJRaHFiemRXVGo4bmwyeVRzY2Vkby1WWm54Z2ZtZ0ZsYWVTNDR5TExRVGpDSm9DakdLWFk?oc=5",
       "published_at": "Thu, 22 Oct 2026 07:00:00 GMT",
       "source": "A Haber",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "Türkiye'nin önemli tarım merkezlerinden Muş Ovası'nda hasat başladı: Şehrin ekonomisine 165 milyon liralık katkı bekleniyor",
+      "summary": "Türkiye'nin önemli tarım merkezlerinden Muş Ovası'nda hasat başladı: Şehrin ekonomisine 165 milyon liralık katkı bekleniyor Gazete Vatan",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNmF1UHZUM19HdkpEUFJaUTlObUUwb3BJVE92WTJNaVZnLVAtOUZfX05aOWc2WHdKaW1oSWgxaWhZYUFGbkgwS3Q5LVI4eDREWTZOM09pYUFEekxxVW1qWDlLRUdSR2lyTFYxd0xLNHFjX2lkUjB3NG1wQlBTbzNpSHg3ZWttc3ljdjlKWjhpbFRtMjJSVlM4V0VETzBLb3N3WWVMMXdBQTMzTkVrUzN6eHhLMGZXdmpEZ1JxcUdQUnE3TWowS2pwUHNXLXZXbGhfeUtpMU9PUTc4cW5ZenZuRGRXSS1DcFRybnl2eXJ5YlhIc1hXRnc?oc=5",
+      "published_at": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "source": "Gazete Vatan",
       "regions": [
         "all"
       ],
@@ -342,66 +387,22 @@
       "category": "budama_bakim"
     },
     {
+      "title": "Ayhan Barut’tan İktidara Sert Çağrı: Çiftçinin Borcu 1,5 Trilyon Lirayı Aştı!",
+      "summary": "Ayhan Barut’tan İktidara Sert Çağrı: Çiftçinin Borcu 1,5 Trilyon Lirayı Aştı! Çukurova Metropol",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlZOYWNXTzJpQUU4cERpWGFDMXQxdDJUR3ZvdFB4YTBQYnZPb21wU0ZER3dhSjlHbWZhemttVVpENU9HZUFiOXRmdHQ2YWN6VEVSQ1dSUDdPVVczQnd5eWpRQkpFcXdpZHdoN1ROMjlyblgwVEJkM0xsUjFKUmlqeUpZZUNyeUotZlVXbGxIblRKeXpTTk1hX3BEcG5yUHhKYzdTUl9zMXQ0STZ4UFE?oc=5",
+      "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "source": "Çukurova Metropol",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
       "title": "Zeytinde hasat sancılı başladı",
       "summary": "Zeytinde hasat sancılı başladı Tarım Dünyası",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TENJRmdyZTVvdjlOVXdtOE1uREwwemJ0SXY0VUpBVlBSVzFaWHNnd0NlTFQ0V3dFZ3JZTmNPSzdtZThFX3Q3R1RKcGFsMUN3bXl3NWEtZnM5SnR1c1FVUk1HR3ZLVXRiTVdaeQ?oc=5",
       "published_at": "Tue, 13 Oct 2026 07:00:00 GMT",
       "source": "Tarım Dünyası",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "Çiğ süt üretim maliyetinde artış devam ediyor",
-      "summary": "TÜSEDAD, Eylül ayına ilişkin 1 litre sıcak çiğ süt üretim maliyetini 29,34 TL olarak açıkladı.",
-      "link": "https://www.tarimturk.com.tr/haber-cig-sut-uretim-maliyetinde-artis-devam-ediyor-5830.html",
-      "published_at": "Thu, 08 Oct 2026 06:49:13 +0000",
-      "source": "TarımTürk — Hayvancılık",
-      "regions": [
-        "all"
-      ],
-      "category": "budama_bakim"
-    },
-    {
-      "title": "Job Description - Call for Expression of Interest – Internship Programme for Africa (RAF) (2601980)",
-      "summary": "Job Description - Call for Expression of Interest – Internship Programme for Africa (RAF) (2601980) Food and Agriculture Organization",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0s4RFB1MGV3UkpMYmJUU2FKS3pBSTZpdEdrNlZsTW8wOW9GejRGQ0p6SXB5dlozSV9EZl9TVXEtVUtudlh0cEprZksyTmxEOFZmaWY0eUlJZmNPYUxBRGRMRl9UWHFSa1RtVHEwY0N1VmFDeTQ5MUpnb1FNNV9sbEVxaUJlbThK?oc=5",
-      "published_at": "Fri, 25 Sep 2026 21:54:29 GMT",
-      "source": "Food and Agriculture Organization",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "Geçen yıl don vurmuştu; bu yıl rekolte yüz güldürüyor.. 1 yılda yüzde 54 artış!",
-      "summary": "Geçen yıl don vurmuştu; bu yıl rekolte yüz güldürüyor.. 1 yılda yüzde 54 artış! Gıda Bülteni",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzY3VG13VEZrY2NKYVJWazNKRHcxclFiMEZNWFZLdDJMd3ZrNnVhMVprMEt0VVE5MGNyOXpWX0R1RmtZWXVsTFlkcDZPWFgtbmNFUlZfTXlsZkVOQVRmX2VCNmlERDZnWGQ1QmJMODlvLXZfWnl0SnpNOWhGWFR5elZ1QXpZbDlsVVFVbEhUWWp0eUJpSXdubUhtUTVhR1ZPaE5oNWQ3aGVaR1QyblZqbTVrbks?oc=5",
-      "published_at": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "source": "Gıda Bülteni",
-      "regions": [
-        "all"
-      ],
-      "category": "budama_bakim"
-    },
-    {
-      "title": "İçme süt ve canlı hayvan nakil yönetmeliğinde değişiklik",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, sadece tam yağlı ve yağlı içme sütlerinde \"doğal\" ifadesinin kullanılabileceğini belirterek, \"Doğal ifadesinin kullanılacağı içme sütleri katkı maddesi, çeşni maddesi, aroma verici ve benzeri hiçbir ilave bileşen içermeyecek, laktozsuz ya da...",
-      "link": "https://www.tarimturk.com.tr/haber-icme-sut-ve-canli-hayvan-nakil-yonetmeliginde-degisiklik-5820.html",
-      "published_at": "Fri, 18 Sep 2026 07:29:38 +0000",
-      "source": "TarımTürk — Hayvancılık",
-      "regions": [
-        "all"
-      ],
-      "category": "ekim_dikim"
-    },
-    {
-      "title": "Eylül, hasat mevsimi: Türkiye’nin tarımsal üretim takvimi",
-      "summary": "Eylül, hasat mevsimi: Türkiye’nin tarımsal üretim takvimi Haberton",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3M0a1o3STcxR1Z0cGw1VWN6MDRxU0hhVlFUQlA5emZUeHFFckJ4Z0VGdlhEU2J0V0NwRXBhdWYyTHdiN3M2SHRTMXcteDMxUHNFZzg3bTJGQVd2SFlocnd6UWJ6MFowdjBnRzhubVpsVnB0WlJHcGtxX2lteXNnY3VB?oc=5",
-      "published_at": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "source": "Haberton",
       "regions": [
         "all"
       ],

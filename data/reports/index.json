@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-14T13:52:16Z",
+  "updated_at_utc": "2026-12-14T18:19:45Z",
   "weekly": [
     {
       "report_id": "weekly-2026-W51",
       "period_label": "2026-W51",
       "month": 12,
-      "generated_at_utc": "2026-12-14T13:51:53Z",
+      "generated_at_utc": "2026-12-14T18:19:38Z",
       "path": "data/reports/weekly/2026-W51.json"
     },
     {

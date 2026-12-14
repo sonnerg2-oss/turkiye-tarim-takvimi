@@ -1,6 +1,6 @@
 {
   "schema": "agriknow.sources.v1",
-  "updated_at_utc": "2026-12-14T13:52:03Z",
+  "updated_at_utc": "2026-12-14T18:19:29Z",
   "active_connectors": [
     {
       "id": "open_meteo_forecast",
@@ -16,7 +16,7 @@
       "name": "NASA POWER Agroclimatology API",
       "auth_required": false,
       "status": "active",
-      "last_sync_utc": "2026-12-14T13:52:03Z",
+      "last_sync_utc": "2026-12-14T18:19:29Z",
       "cadence": "weekly",
       "usage": "Güneş radyasyonu, yüzey toprak ıslaklığı, bağıl nem ve düzeltilmiş yağış",
       "output": "data/external/nasa_power/latest.json"
@@ -36,7 +36,7 @@
       "name": "FAOSTAT (QCL — Türkiye Bitkisel Üretim)",
       "auth_required": false,
       "status": "active",
-      "last_sync_utc": "2026-12-14T13:52:14Z",
+      "last_sync_utc": "2026-12-14T18:19:36Z",
       "cadence": "monthly",
       "usage": "Türkiye ürün bazlı ekim alanı, verim (kg/da) ve üretim referansları",
       "output": "data/external/faostat/latest.json"
