@@ -1,71 +1,183 @@
 {
-  "updated_at_utc": "2026-12-14T18:19:38Z",
+  "updated_at_utc": "2026-12-21T09:58:15Z",
   "count": 35,
-  "last_7d_count": 18,
+  "last_7d_count": 14,
   "by_source": {
-    "TBMM": 1,
-    "Hürriyet": 1,
-    "Muğla Gazetesi": 1,
-    "Denizli Yeni Olay Haber": 1,
+    "Silivri Hürhaber": 1,
+    "Tarım ve Orman Bakanlığı Duyurular": 1,
+    "Takvim": 1,
+    "Akşam Haberleri": 1,
+    "TRT Haber": 1,
+    "Yeni Yaşam Gazetesi": 1,
     "NASA Earth Observatory": 8,
-    "Haberci TV": 1,
-    "kayserihaber.com": 1,
     "Sabah": 1,
     "Yeni Şafak": 1,
-    "Food and Agriculture Organization": 5,
+    "İstanbul Ticaret Gazetesi": 1,
+    "Afyon Habertürk": 1,
     "TarımTürk — Hayvancılık": 5,
+    "Mersin Portal": 1,
     "Analiz Gazetesi": 1,
-    "Tarım Orman Bakanlığı": 1,
-    "Tarım Dünyası": 2,
+    "Food and Agriculture Organization": 4,
+    "BURSA BÜYÜKŞEHİR BELEDİYESİ": 1,
+    "Tarım Dünyası": 1,
     "Gazete Vatan": 2,
     "Haber Dairesi": 1,
-    "A Haber": 1,
-    "Çukurova Metropol": 1
+    "A Haber": 1
   },
   "items": [
     {
-      "title": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İLE TARIM VE ORMAN BAKANLIKLARININ 2027 YILI BÜTÇELERİ TBMM GENEL KURULUNDA",
-      "summary": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ İLE TARIM VE ORMAN BAKANLIKLARININ 2027 YILI BÜTÇELERİ TBMM GENEL KURULUNDA TBMM",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSF9WMDhCZVlMVmRhOE94VXZkMGdiZU5HMGttSDJNOUFfYUtYc0xtanQyWFJBTGJfU0pocDlNTjItQl91WWRzUkFzZjFhX0Fndk54UUJMaEZyb2VHem52T3lxRnVDdlA3R0RwS25QSVdTS1NCR1B3bTV2LTBFZDM5cnUxUjdhdFU?oc=5",
-      "published_at": "Mon, 14 Dec 2026 16:11:21 GMT",
-      "source": "TBMM",
+      "title": "Çiftçilere 3 Milyar 93 Milyon TL’lik destek ödemesi",
+      "summary": "Çiftçilere 3 Milyar 93 Milyon TL’lik destek ödemesi Silivri Hürhaber",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWVHR2dmdlVKcWJYLTJLSmpBa1prX3RBTy02SlRxaWhST0FKdzhyN3pzQzNnbVpsQnlDSGpRTFFzUFdTVTNsZkpTQWVUT1FMN2NPZjkzR2taYXhMWFBMUkljcHluTUw2SUxleFpRNXdvZzAyQ0hjeUpRVjRnbzlMTFRYaXdEa0NxaXFuQWFnc2FIOFdwQnZXaVRCUQ?oc=5",
+      "published_at": "Mon, 21 Dec 2026 08:43:37 GMT",
+      "source": "Silivri Hürhaber",
       "regions": [
         "all"
       ],
       "category": "gubreleme_sulama"
     },
     {
-      "title": "Tarım ve Orman Bakanlığı 128 personel alımı 2026 || Başvuru şartları neler, kimler başvurabilir, son tarih ne zaman? İşte branş dağılımı!",
-      "summary": "Tarım ve Orman Bakanlığı 128 personel alımı 2026 || Başvuru şartları neler, kimler başvurabilir, son tarih ne zaman? İşte branş dağılımı! Hürriyet",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSFlvdWRXRkZUdjI0Q0Y2M3VBMzZXcUQxQjBabmxjLTlDSU1Jbm4zZlZTVzNHNkFyQ3ZGLXpwd0ROc1pGSlVLemlzYWQ5ZE1QVlUtVGl0T3JmYzhuNTNIcXotR3lVVkt5LWtBTWh5X0JwbnhDbTl2ekp1Tk9CQkxuQkxBX19SdTk0cTBVbVpCT0lJa0xfQ25LWllVY2R0TWVhLWJ0U2t6T3AxRXBFOUlOdkY1Q0tjTUxwVE1QbXlweGY3eU5EU2dCeVUwVFFPeWlzQ2J4WDF4SmNGX0NmWW5MZVE0c2hkZF9JLUhtZVFQSGZiaDVPdlk5aVpnRFYtV1FmaklndWdwZ05sX3ZJ?oc=5",
-      "published_at": "Mon, 14 Dec 2026 09:52:03 GMT",
-      "source": "Hürriyet",
+      "title": "- Tarım Orman Bakanlığı",
+      "summary": "Tarım Orman Bakanlığı",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmVzLTNzOXQtd3RLVnZvdmlrU3hGZXpuaGg5cGVVUlVhV3hmSWpIWGJuc0s3aTBkVmp3N1JkWUZHTVpubGo2ZlVhdWhlb3c0bV9MVVdacVJPalVmRGVUcjc4ckpBOGwydk1hTEFFNGtNY1FoRUliMExXdjNaa1VlMjRBb0dLUUxrYmJXaWJlVUt3Zkt0blpmN0xKMFU1MFhN?oc=5",
+      "published_at": "Sun, 20 Dec 2026 21:21:47 GMT",
+      "source": "Tarım ve Orman Bakanlığı Duyurular",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "Kırsal kalkınmaya 52 milyon avroluk destek! Bakan Yumaklı duyurdu: Yüzde 70’e varan hibe",
+      "summary": "Kırsal kalkınmaya 52 milyon avroluk destek! Bakan Yumaklı duyurdu: Yüzde 70’e varan hibe Takvim",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQUNGc1ZuVGljOTdfUFNSQzczQjNuMU9YWWc0QWY0di01eUoyT1dGWkVBdjNSUFdQSC1jSzhBR2pEZTdSV2Z2RmYwVURZT1ZCYXg5dUZXSThoT2pPN0VBQVhNTWxvRWZ0cjV4Y3J3RnE0dDFPRjBzcEpyby1sOTVHM3BBVEdhRFBlTUZtLUhZNHdoZ3d3c0g4SUFwSXZ3RHVrTnZRdldoTzJlNXhFbEFOZ0FDS0s5WW1UNnc1dTdvWnM?oc=5",
+      "published_at": "Sat, 19 Dec 2026 13:07:58 GMT",
+      "source": "Takvim",
       "regions": [
         "all"
       ],
       "category": "gubreleme_sulama"
     },
     {
-      "title": "Tarım ve Orman Bakanlığı 128 Personel Alacak: Muğla da Kontenjanlar Arasında",
-      "summary": "Tarım ve Orman Bakanlığı 128 Personel Alacak: Muğla da Kontenjanlar Arasında Muğla Gazetesi",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2RHa3VYN3d3YjdUdUJWeUktRGgxSnF5SXJPWExhcFVKNVI4bThrcDRCbGFqUEpXLVFhaXRGUUxUdDlWZWp4SlpoMFdJaTBLem9Ram5aUmRpVV9TMWF0bDVhR0FNNHdmWXN1c0p4ejl5dlBEYTM5NmFfUVZTN0EtOVlTZEJHQnJBSWt0bGtOZnlNWUlBbnppQXVFUUlPWW1ac2dITzBIenp4WUE2cFA4d0NtWFFyVGduUzl4Q2p1UlQ?oc=5",
-      "published_at": "Mon, 14 Dec 2026 07:22:19 GMT",
-      "source": "Muğla Gazetesi",
+      "title": "19 Aralık 2026 kamu personel alımları: Tarım Bakanlığı, TPAO ve KPSS son gün",
+      "summary": "19 Aralık 2026 kamu personel alımları: Tarım Bakanlığı, TPAO ve KPSS son gün Akşam Haberleri",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDNSZ2VDM2hGWkxiem1TeF9Qb21ZazBPSlRGMEhXNGcwY1dlR1hIOGE4VGh3aktGdVJsSlN1MmFacnNwY1JyOWxNb3R1UVpGbWtpWENNSUtEQ3VNX2p1WDlIUEVPOTA3UFhybXJ4MkFMSi0ybTROOWJkSHE0ZHZXSWt2UVBoTlN6TnJOSllrZS1EWGdRNlpsb0t0eDRPM3kxMlI2dzBXWTJBemUxb1hSN2xDRThqakpHM29aYkJjQ3LSAcYBQVVfeXFMUGFWbnNjelVtOFBuX1Rla1J4dWJJNUhhNU45TXRaci14eWxyR21nU00yS1RqZ3BNSlFwTjNHUDIxdFdWN1Y2a1ZSYUpieXdfNjgwNHhQQW9waE5xOEt1bktPNXJYOFpIYWhWcVdvdG1oYzRxY09wSUZnUDZwU1JTVXoydzJQQnM0czJqckRFaU1DdG51Q09tMXo2MVc2THVja3laT0NaczdOZktPbzZjbElUM0E5bnkxbk9ZUjhoMU03eXZnUTV3?oc=5",
+      "published_at": "Sat, 19 Dec 2026 10:26:28 GMT",
+      "source": "Akşam Haberleri",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
+      "title": "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek",
+      "summary": "IPARD III ile kırsal kalkınmaya 52 milyon liralık destek TRT Haber",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGZ4cW5sZThGRVRCaXg3UzNrSUI5X1R4YUlWYWFkX3dEZVVNS0JQTFdKWVZtTmtkYW51anBPZ3RQTzVkZk5yLWtvT2pYQzBMXzNQQzd0Nzk0N3E3MFRHcXZlMzhRZWdKcjF1dDRJa2t3a2dmMTFVdndHWmtndVlaTFA1ZklaQTJYZk5tcXRxSWM4YXhaQ3NmMkc5WXRIMjFBY2cyVVZOak1Ed3c?oc=5",
+      "published_at": "Sat, 19 Dec 2026 08:10:00 GMT",
+      "source": "TRT Haber",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
+      "title": "Tarım düzenimiz köpük buğday",
+      "summary": "Tarım düzenimiz köpük buğday Yeni Yaşam Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RQ3A4WHlDOVJJUGI2Y2FqbTFSMU5mQTFCekdWUXlNRFdYNU9kZHEtbWdQTERHd25oczctT0x2dWdENEFSc1VoeVZKZXJxcTRlcjU5OWltRUhXM2Y5clNUaDkwaXpoQU92R2RHa2xVNlNEV2RKcmc?oc=5",
+      "published_at": "Fri, 18 Dec 2026 20:12:55 GMT",
+      "source": "Yeni Yaşam Gazetesi",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
+      "title": "A Gold View of the Blue Planet",
+      "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet. The post A Gold View of the Blue Planet appeared first on NASA Science .",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "published_at": "Fri, 18 Dec 2026 05:01:00 +0000",
+      "source": "NASA Earth Observatory",
+      "regions": [
+        "all"
+      ],
+      "category": "toprak_hazirligi"
+    },
+    {
+      "title": "Tarım ve Orman Bakanlığı 128 sözleşmeli personel alacak! Başvuru şartları ve kadro dağılımı",
+      "summary": "Tarım ve Orman Bakanlığı 128 sözleşmeli personel alacak! Başvuru şartları ve kadro dağılımı Sabah",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc1QwbF9mZXNpbGNDaTZRVW43dDJMQVZhZmEta0VXYXZfbzVVVTFNOWFMazVOM3lHb0hDa2JzdENyaWNLYlRSX0VYeUNqMXNQUElWSUplYjJiOXdmeXpfdUNNYWNkM19mbkZqU2ttRlZrT0FKZTRHZzQ3T1R5ZXg3R2o1enpKUEZjc1B0YnhjZ2IxSEtvVzFlRDVxYVpqRTJ1NUtRZkktUjU0VFlqWnFvUWktLVk1cC05ZWFiSUwzVURxaGotQnd4VjR4ZnVtMHJCT0NBSGxGcw?oc=5",
+      "published_at": "Fri, 18 Dec 2026 04:17:00 GMT",
+      "source": "Sabah",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
+      "title": "Tarım ve Orman Bakanlığı personel alımı başvuru ekranı: Tarım ve Orman Bakanlığı sözleşmeli personel alımı başladı mı, başvurular başladı mı, şartlar neler?",
+      "summary": "Tarım ve Orman Bakanlığı personel alımı başvuru ekranı: Tarım ve Orman Bakanlığı sözleşmeli personel alımı başladı mı, başvurular başladı mı, şartlar neler? Yeni Şafak",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPSUE4cUlCMmVzMVFxYmJ5aUhMNWhjMkxZZGNlWHpJM1EzaHpHbFRJU3doLWY2TXd3U0JpS0duaTNjSEZBUlVENTdnN3M3NDMzeEJ3SzFKMk1pblNwMVJ4ZVZ0Q21vV05Ub2oxbFdlTnNQTk13QjFJWGY0dEV1SW1vY3hVSi1jdDZtQTJIN0pVeklETVd4bUo0bWx5ZlcxV19BbktWcXdCSWxkRzA3REcxWFlFZ3I0b3Fod2hfamY0M2taV1NCVEJ5emFKVVE2VkNKc3RaWXlzeFk4V3VkblNCbnlNbTMxeGpDNlh5Z0xXYXBjMmFCLTlzYUlJdUZqZ3VETzdacmh0enQ5LUNPUTJmUm8xT3FmQnM?oc=5",
+      "published_at": "Fri, 18 Dec 2026 01:45:08 GMT",
+      "source": "Yeni Şafak",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
+      "title": "TARIM VE ORMAN BAKANLIĞI PERSONEL ALIMI 2026: Başvuru için son 4 gün! Tarım ve Orman Bakanlığı personel alımı başvuru nasıl yapılır? İşte 58 ilde kadro dağılımı ve başvuru şartları",
+      "summary": "TARIM VE ORMAN BAKANLIĞI PERSONEL ALIMI 2026: Başvuru için son 4 gün! Tarım ve Orman Bakanlığı personel alımı başvuru nasıl yapılır? İşte 58 ilde kadro dağılımı ve başvuru şartları İstanbul Ticaret Gazetesi",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOYmJIY3cxN1JFeWpmRlZPMEZYdzhQcXhwd01XaTdsMzE2UVF2Z240a1BoWFhkZ0FxcXJuMlpaRGpOZG1MMGdjSkg3SWVBWjVNRy1iTVVodGZiWDBBOU9GOE5ZTjdKNkpOckhJY3F5WFpDQWdpakR2Nlh0NzdyMXVHLU1tN3hiNXk4YzNlYk5EWE8wWFVvTGt5eHVuZFpVQlgzWWdNQXFyNlAtYVJVcmg0QnlFa25yblBueW13Yl9kM0pJSGJOQTQzUVB6QS1VQjA3RWRzSkVPZTM1Z2pDTUVwald6M0xzdktzeFBkSlVMU1E5Y012b2hWZnhQV1hsUEg5LV9ZaW1pWXhrZkUxejhQQ0l1ZWpyTU9hSHJHZGhyRXg5YmZIVHpwLTNIOVB0Vkh6OFJKVGd5eG0?oc=5",
+      "published_at": "Thu, 17 Dec 2026 06:58:37 GMT",
+      "source": "İstanbul Ticaret Gazetesi",
+      "regions": [
+        "all"
+      ],
+      "category": "gubreleme_sulama"
+    },
+    {
+      "title": "Tarım ve Orman Bakanlığı personel alımı: Başvuru şartları ve süreç nasıl işliyor?",
+      "summary": "Tarım ve Orman Bakanlığı personel alımı: Başvuru şartları ve süreç nasıl işliyor? Afyon Habertürk",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2lmV0RVbDZtdnMwZUtVQUhHc0tVeG5MVXE2aWtDMzEyV2hhRUQyYnNGX2NGODJkSGhrSEdtRGhHT2JEaVBUbDMzQWZWc2NSWWJ1VUZUd0NsMGRVdlZiU3dyS25YRmVuRTVTZmk3TVRGRjJ1d3FOUzlpX1dGaXVnUjBuTFJhZ2hOMUF6U1RKeE1MR25WYXVpbWtUR1hBaXZ4aWk3aDRTd0dLR2ZLdm96MGpNb0JZanfSAbwBQVVfeXFMTTFsdHY2cGd3d1JMblhUWHlBZ3g1dDljNGY2NEF1dFhnbXE1TTI5bTdYaURxNGJZaElfQVk2TVBVY01qbDFkNUE5U0xSbnBiLV9YSGs3NTB3bmVQajNkVHE4MzdfSDFKUnAwQUlPWFpiLWxUbTJ5WHN6YzZEdU5naE5vek5rUW82YnNjYThuekV6THJVUW53RUdsb2FGTlAyUEtiRzJfclczR0ZQOTJGeGR2YkIySEw3UHRwanY?oc=5",
+      "published_at": "Thu, 17 Dec 2026 05:20:57 GMT",
+      "source": "Afyon Habertürk",
       "regions": [
         "ege"
       ],
       "category": "gubreleme_sulama"
     },
     {
-      "title": "TARIM VE ORMAN BAKANLIĞINDA 24 UZMAN YARDIMCISI İÇİN BAŞVURULAR BAŞLIYOR",
-      "summary": "TARIM VE ORMAN BAKANLIĞINDA 24 UZMAN YARDIMCISI İÇİN BAŞVURULAR BAŞLIYOR Denizli Yeni Olay Haber",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVUdMeDZUdlc5dHNMQm9VN1FXMlBfdUppMXQ5QkV3YnhOQlVzVlpybmNVOFVISlpQbktKckVOR1pjLXVJOHZwNmljaE42bDItSTJNRV9ZYkxOY2dpbF9DZXJtcGZJOF81djQyT2dUQ1RHUE4tTmdsOEFrRjJiZzBkY1pOZUVERU10eWtsbU44cU5sMWpUa2E0WnhoQWJ3Z245NUtXX1BycDQtdG1rVkpNVnc1OWI?oc=5",
-      "published_at": "Mon, 14 Dec 2026 06:22:51 GMT",
-      "source": "Denizli Yeni Olay Haber",
+      "title": "Terra’s Parting Shot",
+      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere. The post Terra’s Parting Shot appeared first on NASA Science .",
+      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "published_at": "Thu, 17 Dec 2026 05:00:00 +0000",
+      "source": "NASA Earth Observatory",
       "regions": [
-        "ege"
+        "all"
       ],
-      "category": "gubreleme_sulama"
+      "category": "toprak_hazirligi"
+    },
+    {
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India. The post Aqua Satellite Eyes Punjab Fires appeared first on NASA Science .",
+      "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "published_at": "Wed, 16 Dec 2026 05:01:00 +0000",
+      "source": "NASA Earth Observatory",
+      "regions": [
+        "all"
+      ],
+      "category": "toprak_hazirligi"
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds. The post Many Shades of Lake Magadi appeared first on NASA Science .",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "published_at": "Tue, 15 Dec 2026 05:01:00 +0000",
+      "source": "NASA Earth Observatory",
+      "regions": [
+        "all"
+      ],
+      "category": "toprak_hazirligi"
     },
     {
       "title": "Record Heat in California’s Coastal Waters",
@@ -77,61 +189,6 @@
         "all"
       ],
       "category": "toprak_hazirligi"
-    },
-    {
-      "title": "Tarım ve Orman Bakanlığı 128 personel alımı: Başvurular ne zaman?",
-      "summary": "Tarım ve Orman Bakanlığı 128 personel alımı: Başvurular ne zaman? Haberci TV",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdm81eXE2MkxSdjQzREdlckZFTnpISEZlSnBORFpFbURMT2c5SGtQRVFOdjY2WFRBbzhZLVR2RG1QOFkyYWV0UGlUN0xaY0wtaE5JRDlfbXVpQVZTTmJGMU9zcWplREd6QWJobDlqSmRoT2c1cGdoNWRnYmNaSWdETl94NF92TWJob2JUNU8wbjFiMUZDS0h3?oc=5",
-      "published_at": "Sun, 13 Dec 2026 14:29:00 GMT",
-      "source": "Haberci TV",
-      "regions": [
-        "all"
-      ],
-      "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Tarım ve Orman Bakanlığı 128 sözleşmeli personel alımı başvuruları ne zaman? KPSS şartı nedir?",
-      "summary": "Tarım ve Orman Bakanlığı 128 sözleşmeli personel alımı başvuruları ne zaman? KPSS şartı nedir? kayserihaber.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdm9nRWNsQ0ZBaXlzUmM5bzNBR3Y2RTMyczZTeTBpRnBIekdoTnhuMjFxTXNWYTB1eWZ6bFZGZHJ0QlFQZzFKbnNQOVROcWJlRF9RZWZibjlxUnktcUcxRV9teTBzUEY3SmtTcHRpdFVTRGdRbF8zMERjZlNJOWpJaEw5cHYzSTJ0Q2pnTk1KSzNVR2V2N2NZeklaRGRUbTJVeHFXTnJMOWlLQUpJVi1RMWVkQnl0NWFXRHNWb2N3?oc=5",
-      "published_at": "Sun, 13 Dec 2026 11:16:00 GMT",
-      "source": "kayserihaber.com",
-      "regions": [
-        "all"
-      ],
-      "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alacak! İl ve unvan dağılımı Sabah Memurlar'da...",
-      "summary": "Tarım ve Orman Bakanlığı 128 Sözleşmeli Personel Alacak! İl ve unvan dağılımı Sabah Memurlar'da... Sabah",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRnBBX3dPM3ZrVEFhejA5ZVJhT19haks1V1g1Z2RveUVIVTRreVFDYndRaW4zbUd5YXgxRUVWTGtuZTRsdGVUbGJGTU1uNHBLaTlWamdyb1k0bGlMZm1KVGtXMkd2UFB0VXRVQktaT2Y1OEFNNHZ5emVYWV9BUklzMzlkZ3l6clZfNHMwRjhQQlRlMGRXSGZiQmFybkh0Y1FySHVsTW9wMEtPb2hHNVhpcWZ1QlJ2RHZlUU9ZUHFWUHJpN29WbUFPYXJJYnU2NDNRMjZqVFVrVzRyQk5jSlZUeNIB4wFBVV95cUxQTTR4REtWb1hhdTFVLTNQSlRKOWV0Y3dpYmc0N3JmWjI1YmdnRGxUTVhVaDZjVDFMaE9TUktaVXMzdVo4TmIzRjBEVE9mZEtDdmRVdUpGVUl6VzVTZEdHTmtDdUpmRXhkcDlJT3k1VkRvNHBXemNJekxBSm1lTi04MVRLT1FKb2wwakNibWRFenBLSml0bW52SjNDMXFWY1VreFg2dFk5VXVHQXVuZ0dmc2M1aUkzVzVWUFJKUFpHd0lBVmpTeGl6eWdIeV8ySHdrYUdKVjkyb2ctNG9mOWRvRXMzUQ?oc=5",
-      "published_at": "Sun, 13 Dec 2026 10:03:39 GMT",
-      "source": "Sabah",
-      "regions": [
-        "all"
-      ],
-      "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Tarım ve Orman Bakanlığı personel alımı: Tarım ve Orman Bakanlığı sözleşmeli personel alımı ne zaman başvurular şartları neler?",
-      "summary": "Tarım ve Orman Bakanlığı personel alımı: Tarım ve Orman Bakanlığı sözleşmeli personel alımı ne zaman başvurular şartları neler? Yeni Şafak",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQXzNXcjhGVGxPLVB4dlJvcTJiU0NUcHlKZVlxX0kycTdWSDVwQThyVWU1Q1NkeVpEZHNzZDZRQXhDQklONzkzMW5FVU1iSHJ5ci15NlpSaXVaTlVKdFVqamUxRDRFWTlHcXhQeklRcU8tQmNJSHFpbUo4QTFpRjAxbXplYzlMWEFnOU5CWWlxTjJsUkk1RVV0YkIzNFVRTElwajI2SGlNU1NuREFlbGxKSWNNd2dHZU40SGlDYURyTUNNOTFXRnNLSGFNNTZVUExxdW5XV0hleG5HNEdmNEV4WWlxVGZ3UGpIZnBlWjVXSk1YdlU?oc=5",
-      "published_at": "Sun, 13 Dec 2026 05:47:00 GMT",
-      "source": "Yeni Şafak",
-      "regions": [
-        "all"
-      ],
-      "category": "gubreleme_sulama"
-    },
-    {
-      "title": "Order No. 560 on functions and powers of the Ministry of Food Appeal Centre.",
-      "summary": "Order No. 560 on functions and powers of the Ministry of Food Appeal Centre. Food and Agriculture Organization",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWUZvRTZOTXBDeUNPM00yX2VvUy1TODJ5d29nSldyb3h2WUZvd0tJTERDaHVSQ2xnS0t1b2JVZllPQVlxNW8wWUpYNnFDMmhsZElUU0hMcTFRcHNERFVVaTJiRDQzRXQzTURJTWZWLVpEdk5tSWxkTVlRNU45YUxhZjZ1TE1oUzVxVVlOazNxY1VBdHFUM2dFdU1xc21GWnJWRVVWOFlTUDhkaFR2UF9BWDhvSjRxcjVHSElVWQ?oc=5",
-      "published_at": "Fri, 11 Dec 2026 12:30:53 GMT",
-      "source": "Food and Agriculture Organization",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
     },
     {
       "title": "Twin Cyclones, Opposite Spin",
@@ -178,48 +235,16 @@
       "category": "toprak_hazirligi"
     },
     {
-      "title": "NASA’s Europa Clipper Captures Crescent Earth",
-      "summary": "Description NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity o...",
-      "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-      "published_at": "Wed, 09 Dec 2026 17:29:13 +0000",
-      "source": "NASA Earth Observatory",
+      "title": "Mersin’de zeytin dalında kaldı: Üretici hasat masraflarını karşılayamıyor",
+      "summary": "Mersin’de zeytin dalında kaldı: Üretici hasat masraflarını karşılayamıyor Mersin Portal",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXJ4a09qbWkySnloQWM1SDAzUTJNVFh0bjZGUS0xbjJRSEhWSmRRcVJEeTVBamlaV216bnE1d3VPcTlXU0JuUlBQZFc1UzdKcUYyRU1rT04yZ28tcWFrbWdNZFlFS0JjUllJU09fM2NRY2FVSmJ2R0g3RXQ3Q2taN0E4aHJidFhKXzFVelRGR2gwTkMxdER4RlQtZHNtRUFoelE?oc=5",
+      "published_at": "Mon, 07 Dec 2026 13:51:00 GMT",
+      "source": "Mersin Portal",
       "regions": [
-        "all"
+        "akdeniz",
+        "ege"
       ],
-      "category": "toprak_hazirligi"
-    },
-    {
-      "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-      "summary": "Description NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This pictu...",
-      "link": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-      "published_at": "Wed, 09 Dec 2026 17:28:00 +0000",
-      "source": "NASA Earth Observatory",
-      "regions": [
-        "all"
-      ],
-      "category": "toprak_hazirligi"
-    },
-    {
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot. The post Hunting for Hidden Fires in the Amazon appeared first on NASA Science .",
-      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "published_at": "Wed, 09 Dec 2026 05:01:00 +0000",
-      "source": "NASA Earth Observatory",
-      "regions": [
-        "all"
-      ],
-      "category": "toprak_hazirligi"
-    },
-    {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curv...",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "published_at": "Tue, 08 Dec 2026 18:04:11 +0000",
-      "source": "NASA Earth Observatory",
-      "regions": [
-        "all"
-      ],
-      "category": "toprak_hazirligi"
+      "category": "koruma_hasat"
     },
     {
       "title": "PATATESİN HASAT ÖNCESİ VERİM TAHMİNİ",
@@ -233,32 +258,10 @@
       "category": "koruma_hasat"
     },
     {
-      "title": "World Soil Day 2026, Let Us Protect Our Soil: Crop Rotation Keeps the Land Alive",
-      "summary": "World Soil Day 2026, Let Us Protect Our Soil: Crop Rotation Keeps the Land Alive Food and Agriculture Organization",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONlh1YUdYRWdGMHNIeklTdzZBSG1Ebjl0a0VORTQ3UmtsUk9hcUp1UWZsbWQwT2ZQa1lFb0I0d2E1eUV0cEdVTHdYQ184VjdJVkJTcjdWUGQwcHdaRFJBQ1BxUHU5Wm9EVEhFVU0tZ256dTFoNnlPaTFfaExNRG1keXZoaEFvc2hTUW4zdmVUcVZ6dlVFMzhUSThHZ1ViRktleS1tbDVTZlNqTm1uczFIMG9pQnUtSGVvQWRWWElQMjlYMTFvbGdqX2pRNU5OdlBlRzdtZkxiZ2w2RlJBYjdqWkhySTRCZjdodGlCdUt2UmZmNmxkMVJaSl84RTNIZHdkSlFRb2lMZw?oc=5",
+      "title": "detail",
+      "summary": "detail Food and Agriculture Organization",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQclNvaGFZX0pfUDYwaU00TDY4UjZNeVVvX0RFQmZGLUkxeWI3amstdW50OXJYUWxUV0tKYXpiSkFqblNnd0lVRXJwdnk5MTh3MHBCdG0xNXpPWlgwVVlHV0RnOGQ4X1JLcENZRWhaUkUyVlNyX1R4UHJFcGRSVWNfbFZLQ3VBRExJMzBsM0hOU0NwR2VaamdSMjBWNF8tbVVtcTY4OTBKVU1LYnd1TlIyaU5LSy1ZdEJRcGpodVY1VXB0dU9Tbm5KXzhMWlp0ZXJJRkVpbFYtRUhWSF9BaFg1WlBsbWEyNFg4RTUxU0FRYU5tSWJFTmpsRFRVUXVWTUZsRFVYYmNWcUEzR2FwUHdSSHA5VEdEdVZNeWc?oc=5",
       "published_at": "Sat, 05 Dec 2026 08:00:00 GMT",
-      "source": "Food and Agriculture Organization",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "TKDR_TR_2023.pdf",
-      "summary": "TKDR_TR_2023.pdf Tarım Orman Bakanlığı",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUmFjdnM1SlpHb1lneUo0M0FiZ2JSc2hJLVhfMGtGenhkRFBWX2hzNG56ZTVpaWV3YnhvS2ZiNG9paDkxWlhyQnc0UWUyLWx2N19iSDBxWTgxanc2Qk9WbHEtekM0TmJsakpIb0toTGcxaTVhS1dsT2FUQkw4SjlqWldtMHF5cldZYUxvbVJhNHRRWWs?oc=5",
-      "published_at": "Fri, 04 Dec 2026 12:39:15 GMT",
-      "source": "Tarım Orman Bakanlığı",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "World Soil Day: Planning Meeting for World Soil Week and Day Ceremonies",
-      "summary": "World Soil Day: Planning Meeting for World Soil Week and Day Ceremonies Food and Agriculture Organization",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTkIwVGlkUWRIUEllNHlnX1pPak1FYTBHSkJlSTJPNFRsMTV1UmptX0ZWZDVkdzY0OGxITGVWNUcyRU9rTWNZRFVMSXdqSzBITGxVY1FOMjNzRndVZzhGdWt5VXNLdWVkTDRmRkdSNFNQbVlmTDlBaUN0OGVsT3RyLW5pcHBfY1Vzd0NGNl9HLTlMc3RRT2xXdi1abUNOaEN5emZOaWF1a0VqS2VaMlc2a0RKbzl5aVQyNm96bXpROE9ZaU1ad2I1eS1rUGFaM3poeGZkODdiSEZoS1R3RkxUbnUxRFlUUDRQQmd6TDZQYkNTdmtselhnOUpSQk0?oc=5",
-      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
       "source": "Food and Agriculture Organization",
       "regions": [
         "all"
@@ -277,6 +280,17 @@
       "category": "koruma_hasat"
     },
     {
+      "title": "The State of Food and Agriculture 2026",
+      "summary": "The State of Food and Agriculture 2026 Food and Agriculture Organization",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdVk4RTM2Q1BTaWlnTWFpM2VSRWtiNFJWUExnNmh1bjNUZlg4T08zTzZiMkhoejlEWW9zUDJPamhpYkQ2WVpFcjZoVmdxWTRQRVJpRjE1WmZHVnpBX0c2WlFoOXpMcTNTeTE3Q2JvUzRfNFFpNUVLd0hSeUpuaDNUcGZNOUR3S01DTTFtUGZyM0hMMkpTZ2lBN3RIS2ZnQzFzbFgw?oc=5",
+      "published_at": "Wed, 02 Dec 2026 08:45:16 GMT",
+      "source": "Food and Agriculture Organization",
+      "regions": [
+        "all"
+      ],
+      "category": "koruma_hasat"
+    },
+    {
       "title": "Türkiye'nin yumurta üretimi yüzde 20 arttı",
       "summary": "Tarım ve Orman Bakan Yardımcısı Ahmet Gümen, Türkiye'nin yumurta üretiminde dünyada 9'uncu, Avrupa'da ise 2'nci sırada yer aldığını belirterek, üretimin geçen yıla göre yüzde 20 arttığını söyledi.",
       "link": "https://www.tarimturk.com.tr/haber-turkiyenin-yumurta-uretimi-yuzde-20-artti-5848.html",
@@ -288,15 +302,26 @@
       "category": "budama_bakim"
     },
     {
-      "title": "Project Analyst – Climate Smart Agriculture, Forest Plantations and Natural Forest Conservation (3 Positions)",
-      "summary": "Project Analyst – Climate Smart Agriculture, Forest Plantations and Natural Forest Conservation (3 Positions) Food and Agriculture Organization",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03ZXJUdGpmeEM4MXZqV3hFbDNCSVBQSExHaUxNVWl6eVZtbFBnc0dhcGxRU1p5Vk1iMWVsWkZzX3EzWUcwWm52NE0wN0U4a3JlalByc01Icks4ZG9zbndLeENrdEdZZHVRX29lMkJuSmRDbnhxbmx3czVrZ2Qzdw?oc=5",
-      "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "title": "Youth Voices for Soil Health: \"Soil Means Life: Without Soil, There is No Food\"",
+      "summary": "Youth Voices for Soil Health: \"Soil Means Life: Without Soil, There is No Food\" Food and Agriculture Organization",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNOU1mOEd1M3NvQkdnX1ZCRUxUYUFScnpmcFhjdG5HYTJmQ1V1ZE9XNm56V29yNXNCbVYxd0dtbjJBbWpldHZ5QlQwMlljb0lacHp6NjZROUUzNEd6djZRLWhMQVhvV0d6QW42T20yOHZGZk5lMTUtelBjalJTMTk2UXF4OUlXTWpCblFncjZmYVk2VDladE83T3hzNXh0ekxIeUlEVEhuUXl0bS1KV19yTDA3TXhXeXJmRjJ4QjlvdHFBbmR1Und0dVlYR09zbzJ0b2wyVTIwSWg1b0xtcVV4VVpVZlVWckRYQ29WSzJRNnhGS0JIZDVQa0xIY0V6VWtLeHZJ?oc=5",
+      "published_at": "Sun, 22 Nov 2026 08:00:00 GMT",
       "source": "Food and Agriculture Organization",
       "regions": [
         "all"
       ],
       "category": "koruma_hasat"
+    },
+    {
+      "title": "Büyükşehir ile üretici de tüketici de memnun",
+      "summary": "Büyükşehir ile üretici de tüketici de memnun BURSA BÜYÜKŞEHİR BELEDİYESİ",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONnd6cTd1NWlzaUNxS2l0b0JWNVk0a0ZFQ2FLUGE2bG1WYjJhcUxCTngxVHNwNGdTY2lhNEc5bFczY0lOS1JLMEkxTFAtSy0ySy1VcGlSV2hZTDY5a1NaTzJacTdibnVuaHZqTmlkdEJxNzhGS1V0dkpHYTR2WFhxdQ?oc=5",
+      "published_at": "Mon, 09 Nov 2026 07:11:58 GMT",
+      "source": "BURSA BÜYÜKŞEHİR BELEDİYESİ",
+      "regions": [
+        "marmara"
+      ],
+      "category": "gubreleme_sulama"
     },
     {
       "title": "BİR SÜRÜ OLSUN PROJESİ NEDİR? Kimler Başvurabilir? Et ve Süt Kurumu'ndan 16-48 Hayvan Desteği Detayları",
@@ -385,28 +410,6 @@
         "all"
       ],
       "category": "budama_bakim"
-    },
-    {
-      "title": "Ayhan Barut’tan İktidara Sert Çağrı: Çiftçinin Borcu 1,5 Trilyon Lirayı Aştı!",
-      "summary": "Ayhan Barut’tan İktidara Sert Çağrı: Çiftçinin Borcu 1,5 Trilyon Lirayı Aştı! Çukurova Metropol",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlZOYWNXTzJpQUU4cERpWGFDMXQxdDJUR3ZvdFB4YTBQYnZPb21wU0ZER3dhSjlHbWZhemttVVpENU9HZUFiOXRmdHQ2YWN6VEVSQ1dSUDdPVVczQnd5eWpRQkpFcXdpZHdoN1ROMjlyblgwVEJkM0xsUjFKUmlqeUpZZUNyeUotZlVXbGxIblRKeXpTTk1hX3BEcG5yUHhKYzdTUl9zMXQ0STZ4UFE?oc=5",
-      "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "source": "Çukurova Metropol",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
-    },
-    {
-      "title": "Zeytinde hasat sancılı başladı",
-      "summary": "Zeytinde hasat sancılı başladı Tarım Dünyası",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55TENJRmdyZTVvdjlOVXdtOE1uREwwemJ0SXY0VUpBVlBSVzFaWHNnd0NlTFQ0V3dFZ3JZTmNPSzdtZThFX3Q3R1RKcGFsMUN3bXl3NWEtZnM5SnR1c1FVUk1HR3ZLVXRiTVdaeQ?oc=5",
-      "published_at": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "source": "Tarım Dünyası",
-      "regions": [
-        "all"
-      ],
-      "category": "koruma_hasat"
     }
   ],
   "fetch_errors": []

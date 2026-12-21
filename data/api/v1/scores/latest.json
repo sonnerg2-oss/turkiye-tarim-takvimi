@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema": "agriknow.score.v1",
-  "period_label": "2026-W51",
-  "generated_at_utc": "2026-12-14T18:19:45Z",
+  "period_label": "2026-W52",
+  "generated_at_utc": "2026-12-21T09:58:20Z",
   "methodology": {
     "scale": "0-100 (100 = en ideal tarımsal koşul)",
     "weights": {
@@ -12,155 +12,83 @@
     }
   },
   "national_index": {
-    "agriknow_score": 58,
+    "agriknow_score": 60,
     "grade": "C",
     "grade_label": "Orta / Yakın İzleme"
   },
   "regions": [
     {
-      "region_id": "akdeniz",
-      "region_name": "Akdeniz",
-      "agriknow_score": 75,
-      "grade": "B",
-      "grade_label": "İyi / Yönetilebilir",
-      "climate_alignment": 79,
-      "max_risk_score": 32,
-      "warning_count": 0
-    },
-    {
       "region_id": "karadeniz",
       "region_name": "Karadeniz",
-      "agriknow_score": 74,
+      "agriknow_score": 76,
       "grade": "B",
       "grade_label": "İyi / Yönetilebilir",
-      "climate_alignment": 78,
-      "max_risk_score": 35,
-      "warning_count": 1
+      "climate_alignment": 72,
+      "max_risk_score": 28,
+      "warning_count": 2
     },
     {
-      "region_id": "guneydogu",
-      "region_name": "Güneydoğu Anadolu",
+      "region_id": "akdeniz",
+      "region_name": "Akdeniz",
       "agriknow_score": 69,
       "grade": "B",
       "grade_label": "İyi / Yönetilebilir",
-      "climate_alignment": 76,
-      "max_risk_score": 43,
+      "climate_alignment": 44,
+      "max_risk_score": 20,
+      "warning_count": 1
+    },
+    {
+      "region_id": "marmara",
+      "region_name": "Marmara",
+      "agriknow_score": 63,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
+      "climate_alignment": 58,
+      "max_risk_score": 41,
       "warning_count": 2
     },
     {
       "region_id": "ege",
       "region_name": "Ege",
-      "agriknow_score": 68,
-      "grade": "B",
-      "grade_label": "İyi / Yönetilebilir",
-      "climate_alignment": 68,
-      "max_risk_score": 44,
-      "warning_count": 0
-    },
-    {
-      "region_id": "ic_anadolu",
-      "region_name": "İç Anadolu",
-      "agriknow_score": 54,
+      "agriknow_score": 59,
       "grade": "C",
       "grade_label": "Orta / Yakın İzleme",
-      "climate_alignment": 54,
-      "max_risk_score": 54,
-      "warning_count": 2
+      "climate_alignment": 48,
+      "max_risk_score": 49,
+      "warning_count": 1
     },
     {
-      "region_id": "marmara",
-      "region_name": "Marmara",
-      "agriknow_score": 40,
-      "grade": "D",
-      "grade_label": "Zayıf / Yüksek Risk",
-      "climate_alignment": 33,
-      "max_risk_score": 67,
+      "region_id": "guneydogu",
+      "region_name": "Güneydoğu Anadolu",
+      "agriknow_score": 57,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
+      "climate_alignment": 63,
+      "max_risk_score": 56,
       "warning_count": 3
     },
     {
       "region_id": "dogu_anadolu",
       "region_name": "Doğu Anadolu",
-      "agriknow_score": 24,
-      "grade": "E",
-      "grade_label": "Kritik / Acil Müdahale",
-      "climate_alignment": 14,
-      "max_risk_score": 86,
+      "agriknow_score": 52,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
+      "climate_alignment": 62,
+      "max_risk_score": 65,
+      "warning_count": 3
+    },
+    {
+      "region_id": "ic_anadolu",
+      "region_name": "İç Anadolu",
+      "agriknow_score": 41,
+      "grade": "D",
+      "grade_label": "Zayıf / Yüksek Risk",
+      "climate_alignment": 30,
+      "max_risk_score": 62,
       "warning_count": 4
     }
   ],
   "crops": [
-    {
-      "profile_id": "yazlik_bugday_erzurum_kars",
-      "region_id": "dogu_anadolu",
-      "region_name": "Doğu Anadolu",
-      "sub_zone_id": "erzurum_kars_platosu",
-      "crop_id": "yazlik_bugday",
-      "crop_name": "Yazlık Buğday / Arpa",
-      "stage_name": "Kış Dinlenmesi",
-      "agriknow_score": 23,
-      "grade": "E",
-      "grade_label": "Kritik / Acil Müdahale",
-      "components": {
-        "risk_resilience": 14,
-        "climate_alignment": 14,
-        "data_reliability": 100
-      },
-      "dominant_risk": "Don Riski"
-    },
-    {
-      "profile_id": "kayisi_dogu_anadolu",
-      "region_id": "dogu_anadolu",
-      "region_name": "Doğu Anadolu",
-      "sub_zone_id": "yukari_firat_malatya",
-      "crop_id": "kayisi",
-      "crop_name": "Kayısı",
-      "stage_name": "Kış Dinlenmesi",
-      "agriknow_score": 26,
-      "grade": "E",
-      "grade_label": "Kritik / Acil Müdahale",
-      "components": {
-        "risk_resilience": 20,
-        "climate_alignment": 14,
-        "data_reliability": 100
-      },
-      "dominant_risk": "Don Riski"
-    },
-    {
-      "profile_id": "aycicegi_marmara",
-      "region_id": "marmara",
-      "region_name": "Marmara",
-      "sub_zone_id": "trakya_ergene",
-      "crop_id": "aycicegi",
-      "crop_name": "Yağlık Ayçiçeği (Trakya Münavebe)",
-      "stage_name": "Kış Toprak Koruması",
-      "agriknow_score": 40,
-      "grade": "D",
-      "grade_label": "Zayıf / Yüksek Risk",
-      "components": {
-        "risk_resilience": 33,
-        "climate_alignment": 33,
-        "data_reliability": 100
-      },
-      "dominant_risk": "Aşırı Yağış / Drenaj"
-    },
-    {
-      "profile_id": "seftali_guney_marmara",
-      "region_id": "marmara",
-      "region_name": "Marmara",
-      "sub_zone_id": "guney_marmara",
-      "crop_id": "seftali",
-      "crop_name": "Şeftali & Meyve Kuşağı",
-      "stage_name": "Kış Dinlenmesine Giriş",
-      "agriknow_score": 40,
-      "grade": "D",
-      "grade_label": "Zayıf / Yüksek Risk",
-      "components": {
-        "risk_resilience": 34,
-        "climate_alignment": 33,
-        "data_reliability": 100
-      },
-      "dominant_risk": "Aşırı Yağış / Drenaj"
-    },
     {
       "profile_id": "bugday_ic_anadolu",
       "region_id": "ic_anadolu",
@@ -169,12 +97,12 @@
       "crop_id": "bugday",
       "crop_name": "Kışlık Buğday",
       "stage_name": "Kışa Giriş ve Soğuklama",
-      "agriknow_score": 54,
-      "grade": "C",
-      "grade_label": "Orta / Yakın İzleme",
+      "agriknow_score": 41,
+      "grade": "D",
+      "grade_label": "Zayıf / Yüksek Risk",
       "components": {
-        "risk_resilience": 46,
-        "climate_alignment": 54,
+        "risk_resilience": 38,
+        "climate_alignment": 30,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"
@@ -187,12 +115,48 @@
       "crop_id": "arpa",
       "crop_name": "Kışlık Arpa",
       "stage_name": "Kışa Giriş ve Soğuklama",
-      "agriknow_score": 54,
+      "agriknow_score": 41,
+      "grade": "D",
+      "grade_label": "Zayıf / Yüksek Risk",
+      "components": {
+        "risk_resilience": 38,
+        "climate_alignment": 30,
+        "data_reliability": 100
+      },
+      "dominant_risk": "Don Riski"
+    },
+    {
+      "profile_id": "yazlik_bugday_erzurum_kars",
+      "region_id": "dogu_anadolu",
+      "region_name": "Doğu Anadolu",
+      "sub_zone_id": "erzurum_kars_platosu",
+      "crop_id": "yazlik_bugday",
+      "crop_name": "Yazlık Buğday / Arpa",
+      "stage_name": "Kış Dinlenmesi",
+      "agriknow_score": 51,
       "grade": "C",
       "grade_label": "Orta / Yakın İzleme",
       "components": {
-        "risk_resilience": 46,
-        "climate_alignment": 54,
+        "risk_resilience": 35,
+        "climate_alignment": 62,
+        "data_reliability": 100
+      },
+      "dominant_risk": "Don Riski"
+    },
+    {
+      "profile_id": "kayisi_dogu_anadolu",
+      "region_id": "dogu_anadolu",
+      "region_name": "Doğu Anadolu",
+      "sub_zone_id": "yukari_firat_malatya",
+      "crop_id": "kayisi",
+      "crop_name": "Kayısı",
+      "stage_name": "Kış Dinlenmesi",
+      "agriknow_score": 52,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
+      "components": {
+        "risk_resilience": 37,
+        "climate_alignment": 62,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"
@@ -205,12 +169,12 @@
       "crop_id": "patates",
       "crop_name": "Patates (İç Ege)",
       "stage_name": "Kış Depo Koruması",
-      "agriknow_score": 65,
-      "grade": "B",
-      "grade_label": "İyi / Yönetilebilir",
+      "agriknow_score": 55,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
       "components": {
-        "risk_resilience": 56,
-        "climate_alignment": 68,
+        "risk_resilience": 51,
+        "climate_alignment": 48,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"
@@ -223,30 +187,12 @@
       "crop_id": "kirmizi_mercimek",
       "crop_name": "Kırmızı Mercimek",
       "stage_name": "Köklenme ve Kışa Giriş",
-      "agriknow_score": 68,
-      "grade": "B",
-      "grade_label": "İyi / Yönetilebilir",
+      "agriknow_score": 56,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
       "components": {
-        "risk_resilience": 57,
-        "climate_alignment": 76,
-        "data_reliability": 100
-      },
-      "dominant_risk": "Don Riski"
-    },
-    {
-      "profile_id": "zeytin_ege",
-      "region_id": "ege",
-      "region_name": "Ege",
-      "sub_zone_id": "gediz_buyuk_menderes",
-      "crop_id": "zeytin",
-      "crop_name": "Zeytin",
-      "stage_name": "Hasat Tamamlama ve Kış Koruması",
-      "agriknow_score": 70,
-      "grade": "B",
-      "grade_label": "İyi / Yönetilebilir",
-      "components": {
-        "risk_resilience": 66,
-        "climate_alignment": 68,
+        "risk_resilience": 44,
+        "climate_alignment": 63,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"
@@ -259,30 +205,66 @@
       "crop_id": "antep_fistigi",
       "crop_name": "Antep Fıstığı",
       "stage_name": "Kış Dinlenmesine Giriş",
-      "agriknow_score": 70,
-      "grade": "B",
-      "grade_label": "İyi / Yönetilebilir",
+      "agriknow_score": 58,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
       "components": {
-        "risk_resilience": 60,
-        "climate_alignment": 76,
+        "risk_resilience": 47,
+        "climate_alignment": 63,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"
     },
     {
-      "profile_id": "findik_karadeniz",
-      "region_id": "karadeniz",
-      "region_name": "Karadeniz",
-      "sub_zone_id": "dogu_karadeniz_kiyi",
-      "crop_id": "findik",
-      "crop_name": "Fındık",
-      "stage_name": "Kış Dinlenmesi Başlangıcı",
-      "agriknow_score": 73,
-      "grade": "B",
-      "grade_label": "İyi / Yönetilebilir",
+      "profile_id": "zeytin_ege",
+      "region_id": "ege",
+      "region_name": "Ege",
+      "sub_zone_id": "gediz_buyuk_menderes",
+      "crop_id": "zeytin",
+      "crop_name": "Zeytin",
+      "stage_name": "Hasat Tamamlama ve Kış Koruması",
+      "agriknow_score": 63,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
       "components": {
         "risk_resilience": 65,
-        "climate_alignment": 78,
+        "climate_alignment": 48,
+        "data_reliability": 100
+      },
+      "dominant_risk": "Don Riski"
+    },
+    {
+      "profile_id": "aycicegi_marmara",
+      "region_id": "marmara",
+      "region_name": "Marmara",
+      "sub_zone_id": "trakya_ergene",
+      "crop_id": "aycicegi",
+      "crop_name": "Yağlık Ayçiçeği (Trakya Münavebe)",
+      "stage_name": "Kış Toprak Koruması",
+      "agriknow_score": 63,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
+      "components": {
+        "risk_resilience": 59,
+        "climate_alignment": 58,
+        "data_reliability": 100
+      },
+      "dominant_risk": "Kuraklık / Su Stresi"
+    },
+    {
+      "profile_id": "seftali_guney_marmara",
+      "region_id": "marmara",
+      "region_name": "Marmara",
+      "sub_zone_id": "guney_marmara",
+      "crop_id": "seftali",
+      "crop_name": "Şeftali & Meyve Kuşağı",
+      "stage_name": "Kış Dinlenmesine Giriş",
+      "agriknow_score": 63,
+      "grade": "C",
+      "grade_label": "Orta / Yakın İzleme",
+      "components": {
+        "risk_resilience": 59,
+        "climate_alignment": 58,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"
@@ -295,12 +277,30 @@
       "crop_id": "narenciye",
       "crop_name": "Narenciye (Portakal/Limon/Mandalin)",
       "stage_name": "Kış Hasadı ve Don Koruması",
+      "agriknow_score": 69,
+      "grade": "B",
+      "grade_label": "İyi / Yönetilebilir",
+      "components": {
+        "risk_resilience": 80,
+        "climate_alignment": 44,
+        "data_reliability": 100
+      },
+      "dominant_risk": "Kuraklık / Su Stresi"
+    },
+    {
+      "profile_id": "findik_karadeniz",
+      "region_id": "karadeniz",
+      "region_name": "Karadeniz",
+      "sub_zone_id": "dogu_karadeniz_kiyi",
+      "crop_id": "findik",
+      "crop_name": "Fındık",
+      "stage_name": "Kış Dinlenmesi Başlangıcı",
       "agriknow_score": 75,
       "grade": "B",
       "grade_label": "İyi / Yönetilebilir",
       "components": {
-        "risk_resilience": 68,
-        "climate_alignment": 79,
+        "risk_resilience": 72,
+        "climate_alignment": 72,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"
@@ -317,8 +317,8 @@
       "grade": "B",
       "grade_label": "İyi / Yönetilebilir",
       "components": {
-        "risk_resilience": 70,
-        "climate_alignment": 78,
+        "risk_resilience": 74,
+        "climate_alignment": 72,
         "data_reliability": 100
       },
       "dominant_risk": "Don Riski"

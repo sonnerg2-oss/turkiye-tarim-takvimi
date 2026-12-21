@@ -106,38 +106,42 @@ python scripts/run_pipeline.py --period monthly
 ## Canlı Otomatik Bülten
 
 <!-- REPORT_START -->
-### Haftalık Tarımsal Süreç ve Risk Bülteni (`2026-W51`)
-- **Oluşturulma (UTC):** `2026-12-14T18:19:38Z`
+### Haftalık Tarımsal Süreç ve Risk Bülteni (`2026-W52`)
+- **Oluşturulma (UTC):** `2026-12-21T09:58:14Z`
 - **Takvim Ayı:** `12`
 
 | Bölge | Ort. Sıcaklık | 99 Yıl Farkı | 20 Yıl Farkı | Risk Skoru | Baskın Risk & Fenoloji |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **İç Anadolu** | 0.6°C | -1.9°C | -3.0°C | **54/100** (Orta) | **Kışlık Buğday** (Kışa Giriş ve Soğuklama) — Don Riski |
-| **Akdeniz** | 10.3°C | +0.1°C | -0.5°C | **32/100** (Orta) | **Narenciye (Portakal/Limon/Mandalin)** (Kış Hasadı ve Don Koruması) — Don Riski |
-| **Karadeniz** | 6.1°C | -0.8°C | -1.7°C | **35/100** (Orta) | **Fındık** (Kış Dinlenmesi Başlangıcı) — Don Riski |
-| **Ege** | 7.8°C | -1.2°C | -1.6°C | **44/100** (Orta) | **Patates (İç Ege)** (Kış Depo Koruması) — Don Riski |
-| **Marmara** | 5.1°C | -1.4°C | -2.3°C | **67/100** (Yüksek) | **Yağlık Ayçiçeği (Trakya Münavebe)** (Kış Toprak Koruması) — Aşırı Yağış / Drenaj |
-| **Doğu Anadolu** | -8.1°C | -2.9°C | -3.9°C | **86/100** (Kritik) | **Yazlık Buğday / Arpa** (Kış Dinlenmesi) — Don Riski |
-| **Güneydoğu Anadolu** | 2.6°C | -1.4°C | -2.4°C | **43/100** (Orta) | **Kırmızı Mercimek** (Köklenme ve Kışa Giriş) — Don Riski |
+| **İç Anadolu** | 0.1°C | -2.4°C | -3.5°C | **62/100** (Yüksek) | **Kışlık Buğday** (Kışa Giriş ve Soğuklama) — Don Riski |
+| **Akdeniz** | 12.4°C | +2.2°C | +1.6°C | **20/100** (Düşük) | **Narenciye (Portakal/Limon/Mandalin)** (Kış Hasadı ve Don Koruması) — Kuraklık / Su Stresi |
+| **Karadeniz** | 7.2°C | +0.3°C | -0.6°C | **28/100** (Düşük) | **Fındık** (Kış Dinlenmesi Başlangıcı) — Don Riski |
+| **Ege** | 7.8°C | -1.2°C | -1.6°C | **49/100** (Orta) | **Patates (İç Ege)** (Kış Depo Koruması) — Don Riski |
+| **Marmara** | 7.5°C | +1.0°C | +0.1°C | **41/100** (Orta) | **Yağlık Ayçiçeği (Trakya Münavebe)** (Kış Toprak Koruması) — Kuraklık / Su Stresi |
+| **Doğu Anadolu** | -6.3°C | -1.1°C | -2.1°C | **65/100** (Yüksek) | **Yazlık Buğday / Arpa** (Kış Dinlenmesi) — Don Riski |
+| **Güneydoğu Anadolu** | 4.0°C | 0.0°C | -1.0°C | **56/100** (Yüksek) | **Kırmızı Mercimek** (Köklenme ve Kışa Giriş) — Don Riski |
 
 #### Bölgesel Notlar ve Uyarılar
 - **İç Anadolu:** Kar yağışı zamanlamasında değişim
-  - ⚠️ Son 20 yıllık normallerin 3.0°C altında: Yakın dönem iklim seyriyle belirgin fark.
+  - ⚠️ Son 20 yıllık normallerin 3.5°C altında: Yakın dönem iklim seyriyle belirgin fark.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +1.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
+  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
+  - ⚠️ AGRIKNOW Risk Uyarısı (62/100): Bölgede baskın risk 'Don Riski' seviyesinde.
 - **Akdeniz:** Ani sağanak riski ve drenaj önemi
+  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
 - **Karadeniz:** Kış sıcaklık ortalamasında yükseliş
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
+  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
 - **Ege:** Kış yağışları ve koruma
+  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
 - **Marmara:** Kış yağışları ve drenaj kontrolü
-  - ⚠️ Son 20 yıllık normallerin 2.3°C altında: Yakın dönem iklim seyriyle belirgin fark.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
-  - ⚠️ AGRIKNOW Risk Uyarısı (67/100): Bölgede baskın risk 'Aşırı Yağış / Drenaj' seviyesinde.
+  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
 - **Doğu Anadolu:** Kış soğukları ve koruma
-  - ⚠️ 99 yıllık ortalamaya göre -2.9°C soğuk sapma: Don riski ve ekim/saha işlemlerinde gecikme ihtimali.
-  - ⚠️ Son 20 yıllık normallerin 3.9°C altında: Yakın dönem iklim seyriyle belirgin fark.
+  - ⚠️ Son 20 yıllık normallerin 2.1°C altında: Yakın dönem iklim seyriyle belirgin fark.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
-  - ⚠️ AGRIKNOW Risk Uyarısı (86/100): Bölgede baskın risk 'Don Riski' seviyesinde.
+  - ⚠️ AGRIKNOW Risk Uyarısı (65/100): Bölgede baskın risk 'Don Riski' seviyesinde.
 - **Güneydoğu Anadolu:** Kış yağış birikimi
-  - ⚠️ Son 20 yıllık normallerin 2.4°C altında: Yakın dönem iklim seyriyle belirgin fark.
   - ⚠️ 20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.
+  - ⚠️ Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.
+  - ⚠️ AGRIKNOW Risk Uyarısı (56/100): Bölgede baskın risk 'Don Riski' seviyesinde.
 <!-- REPORT_END -->

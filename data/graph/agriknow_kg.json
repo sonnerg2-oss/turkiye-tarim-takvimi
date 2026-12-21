@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-14T18:19:45Z",
+  "generated_at_utc": "2026-12-21T09:58:20Z",
   "active_month": 12,
   "stats": {
     "node_count": 65,
@@ -276,6 +276,11 @@
       "sensitivity": "Gece donları ve yoğun kış yağışları"
     },
     {
+      "id": "risk:drought",
+      "type": "RiskFactor",
+      "label": "Kuraklık / Su Stresi"
+    },
+    {
       "id": "op:narenciye_akdeniz:m12:1",
       "type": "FieldOperation",
       "label": "Hasat devamı",
@@ -343,11 +348,6 @@
       "crop_id": "aycicegi",
       "month": 12,
       "sensitivity": "Su birikimi ve drenaj tıkanıklığı"
-    },
-    {
-      "id": "risk:precipitation",
-      "type": "RiskFactor",
-      "label": "Aşırı Yağış / Drenaj"
     },
     {
       "id": "op:aycicegi_marmara:m12:1",
@@ -595,8 +595,8 @@
       "source": "stage:bugday:HARDENING",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 54,
-      "level": "Orta"
+      "score": 62,
+      "level": "Yüksek"
     },
     {
       "source": "stage:bugday:HARDENING",
@@ -622,10 +622,10 @@
     },
     {
       "source": "stage:narenciye:WINTER_HARVEST",
-      "target": "risk:frost",
+      "target": "risk:drought",
       "relation": "EXPOSED_TO_RISK",
-      "score": 32,
-      "level": "Orta"
+      "score": 20,
+      "level": "Düşük"
     },
     {
       "source": "stage:narenciye:WINTER_HARVEST",
@@ -653,8 +653,8 @@
       "source": "stage:findik:EARLY_DORMANCY",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 35,
-      "level": "Orta"
+      "score": 28,
+      "level": "Düşük"
     },
     {
       "source": "stage:findik:EARLY_DORMANCY",
@@ -677,7 +677,7 @@
       "source": "stage:zeytin:LATE_HARVEST_REST",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 34,
+      "score": 35,
       "level": "Orta"
     },
     {
@@ -704,10 +704,10 @@
     },
     {
       "source": "stage:aycicegi:WINTER_CONSERVATION",
-      "target": "risk:precipitation",
+      "target": "risk:drought",
       "relation": "EXPOSED_TO_RISK",
-      "score": 67,
-      "level": "Yüksek"
+      "score": 41,
+      "level": "Orta"
     },
     {
       "source": "stage:aycicegi:WINTER_CONSERVATION",
@@ -730,8 +730,8 @@
       "source": "stage:kayisi:DORMANCY",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 80,
-      "level": "Kritik"
+      "score": 63,
+      "level": "Yüksek"
     },
     {
       "source": "stage:kayisi:DORMANCY",
@@ -754,7 +754,7 @@
       "source": "stage:antep_fistigi:EARLY_DORMANCY",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 40,
+      "score": 53,
       "level": "Orta"
     },
     {
@@ -778,8 +778,8 @@
       "source": "stage:arpa:HARDENING",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 54,
-      "level": "Orta"
+      "score": 62,
+      "level": "Yüksek"
     },
     {
       "source": "stage:arpa:HARDENING",
@@ -802,8 +802,8 @@
       "source": "stage:celtik:WINTER_REST",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 30,
-      "level": "Orta"
+      "score": 26,
+      "level": "Düşük"
     },
     {
       "source": "stage:celtik:WINTER_REST",
@@ -826,7 +826,7 @@
       "source": "stage:patates:WINTER_STORAGE",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 44,
+      "score": 49,
       "level": "Orta"
     },
     {
@@ -848,10 +848,10 @@
     },
     {
       "source": "stage:seftali:EARLY_DORMANCY",
-      "target": "risk:precipitation",
+      "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 66,
-      "level": "Yüksek"
+      "score": 41,
+      "level": "Orta"
     },
     {
       "source": "stage:seftali:EARLY_DORMANCY",
@@ -874,8 +874,8 @@
       "source": "stage:yazlik_bugday:WINTER_DORMANCY",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 86,
-      "level": "Kritik"
+      "score": 65,
+      "level": "Yüksek"
     },
     {
       "source": "stage:yazlik_bugday:WINTER_DORMANCY",
@@ -898,8 +898,8 @@
       "source": "stage:kirmizi_mercimek:ESTABLISHMENT",
       "target": "risk:frost",
       "relation": "EXPOSED_TO_RISK",
-      "score": 43,
-      "level": "Orta"
+      "score": 56,
+      "level": "Yüksek"
     },
     {
       "source": "stage:kirmizi_mercimek:ESTABLISHMENT",

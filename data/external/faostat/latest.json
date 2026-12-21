@@ -4,13 +4,19 @@
   "country": "Türkiye (FAO Area 223)",
   "auth_required": false,
   "status": "live_faostat",
-  "updated_at_utc": "2026-12-14T18:19:36Z",
+  "updated_at_utc": "2026-12-21T09:58:13Z",
   "crops": [
     {
       "crop_id": "kayisi",
       "crop_name": "Kayısı",
       "faostat_item_code": "526",
       "years": {
+        "2023": {
+          "area_harvested_ha": 144941.0,
+          "yield_kg_per_ha": 5174.5,
+          "yield_kg_per_da": 517.5,
+          "production_tonnes": 750000.0
+        },
         "2020": {
           "area_harvested_ha": 132748.0,
           "yield_kg_per_ha": 6278.0,
@@ -22,12 +28,6 @@
           "yield_kg_per_ha": 5931.2,
           "yield_kg_per_da": 593.1,
           "production_tonnes": 800000.0
-        },
-        "2023": {
-          "area_harvested_ha": 144941.0,
-          "yield_kg_per_ha": 5174.5,
-          "yield_kg_per_da": 517.5,
-          "production_tonnes": 750000.0
         },
         "2022": {
           "area_harvested_ha": 141851.0,
@@ -48,6 +48,12 @@
       "crop_name": "Fındık",
       "faostat_item_code": "225",
       "years": {
+        "2023": {
+          "area_harvested_ha": 746749.0,
+          "yield_kg_per_ha": 870.4,
+          "yield_kg_per_da": 87.0,
+          "production_tonnes": 650000.0
+        },
         "2020": {
           "area_harvested_ha": 734538.0,
           "yield_kg_per_ha": 905.3,
@@ -59,12 +65,6 @@
           "yield_kg_per_ha": 925.7,
           "yield_kg_per_da": 92.6,
           "production_tonnes": 684000.0
-        },
-        "2023": {
-          "area_harvested_ha": 746749.0,
-          "yield_kg_per_ha": 870.4,
-          "yield_kg_per_da": 87.0,
-          "production_tonnes": 650000.0
         },
         "2022": {
           "area_harvested_ha": 744047.0,
@@ -85,6 +85,12 @@
       "crop_name": "Mısır",
       "faostat_item_code": "56",
       "years": {
+        "2023": {
+          "area_harvested_ha": 958017.0,
+          "yield_kg_per_ha": 9394.4,
+          "yield_kg_per_da": 939.4,
+          "production_tonnes": 9000000.0
+        },
         "2020": {
           "area_harvested_ha": 690553.0,
           "yield_kg_per_ha": 9412.7,
@@ -96,12 +102,6 @@
           "yield_kg_per_ha": 8904.6,
           "yield_kg_per_da": 890.5,
           "production_tonnes": 6750000.0
-        },
-        "2023": {
-          "area_harvested_ha": 958017.0,
-          "yield_kg_per_ha": 9394.4,
-          "yield_kg_per_da": 939.4,
-          "production_tonnes": 9000000.0
         },
         "2022": {
           "area_harvested_ha": 911499.0,
@@ -122,6 +122,12 @@
       "crop_name": "Zeytin",
       "faostat_item_code": "260",
       "years": {
+        "2023": {
+          "area_harvested_ha": 903061.0,
+          "yield_kg_per_ha": 1683.2,
+          "yield_kg_per_da": 168.3,
+          "production_tonnes": 1520000.0
+        },
         "2020": {
           "area_harvested_ha": 887077.0,
           "yield_kg_per_ha": 1484.2,
@@ -133,12 +139,6 @@
           "yield_kg_per_ha": 1955.4,
           "yield_kg_per_da": 195.5,
           "production_tonnes": 1738680.0
-        },
-        "2023": {
-          "area_harvested_ha": 903061.0,
-          "yield_kg_per_ha": 1683.2,
-          "yield_kg_per_da": 168.3,
-          "production_tonnes": 1520000.0
         },
         "2022": {
           "area_harvested_ha": 901126.0,
@@ -159,6 +159,12 @@
       "crop_name": "Portakal / Narenciye",
       "faostat_item_code": "490",
       "years": {
+        "2023": {
+          "area_harvested_ha": 49482.0,
+          "yield_kg_per_ha": 46710.6,
+          "yield_kg_per_da": 4671.1,
+          "production_tonnes": 2311335.0
+        },
         "2020": {
           "area_harvested_ha": 46012.0,
           "yield_kg_per_ha": 28991.9,
@@ -170,12 +176,6 @@
           "yield_kg_per_ha": 36158.3,
           "yield_kg_per_da": 3615.8,
           "production_tonnes": 1742000.0
-        },
-        "2023": {
-          "area_harvested_ha": 49482.0,
-          "yield_kg_per_ha": 46710.6,
-          "yield_kg_per_da": 4671.1,
-          "production_tonnes": 2311335.0
         },
         "2022": {
           "area_harvested_ha": 49536.0,
@@ -196,6 +196,12 @@
       "crop_name": "Antep Fıstığı",
       "faostat_item_code": "223",
       "years": {
+        "2023": {
+          "area_harvested_ha": 420562.0,
+          "yield_kg_per_ha": 418.5,
+          "yield_kg_per_da": 41.9,
+          "production_tonnes": 176000.0
+        },
         "2020": {
           "area_harvested_ha": 381847.0,
           "yield_kg_per_ha": 776.2,
@@ -207,12 +213,6 @@
           "yield_kg_per_ha": 306.5,
           "yield_kg_per_da": 30.6,
           "production_tonnes": 119355.0
-        },
-        "2023": {
-          "area_harvested_ha": 420562.0,
-          "yield_kg_per_ha": 418.5,
-          "yield_kg_per_da": 41.9,
-          "production_tonnes": 176000.0
         },
         "2022": {
           "area_harvested_ha": 408709.0,
@@ -233,6 +233,12 @@
       "crop_name": "Ayçiçeği",
       "faostat_item_code": "267",
       "years": {
+        "2023": {
+          "area_harvested_ha": 952605.0,
+          "yield_kg_per_ha": 2307.4,
+          "yield_kg_per_da": 230.7,
+          "production_tonnes": 2198000.0
+        },
         "2020": {
           "area_harvested_ha": 728368.0,
           "yield_kg_per_ha": 2837.9,
@@ -244,12 +250,6 @@
           "yield_kg_per_ha": 2682.9,
           "yield_kg_per_da": 268.3,
           "production_tonnes": 2415000.0
-        },
-        "2023": {
-          "area_harvested_ha": 952605.0,
-          "yield_kg_per_ha": 2307.4,
-          "yield_kg_per_da": 230.7,
-          "production_tonnes": 2198000.0
         },
         "2022": {
           "area_harvested_ha": 979691.0,
@@ -270,6 +270,12 @@
       "crop_name": "Buğday",
       "faostat_item_code": "15",
       "years": {
+        "2023": {
+          "area_harvested_ha": 6832602.0,
+          "yield_kg_per_ha": 3219.9,
+          "yield_kg_per_da": 322.0,
+          "production_tonnes": 22000000.0
+        },
         "2020": {
           "area_harvested_ha": 6914632.0,
           "yield_kg_per_ha": 2964.7,
@@ -281,12 +287,6 @@
           "yield_kg_per_ha": 2664.9,
           "yield_kg_per_da": 266.5,
           "production_tonnes": 17650000.0
-        },
-        "2023": {
-          "area_harvested_ha": 6832602.0,
-          "yield_kg_per_ha": 3219.9,
-          "yield_kg_per_da": 322.0,
-          "production_tonnes": 22000000.0
         },
         "2022": {
           "area_harvested_ha": 6601834.0,

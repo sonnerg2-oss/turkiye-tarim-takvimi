@@ -1,35 +1,35 @@
 {
   "schema_version": "2.0.0",
-  "report_id": "weekly-2026-W51",
+  "report_id": "weekly-2026-W52",
   "period": "weekly",
-  "period_label": "2026-W51",
+  "period_label": "2026-W52",
   "month": 12,
-  "generated_at_utc": "2026-12-14T18:19:38Z",
+  "generated_at_utc": "2026-12-21T09:58:14Z",
   "regions": [
     {
       "region_id": "ic_anadolu",
       "region_name": "İç Anadolu",
       "data_status": "live_open_meteo",
-      "observed_avg_temp_c": 0.6,
+      "observed_avg_temp_c": 0.1,
       "observed_min_temp_c": -4.8,
-      "observed_max_temp_c": 8.3,
-      "observed_precip_mm": 19.9,
-      "observed_avg_rh_pct": 78.0,
+      "observed_max_temp_c": 7.6,
+      "observed_precip_mm": 0.0,
+      "observed_avg_rh_pct": 77.7,
       "reference_99y": {
         "temp_c": 2.5,
         "precip_mm": 58,
-        "delta_temp_c": -1.9,
+        "delta_temp_c": -2.4,
         "note": "Kışa giriş ve soğuklama birikimi"
       },
       "reference_20y": {
         "temp_c": 3.6,
         "precip_mm": 51,
-        "delta_temp_c": -3.0,
+        "delta_temp_c": -3.5,
         "trend_note": "Kar yağışı zamanlamasında değişim"
       },
       "regional_risk_summary": {
-        "max_total_risk": 54,
-        "level": "Orta",
+        "max_total_risk": 62,
+        "level": "Yüksek",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
         "critical_crop": "Kışlık Buğday"
@@ -47,17 +47,17 @@
           "operations": [
             "Tarla kenarı tahliye kanallarının açılması"
           ],
-          "nasa_power_soil_wetness": 0.371,
+          "nasa_power_soil_wetness": 0.424,
           "risk_index": {
             "scores": {
-              "frost": 78,
-              "drought": 10,
+              "frost": 86,
+              "drought": 84,
               "heat": 5,
-              "precipitation": 45,
-              "disease": 55
+              "precipitation": 14,
+              "disease": 35
             },
-            "total_risk": 54,
-            "level": "Orta",
+            "total_risk": 62,
+            "level": "Yüksek",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -74,17 +74,17 @@
           "operations": [
             "Tahliye kanallarının kontrolü"
           ],
-          "nasa_power_soil_wetness": 0.471,
+          "nasa_power_soil_wetness": 0.52,
           "risk_index": {
             "scores": {
-              "frost": 78,
-              "drought": 10,
+              "frost": 86,
+              "drought": 84,
               "heat": 5,
-              "precipitation": 45,
-              "disease": 55
+              "precipitation": 14,
+              "disease": 35
             },
-            "total_risk": 54,
-            "level": "Orta",
+            "total_risk": 62,
+            "level": "Yüksek",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -99,36 +99,38 @@
         }
       ],
       "warnings": [
-        "Son 20 yıllık normallerin 3.0°C altında: Yakın dönem iklim seyriyle belirgin fark.",
-        "20 yıllık normal, 99 yıllık referansın +1.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
+        "Son 20 yıllık normallerin 3.5°C altında: Yakın dönem iklim seyriyle belirgin fark.",
+        "20 yıllık normal, 99 yıllık referansın +1.1°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.",
+        "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.",
+        "AGRIKNOW Risk Uyarısı (62/100): Bölgede baskın risk 'Don Riski' seviyesinde."
       ]
     },
     {
       "region_id": "akdeniz",
       "region_name": "Akdeniz",
       "data_status": "live_open_meteo",
-      "observed_avg_temp_c": 10.3,
-      "observed_min_temp_c": 2.3,
-      "observed_max_temp_c": 17.7,
-      "observed_precip_mm": 29.1,
-      "observed_avg_rh_pct": 60.6,
+      "observed_avg_temp_c": 12.4,
+      "observed_min_temp_c": 5.8,
+      "observed_max_temp_c": 18.1,
+      "observed_precip_mm": 5.9,
+      "observed_avg_rh_pct": 61.0,
       "reference_99y": {
         "temp_c": 10.2,
         "precip_mm": 255,
-        "delta_temp_c": 0.1,
+        "delta_temp_c": 2.2,
         "note": "Yoğun kış yağışları ve hasat/koruma"
       },
       "reference_20y": {
         "temp_c": 10.8,
         "precip_mm": 205,
-        "delta_temp_c": -0.5,
+        "delta_temp_c": 1.6,
         "trend_note": "Ani sağanak riski ve drenaj önemi"
       },
       "regional_risk_summary": {
-        "max_total_risk": 32,
-        "level": "Orta",
-        "dominant_risk": "frost",
-        "dominant_risk_label": "Don Riski",
+        "max_total_risk": 20,
+        "level": "Düşük",
+        "dominant_risk": "drought",
+        "dominant_risk_label": "Kuraklık / Su Stresi",
         "critical_crop": "Narenciye (Portakal/Limon/Mandalin)"
       },
       "phenology_profiles": [
@@ -145,19 +147,19 @@
             "Hasat devamı",
             "Don uyarı takibi ve bahçe drenaj kontrolü"
           ],
-          "nasa_power_soil_wetness": 0.498,
+          "nasa_power_soil_wetness": 0.528,
           "risk_index": {
             "scores": {
-              "frost": 42,
-              "drought": 44,
-              "heat": 5,
+              "frost": 5,
+              "drought": 93,
+              "heat": 14,
               "precipitation": 14,
-              "disease": 50
+              "disease": 40
             },
-            "total_risk": 32,
-            "level": "Orta",
-            "dominant_risk": "frost",
-            "dominant_risk_label": "Don Riski"
+            "total_risk": 20,
+            "level": "Düşük",
+            "dominant_risk": "drought",
+            "dominant_risk_label": "Kuraklık / Su Stresi"
           }
         }
       ],
@@ -169,32 +171,34 @@
           "sensitivity": "Yoğun yağış ve don"
         }
       ],
-      "warnings": []
+      "warnings": [
+        "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli."
+      ]
     },
     {
       "region_id": "karadeniz",
       "region_name": "Karadeniz",
       "data_status": "live_open_meteo",
-      "observed_avg_temp_c": 6.1,
-      "observed_min_temp_c": -0.1,
-      "observed_max_temp_c": 17.5,
-      "observed_precip_mm": 16.8,
-      "observed_avg_rh_pct": 64.6,
+      "observed_avg_temp_c": 7.2,
+      "observed_min_temp_c": 1.3,
+      "observed_max_temp_c": 16.6,
+      "observed_precip_mm": 7.5,
+      "observed_avg_rh_pct": 62.7,
       "reference_99y": {
         "temp_c": 6.9,
         "precip_mm": 91,
-        "delta_temp_c": -0.8,
+        "delta_temp_c": 0.3,
         "note": "Kışa geçiş ve yağışlı dönem"
       },
       "reference_20y": {
         "temp_c": 7.8,
         "precip_mm": 92,
-        "delta_temp_c": -1.7,
+        "delta_temp_c": -0.6,
         "trend_note": "Kış sıcaklık ortalamasında yükseliş"
       },
       "regional_risk_summary": {
-        "max_total_risk": 35,
-        "level": "Orta",
+        "max_total_risk": 28,
+        "level": "Düşük",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
         "critical_crop": "Fındık"
@@ -212,17 +216,17 @@
           "operations": [
             "Budama planlaması ve bahçe koruma"
           ],
-          "nasa_power_soil_wetness": 0.821,
+          "nasa_power_soil_wetness": 0.839,
           "risk_index": {
             "scores": {
-              "frost": 62,
-              "drought": 14,
+              "frost": 42,
+              "drought": 56,
               "heat": 5,
               "precipitation": 14,
-              "disease": 40
+              "disease": 30
             },
-            "total_risk": 35,
-            "level": "Orta",
+            "total_risk": 28,
+            "level": "Düşük",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -239,17 +243,17 @@
           "operations": [
             "Tahliye kanalları ve set kontrolü"
           ],
-          "nasa_power_soil_wetness": 0.564,
+          "nasa_power_soil_wetness": 0.589,
           "risk_index": {
             "scores": {
-              "frost": 62,
-              "drought": 24,
+              "frost": 42,
+              "drought": 66,
               "heat": 5,
               "precipitation": 14,
-              "disease": 40
+              "disease": 30
             },
-            "total_risk": 30,
-            "level": "Orta",
+            "total_risk": 26,
+            "level": "Düşük",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -264,7 +268,8 @@
         }
       ],
       "warnings": [
-        "20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
+        "20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.",
+        "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli."
       ]
     },
     {
@@ -272,10 +277,10 @@
       "region_name": "Ege",
       "data_status": "live_open_meteo",
       "observed_avg_temp_c": 7.8,
-      "observed_min_temp_c": -1.7,
-      "observed_max_temp_c": 17.0,
-      "observed_precip_mm": 18.5,
-      "observed_avg_rh_pct": 67.4,
+      "observed_min_temp_c": -1.0,
+      "observed_max_temp_c": 19.0,
+      "observed_precip_mm": 0.0,
+      "observed_avg_rh_pct": 70.0,
       "reference_99y": {
         "temp_c": 9.0,
         "precip_mm": 137,
@@ -289,7 +294,7 @@
         "trend_note": "Kış yağışları ve koruma"
       },
       "regional_risk_summary": {
-        "max_total_risk": 44,
+        "max_total_risk": 49,
         "level": "Orta",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
@@ -309,16 +314,16 @@
             "Hasat tamamlama",
             "Drenaj ve toprak koruma önlemleri"
           ],
-          "nasa_power_soil_wetness": 0.376,
+          "nasa_power_soil_wetness": 0.421,
           "risk_index": {
             "scores": {
               "frost": 62,
-              "drought": 44,
+              "drought": 84,
               "heat": 5,
               "precipitation": 14,
-              "disease": 40
+              "disease": 35
             },
-            "total_risk": 34,
+            "total_risk": 35,
             "level": "Orta",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
@@ -336,16 +341,16 @@
           "operations": [
             "Depo izolasyon ve sıcaklık takibi"
           ],
-          "nasa_power_soil_wetness": 0.446,
+          "nasa_power_soil_wetness": 0.484,
           "risk_index": {
             "scores": {
               "frost": 62,
-              "drought": 44,
+              "drought": 84,
               "heat": 5,
               "precipitation": 14,
-              "disease": 40
+              "disease": 35
             },
-            "total_risk": 44,
+            "total_risk": 49,
             "level": "Orta",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
@@ -360,34 +365,36 @@
           "sensitivity": "Kış yağışları"
         }
       ],
-      "warnings": []
+      "warnings": [
+        "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli."
+      ]
     },
     {
       "region_id": "marmara",
       "region_name": "Marmara",
       "data_status": "live_open_meteo",
-      "observed_avg_temp_c": 5.1,
-      "observed_min_temp_c": -1.1,
-      "observed_max_temp_c": 15.3,
-      "observed_precip_mm": 61.9,
-      "observed_avg_rh_pct": 73.6,
+      "observed_avg_temp_c": 7.5,
+      "observed_min_temp_c": -0.3,
+      "observed_max_temp_c": 17.8,
+      "observed_precip_mm": 0.7,
+      "observed_avg_rh_pct": 64.0,
       "reference_99y": {
         "temp_c": 6.5,
         "precip_mm": 110,
-        "delta_temp_c": -1.4,
+        "delta_temp_c": 1.0,
         "note": "Kış yağışları ve koruma"
       },
       "reference_20y": {
         "temp_c": 7.4,
         "precip_mm": 104,
-        "delta_temp_c": -2.3,
+        "delta_temp_c": 0.1,
         "trend_note": "Kış yağışları ve drenaj kontrolü"
       },
       "regional_risk_summary": {
-        "max_total_risk": 67,
-        "level": "Yüksek",
-        "dominant_risk": "precipitation",
-        "dominant_risk_label": "Aşırı Yağış / Drenaj",
+        "max_total_risk": 41,
+        "level": "Orta",
+        "dominant_risk": "drought",
+        "dominant_risk_label": "Kuraklık / Su Stresi",
         "critical_crop": "Yağlık Ayçiçeği (Trakya Münavebe)"
       },
       "phenology_profiles": [
@@ -403,19 +410,19 @@
           "operations": [
             "Tarla drenaj kanalları kontrolü"
           ],
-          "nasa_power_soil_wetness": 0.549,
+          "nasa_power_soil_wetness": 0.551,
           "risk_index": {
             "scores": {
               "frost": 62,
-              "drought": 10,
+              "drought": 84,
               "heat": 5,
-              "precipitation": 98,
-              "disease": 55
+              "precipitation": 14,
+              "disease": 20
             },
-            "total_risk": 67,
-            "level": "Yüksek",
-            "dominant_risk": "precipitation",
-            "dominant_risk_label": "Aşırı Yağış / Drenaj"
+            "total_risk": 41,
+            "level": "Orta",
+            "dominant_risk": "drought",
+            "dominant_risk_label": "Kuraklık / Su Stresi"
           }
         },
         {
@@ -430,19 +437,19 @@
           "operations": [
             "Bahçe drenaj ve kış budama planı"
           ],
-          "nasa_power_soil_wetness": 0.602,
+          "nasa_power_soil_wetness": 0.631,
           "risk_index": {
             "scores": {
               "frost": 62,
-              "drought": 10,
+              "drought": 84,
               "heat": 5,
-              "precipitation": 98,
-              "disease": 55
+              "precipitation": 14,
+              "disease": 20
             },
-            "total_risk": 66,
-            "level": "Yüksek",
-            "dominant_risk": "precipitation",
-            "dominant_risk_label": "Aşırı Yağış / Drenaj"
+            "total_risk": 41,
+            "level": "Orta",
+            "dominant_risk": "frost",
+            "dominant_risk_label": "Don Riski"
           }
         }
       ],
@@ -455,35 +462,34 @@
         }
       ],
       "warnings": [
-        "Son 20 yıllık normallerin 2.3°C altında: Yakın dönem iklim seyriyle belirgin fark.",
         "20 yıllık normal, 99 yıllık referansın +0.9°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.",
-        "AGRIKNOW Risk Uyarısı (67/100): Bölgede baskın risk 'Aşırı Yağış / Drenaj' seviyesinde."
+        "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli."
       ]
     },
     {
       "region_id": "dogu_anadolu",
       "region_name": "Doğu Anadolu",
       "data_status": "live_open_meteo",
-      "observed_avg_temp_c": -8.1,
-      "observed_min_temp_c": -19.5,
-      "observed_max_temp_c": 1.1,
-      "observed_precip_mm": 24.2,
-      "observed_avg_rh_pct": 77.6,
+      "observed_avg_temp_c": -6.3,
+      "observed_min_temp_c": -13.8,
+      "observed_max_temp_c": 0.3,
+      "observed_precip_mm": 3.9,
+      "observed_avg_rh_pct": 78.1,
       "reference_99y": {
         "temp_c": -5.2,
         "precip_mm": 37,
-        "delta_temp_c": -2.9,
+        "delta_temp_c": -1.1,
         "note": "Kış soğukları ve koruma"
       },
       "reference_20y": {
         "temp_c": -4.2,
         "precip_mm": 36,
-        "delta_temp_c": -3.9,
+        "delta_temp_c": -2.1,
         "trend_note": "Kış soğukları ve koruma"
       },
       "regional_risk_summary": {
-        "max_total_risk": 86,
-        "level": "Kritik",
+        "max_total_risk": 65,
+        "level": "Yüksek",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
         "critical_crop": "Yazlık Buğday / Arpa"
@@ -501,17 +507,17 @@
           "operations": [
             "Bahçe kış koruması ve ekipman bakımı"
           ],
-          "nasa_power_soil_wetness": 0.491,
+          "nasa_power_soil_wetness": 0.506,
           "risk_index": {
             "scores": {
-              "frost": 100,
-              "drought": 10,
+              "frost": 92,
+              "drought": 44,
               "heat": 5,
-              "precipitation": 88,
-              "disease": 55
+              "precipitation": 14,
+              "disease": 35
             },
-            "total_risk": 80,
-            "level": "Kritik",
+            "total_risk": 63,
+            "level": "Yüksek",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -528,17 +534,17 @@
           "operations": [
             "Kış koruma ve gelecek sezon planlaması"
           ],
-          "nasa_power_soil_wetness": 0.583,
+          "nasa_power_soil_wetness": 0.58,
           "risk_index": {
             "scores": {
-              "frost": 100,
-              "drought": 10,
+              "frost": 92,
+              "drought": 44,
               "heat": 5,
-              "precipitation": 88,
-              "disease": 55
+              "precipitation": 14,
+              "disease": 35
             },
-            "total_risk": 86,
-            "level": "Kritik",
+            "total_risk": 65,
+            "level": "Yüksek",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -553,36 +559,35 @@
         }
       ],
       "warnings": [
-        "99 yıllık ortalamaya göre -2.9°C soğuk sapma: Don riski ve ekim/saha işlemlerinde gecikme ihtimali.",
-        "Son 20 yıllık normallerin 3.9°C altında: Yakın dönem iklim seyriyle belirgin fark.",
+        "Son 20 yıllık normallerin 2.1°C altında: Yakın dönem iklim seyriyle belirgin fark.",
         "20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.",
-        "AGRIKNOW Risk Uyarısı (86/100): Bölgede baskın risk 'Don Riski' seviyesinde."
+        "AGRIKNOW Risk Uyarısı (65/100): Bölgede baskın risk 'Don Riski' seviyesinde."
       ]
     },
     {
       "region_id": "guneydogu",
       "region_name": "Güneydoğu Anadolu",
       "data_status": "live_open_meteo",
-      "observed_avg_temp_c": 2.6,
-      "observed_min_temp_c": -2.9,
-      "observed_max_temp_c": 9.8,
-      "observed_precip_mm": 20.7,
-      "observed_avg_rh_pct": 76.9,
+      "observed_avg_temp_c": 4.0,
+      "observed_min_temp_c": -2.4,
+      "observed_max_temp_c": 10.3,
+      "observed_precip_mm": 1.7,
+      "observed_avg_rh_pct": 78.9,
       "reference_99y": {
         "temp_c": 4.0,
         "precip_mm": 92,
-        "delta_temp_c": -1.4,
+        "delta_temp_c": 0.0,
         "note": "Kış yağışları ve nem birikimi"
       },
       "reference_20y": {
         "temp_c": 5.0,
         "precip_mm": 84,
-        "delta_temp_c": -2.4,
+        "delta_temp_c": -1.0,
         "trend_note": "Kış yağış birikimi"
       },
       "regional_risk_summary": {
-        "max_total_risk": 43,
-        "level": "Orta",
+        "max_total_risk": 56,
+        "level": "Yüksek",
         "dominant_risk": "frost",
         "dominant_risk_label": "Don Riski",
         "critical_crop": "Kırmızı Mercimek"
@@ -600,16 +605,16 @@
           "operations": [
             "Nem birikimi takibi ve budama takvimi hazırlığı"
           ],
-          "nasa_power_soil_wetness": 0.434,
+          "nasa_power_soil_wetness": 0.439,
           "risk_index": {
             "scores": {
               "frost": 78,
-              "drought": 24,
+              "drought": 84,
               "heat": 5,
               "precipitation": 14,
-              "disease": 55
+              "disease": 35
             },
-            "total_risk": 40,
+            "total_risk": 53,
             "level": "Orta",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
@@ -627,17 +632,17 @@
           "operations": [
             "Tarla drenaj ve nem birikimi takibi"
           ],
-          "nasa_power_soil_wetness": 0.511,
+          "nasa_power_soil_wetness": 0.542,
           "risk_index": {
             "scores": {
               "frost": 78,
-              "drought": 24,
+              "drought": 84,
               "heat": 5,
               "precipitation": 14,
-              "disease": 55
+              "disease": 35
             },
-            "total_risk": 43,
-            "level": "Orta",
+            "total_risk": 56,
+            "level": "Yüksek",
             "dominant_risk": "frost",
             "dominant_risk_label": "Don Riski"
           }
@@ -652,8 +657,9 @@
         }
       ],
       "warnings": [
-        "Son 20 yıllık normallerin 2.4°C altında: Yakın dönem iklim seyriyle belirgin fark.",
-        "20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı."
+        "20 yıllık normal, 99 yıllık referansın +1.0°C üzerinde: Uzun vadeli ısınma eğilimi dikkate alınmalı.",
+        "Dönemsel yağış düşük seyrediyor: Toprak nemi ve sulama/ekim penceresi yakından izlenmeli.",
+        "AGRIKNOW Risk Uyarısı (56/100): Bölgede baskın risk 'Don Riski' seviyesinde."
       ]
     }
   ]
