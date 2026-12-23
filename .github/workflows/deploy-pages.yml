@@ -7,8 +7,6 @@ on:
       - 'data/**'
       - 'web/**'
   workflow_dispatch:
-  # Otopilot iş akışı tarafından çağrılır
-  workflow_call:
 
 permissions:
   contents: read
@@ -23,14 +21,11 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: https://tarimtakvimi.sodonetwork.com/
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu Klonla
         uses: actions/checkout@v4
-        with:
-          # Çağıran iş akışının yeni commit'ini de almak için dalın güncel ucu
-          ref: main
 
       - name: Güncel Veri Dosyalarını Web Dizinine Aktar
         run: |
@@ -50,76 +45,6 @@ jobs:
         with:
           path: 'web'
 
-      - name: GitHub Pages Yayını (deneme 1)
-        id: d1
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-
-      - name: Bekle (5 dk)
-        if: steps.d1.outcome == 'failure'
-        run: sleep 300
-
-      - name: GitHub Pages Yayını (deneme 2)
-        id: d2
-        if: steps.d1.outcome == 'failure'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-
-      - name: Bekle (5 dk)
-        if: steps.d2.outcome == 'failure'
-        run: sleep 300
-
-      - name: GitHub Pages Yayını (deneme 3)
-        id: d3
-        if: steps.d2.outcome == 'failure'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-
-      - name: Bekle (5 dk)
-        if: steps.d3.outcome == 'failure'
-        run: sleep 300
-
-      - name: GitHub Pages Yayını (deneme 4)
-        id: d4
-        if: steps.d3.outcome == 'failure'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-
-      - name: Bekle (60 dk)
-        if: steps.d4.outcome == 'failure'
-        run: sleep 3600
-
-      - name: GitHub Pages Yayını (deneme 5)
-        id: d5
-        if: steps.d4.outcome == 'failure'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-
-      - name: Bekle (5 dk)
-        if: steps.d5.outcome == 'failure'
-        run: sleep 300
-
-      - name: GitHub Pages Yayını (deneme 6)
-        id: d6
-        if: steps.d5.outcome == 'failure'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-
-      - name: Bekle (5 dk)
-        if: steps.d6.outcome == 'failure'
-        run: sleep 300
-
-      - name: GitHub Pages Yayını (deneme 7)
-        id: d7
-        if: steps.d6.outcome == 'failure'
-        continue-on-error: true
-        uses: actions/deploy-pages@v4
-
-      - name: Bekle (5 dk)
-        if: steps.d7.outcome == 'failure'
-        run: sleep 300
-
-      - name: GitHub Pages Yayını (deneme 8)
-        id: d8
-        if: steps.d7.outcome == 'failure'
+      - name: GitHub Pages Yayını
+        id: deployment
         uses: actions/deploy-pages@v4
